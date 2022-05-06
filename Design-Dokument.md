@@ -25,6 +25,7 @@ Es können mit einer geringen dropchance Schatzkisten spawnen, die Waffen-und-R�
 -	Hinter brüchigen Wänden, diese können mit Spitzhacke zerstört werden, dahinter befindet sich ein kleiner Raum mit Chest
 -	Einfach Random im Level, bewacht von Gegnern	
 -	Zum ausgraben unter lockerer Erde
+
 Waffen und Rüstungen zum Ausrüsten spawnen zufällig platziert in Levels, immer bei einem Toten adventurer.
 Brüchige Wände: geringe spawnchance, Dahinter befindet sich immer etwas Wertvolles: Großes Vorkommen, treasure chest, toter adventurer mit Waffe oder Rüstung, Upgrade
 Alle x Stages wenn ein neuer Minenabschnitt betreten wird gibt es eine Lore mit der der Spieler zurück an die Oberfläche kann, diese wird von Gegnern bewacht, sodass der Spieler keine Chance hat sollte er mit der Lore die Mine betreten. Nur bei neuem Minenabschnitt für mehr Tragweite von Entscheidungen, Spieler muss vorausplanen, kann dafür sorgen, dass man versucht durch die Stages durchzurennen um zur nächsten Lore zu kommen.
