@@ -9,6 +9,7 @@ Upgraden und Equipen: Spieler startet immer im Dorf (Hub). In diesem gibt es ver
 -	in der Mine gefundene Blueprints umwandeln (Können nun in der Mine als reguläre Waffen gefunden werden)
 -	Einkaufen von consumables
 -	Verbessern der Attribute von gefundenen Waffen (dauerhaft)
+
 Der Spieler kann zu jedem Zeitpunkt die Mine betreten und so einen Run starten
 Mine: Spieler looten Blutkristalle für Upgrades und suchen Waffen zum Bekämpfen der Gegner. Die Mine ist unterteilt in viele Stages, Gegner werden von Stage zu Stage stärker und der Loot besser, zudem gibt es einen tödlichen, von Stage zu Stage stärker werdenden Nebel, der dem Spieler konstant Schaden zufügt. Alle x Stages betritt der Spieler einen neuen Minenabschnitt, hier kann der Spieler sich entweder dazu entscheiden, die Mine durch ein Loren System zu verlassen, um seinen Loot zu sichern (und starte wieder im Dorf), oder aber weiterzugehen, um noch mehr Loot zu bekommen. Wenn der Spieler sich entscheidet die Mine zu verlassen kassiert die Firma alle Waffen und Upgrades ein, die Blutkristalle kann der Spieler nach Bedarf ausgeben. Beim Tod des Spielers verliert dieser sämtlichen momentan gehaltenen Loot und respawnt im Dorf, ein Teil des Loots kann bei der Leiche des Spielers in der Mine gerettet werden, bei erneutem vorzeitigen Tod despawnt die Leiche.
 Durch viele Runs wird der Spieler langsam stärker und kann immer tiefer in die Mine vordringen.
