@@ -1,3 +1,6 @@
+![](https://cdn.discordapp.com/attachments/961576903850991617/972514233520623637/Logo_Konzept_ver4_Banner.png)
+
+
 ### Welcome to the wiki of Crimson Mine!
 
 
