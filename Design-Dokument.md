@@ -65,4 +65,9 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 Inventar mit allen consumable Items, Spitzhacke. Hotkeybar ala Minecraft, ausgewähltes Item wird per Linksklick verwendet. 
 Heiltrank ist auf einer extra Taste.
 Character Screen, hier sieht man die ausgerüstete Rüstung, Waffen und Upgrades sowie die Spieler Stats.
-
+# Artstyle
+**Charakter:** 
+* 16 x 24 Pixel
+* Ohne Outlines
+* Farben: Beige- und Erdtöne kombiniert mit Rot
+**Environment:**
