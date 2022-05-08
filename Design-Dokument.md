@@ -99,14 +99,22 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 ### Charakter:
 
-![Konzeptart für 2D (Dialogfenster)](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
-* 16 x 24 Pixel _Aktuell noch 16 x 32_
+![](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
+* Konzeptart für 2D (Dialogfenster)
+* 16 x 32 Pixel
+* Ohne Outlines
+* Farben: Beige- und Erdtöne kombiniert mit Rot
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972860134655143986/TopDownShopKeeper1.png)
+
+* Konzeptart für Topdown
+* 16 x 24 Pixel
 * Ohne Outlines
 * Farben: Beige- und Erdtöne kombiniert mit Rot
 
 ### Environment:
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972500899601719356/UI_Mockup.gif)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972869539484270662/UI_Mockup.gif)
 
 * Tilesize: 16 x 16 Pixel
 * Stil: Eher "realistisch" und "Körnig". Keine großen einfarbigen Flächen. Dafür aber viel Textur.
