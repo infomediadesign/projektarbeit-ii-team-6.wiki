@@ -77,13 +77,23 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 # UI
 
-Lebensleiste besteht aus HP (rot) und Sauerstoff (Grau)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972853018460577812/UI.png)
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972849943469522954/HPBar2.png)
+**Lebensleiste:** Besteht aus HP (rot) und Sauerstoff (Grau)
 
-Waffenslots haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972853017688813588/HPBar2.png)
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972844232660361256/Waffenslot.png)
+**Waffenslots:** Haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.) **Waffen wechseln standarthaft mit E**
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972853017487503360/Waffenslot.png)
+
+**Inventar:** 5 Slots die der Spieler mit consumables belegen kann. **Items werden mit den Tasten 1-5 benutzt**
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972853018024349766/Inventar.png)
+
+**Blutkristall Anzeige:** Zeigt die Anzahl an Blutkristallen die der Spieler bei sich trägt an.
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972853018234077234/kristall.png)
 
 # Artstyle
 
@@ -96,7 +106,9 @@ Waffenslots haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem
 
 **Environment:**
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972837876033290300/Sprite-0001.png)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972500899601719356/UI_Mockup.gif)
 
 * Tilesize: 16 x 16 Pixel
 * Stil: Eher "realistisch" und "Körnig". Keine großen einfarbigen Flächen. Dafür aber viel Textur.
+* Nebel: Wolkenartige Flächen die sich langsam über den Boden bewegen (Von Links nach Rechts und umgekehrt)
+
