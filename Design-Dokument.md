@@ -82,6 +82,7 @@ Heiltrank ist auf einer extra Taste.
 Character Screen, hier sieht man die ausgerüstete Rüstung, Waffen und Upgrades sowie die Spieler Stats.
 
 # Artstyle
+
 **Charakter:**
 
 ![Konzeptart für 2D (Dialogfenster)](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
