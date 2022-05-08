@@ -85,7 +85,7 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 > **Waffenslots:** Haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.) **Waffen wechseln standarthaft mit E**
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972853017487503360/Waffenslot.png)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972871598682042439/Waffenslot.gif)
 
 > **Inventar:** 5 Slots die der Spieler mit consumables belegen kann. **Items werden mit den Tasten 1-5 benutzt**
 
@@ -99,7 +99,8 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 ### Charakter:
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
+![](https://cdn.discordapp.com/attachments/908031977431646228/972870481319460874/Sprite-0005.png)
+
 * Konzeptart für 2D (Dialogfenster)
 * 16 x 32 Pixel
 * Ohne Outlines
