@@ -114,4 +114,4 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 # Steuerung
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972868027685163048/keybinds.png)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972868300684021841/keybinds.png)
