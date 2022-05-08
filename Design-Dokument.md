@@ -66,7 +66,8 @@ Inventar mit allen consumable Items, Spitzhacke. Hotkeybar ala Minecraft, ausgew
 Heiltrank ist auf einer extra Taste.
 Character Screen, hier sieht man die ausgerüstete Rüstung, Waffen und Upgrades sowie die Spieler Stats.
 # Artstyle
-**Charakter:** 
+**Charakter:**
+
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
 * 16 x 24 Pixel _Aktuell noch 16 x 32_
 * Ohne Outlines
