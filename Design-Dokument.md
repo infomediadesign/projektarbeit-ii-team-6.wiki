@@ -68,11 +68,12 @@ Character Screen, hier sieht man die ausgerüstete Rüstung, Waffen und Upgrades
 # Artstyle
 **Charakter:**
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
+![Konzeptart für 2D (Dialogfenster)](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
 * 16 x 24 Pixel _Aktuell noch 16 x 32_
 * Ohne Outlines
 * Farben: Beige- und Erdtöne kombiniert mit Rot
 
 **Environment:**
+![](https://cdn.discordapp.com/attachments/961576903850991617/972837235676286997/unknown.png)
 Tilesize: 16 x 16 Pixel
-
+Stil: Eher "realistisch" und "Körnig" Keine großen einfarbigen Flächen. Dafür aber viel Textur.
