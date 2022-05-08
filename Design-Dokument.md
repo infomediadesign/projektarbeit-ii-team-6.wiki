@@ -79,32 +79,32 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972853018460577812/UI.png)
 
-**Lebensleiste:** Besteht aus HP (rot) und Sauerstoff (Grau)
+> **Lebensleiste:** Besteht aus HP (rot) und Sauerstoff (Grau)
 
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972853017688813588/HPBar2.png)
 
-**Waffenslots:** Haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.) **Waffen wechseln standarthaft mit E**
+> **Waffenslots:** Haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.) **Waffen wechseln standarthaft mit E**
 
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972853017487503360/Waffenslot.png)
 
-**Inventar:** 5 Slots die der Spieler mit consumables belegen kann. **Items werden mit den Tasten 1-5 benutzt**
+> **Inventar:** 5 Slots die der Spieler mit consumables belegen kann. **Items werden mit den Tasten 1-5 benutzt**
 
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972853018024349766/Inventar.png)
 
-**Blutkristall Anzeige:** Zeigt die Anzahl an Blutkristallen die der Spieler bei sich trägt an.
+> **Blutkristall Anzeige:** Zeigt die Anzahl an Blutkristallen die der Spieler bei sich trägt an.
 
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972853018234077234/kristall.png)
 
 # Artstyle
 
-**Charakter:**
+### Charakter:
 
 ![Konzeptart für 2D (Dialogfenster)](https://cdn.discordapp.com/attachments/961576903850991617/972503936433004604/Sprite-0005.png)
 * 16 x 24 Pixel _Aktuell noch 16 x 32_
 * Ohne Outlines
 * Farben: Beige- und Erdtöne kombiniert mit Rot
 
-**Environment:**
+### Environment:
 
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972500899601719356/UI_Mockup.gif)
 
