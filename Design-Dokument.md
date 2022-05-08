@@ -97,6 +97,10 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 # Artstyle
 
+### Color Palette:
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972877717097832508/CrimsonMineColorPaletteBig.png)
+
 ### Charakter:
 
 ![](https://cdn.discordapp.com/attachments/908031977431646228/972870481319460874/Sprite-0005.png)
