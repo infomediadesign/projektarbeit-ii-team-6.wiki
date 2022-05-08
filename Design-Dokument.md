@@ -77,9 +77,13 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 # UI
 
-Inventar mit allen consumable Items, Spitzhacke. Hotkeybar ala Minecraft, ausgewähltes Item wird per Linksklick verwendet. 
-Heiltrank ist auf einer extra Taste.
-Character Screen, hier sieht man die ausgerüstete Rüstung, Waffen und Upgrades sowie die Spieler Stats.
+Lebensleiste besteht aus HP (rot) und Sauerstoff (Grau)
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972849943469522954/HPBar2.png)
+
+Waffenslots haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.)
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972844232660361256/Waffenslot.png)
 
 # Artstyle
 
