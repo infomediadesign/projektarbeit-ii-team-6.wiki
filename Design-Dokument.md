@@ -77,7 +77,7 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 
 # UI
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972853018460577812/UI.png)
+![](https://cdn.discordapp.com/attachments/961576903850991617/972871899644301382/UI.gif)
 
 > **Lebensleiste:** Besteht aus HP (rot) und Sauerstoff (Grau)
 
