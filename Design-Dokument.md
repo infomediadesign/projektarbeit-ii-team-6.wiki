@@ -112,3 +112,6 @@ Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man s
 * Stil: Eher "realistisch" und "Körnig". Keine großen einfarbigen Flächen. Dafür aber viel Textur.
 * Nebel: Wolkenartige Flächen die sich langsam über den Boden bewegen (Von Links nach Rechts und umgekehrt)
 
+# Steuerung
+
+![](https://cdn.discordapp.com/attachments/961576903850991617/972868027685163048/keybinds.png)
