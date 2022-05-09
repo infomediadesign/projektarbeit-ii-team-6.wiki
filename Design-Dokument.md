@@ -110,6 +110,8 @@ Upgrades: Upgrades, die je mit einem Schadenstyp skalieren. Wenn der Spieler ein
 * Ohne Outlines
 * Farben: Beige- und Erdtöne kombiniert mit Rot
 
+![Walkingcycle](https://cdn.discordapp.com/attachments/908031977431646228/973209583524933672/Smallerdudall-Sheet-Recovered-Recovered.png)
+
 ![](https://cdn.discordapp.com/attachments/961576903850991617/972860134655143986/TopDownShopKeeper1.png)
 
 * Konzeptart für Topdown
