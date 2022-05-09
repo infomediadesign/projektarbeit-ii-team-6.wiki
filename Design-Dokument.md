@@ -69,11 +69,11 @@ Bloodcrystals haben verschiedene Qualitätsstufen. In jedem Minenabschnitt gibt 
 Verbesserbarer Heiltrank, vielleicht auch mit extra Ressource (Corrupted Tree von dem Man eine Rote Frucht) oder einfach käuflich verbesserbar in hub
 Upgrades: Upgrades, die je mit einem Schadenstyp skalieren. Wenn der Spieler ein Upgrade findet, sucht er sich einen der Schadenstypen aus und bekommt darauf ein Upgrade, oder Upgrade ist immer festgelegt ein Typ.
 
-# Metroidvania Fähigkeiten
+# Spezial Fähigkeiten
 
-Schwimmen, Es könnten Abschnitte einer Stage von einem Fluss blockiert werden oder eine kleine Insel sich in einem See befinden, wo mehr Loot ist und man nur durch eine Schwimmen-Fähigkeit hinkommt.
-Klettern, Es könnte höhergelegene Abschnitte geben, die man nur durch Klettern erreichen kann.
-Graben, Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man sich drunter durchgraben und kommt in einen kleinen Extra Raum.
+* Schwimmen: Es könnten Abschnitte einer Stage von einem Fluss blockiert werden oder eine kleine Insel sich in einem See befinden, wo mehr Loot ist und man nur durch eine Schwimmen-Fähigkeit hinkommt.
+* Klettern: Es könnte höhergelegene Abschnitte geben, die man nur durch Klettern erreichen kann.
+* Graben: Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man sich drunter durchgraben und kommt in einen kleinen Extra Raum.
 
 # UI
 
