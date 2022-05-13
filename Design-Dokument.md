@@ -8,6 +8,7 @@ Die Story: Eine Abenteurer Gilde hat einen mysteriösen Dungeon gefunden, indem 
 # Gameplayloop
 
 Upgraden und Equipen: Der Spieler startet immer im Dorf (Hub). In diesem gibt es verschiedene NPCs, die dem Spieler permanente Upgrades etc. im Tausch für Blutkristalle bieten:
+
 •	Verbessern der Attribute des Spielers (dauerhaft).
 
 •	In der Mine gefundene Blueprints umwandeln (Können nun in der Mine als reguläre Waffen gefunden werden).
