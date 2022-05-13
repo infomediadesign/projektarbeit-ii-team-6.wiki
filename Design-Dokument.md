@@ -1,6 +1,7 @@
 # Setting / Narrative / Genre
 
 Crimson Mine ist ein Top-Down Rogue-like Spiel mit rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
+
 Die Story: Eine Abenteurer Gilde hat einen mysteriösen Dungeon gefunden, indem es unfassbar wertvolle Blutkristalle gibt. Der Spieler wird von der Gilde angeheuert, um in den Dungeon zu gehen und diesen zu plündern. In den Minen herrscht ein tödlicher roter Nebel, die Gilde versucht den Spieler davon zu überzeugen, dass er der Auserwählte ist und das Schicksal ihn dazu auserkoren hat, den Dungeon zu bezwingen. Nach jedem Tod des Spielers, geht diese Scene von vorne los und man spielt eine gänzlich neue Person. Die Gilde lockt so Mitarbeiter an, um diese davon zu überzeugen in den tödlichen Dungeon zu gehen. Alle NPCs sind schon lange ein Teil der Abenteurer Gilde. Durch Upgrades, die der Spieler in der Mine findet, werden alle anderen Minenarbeiter besser ausgestattet. So findet der Spieler hin und wieder Minenarbeiter und deren Loot. (Schatzkisten = Tote Minenarbeiter).
 
 
