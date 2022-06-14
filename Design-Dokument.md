@@ -46,9 +46,9 @@ Der Spieler stimmt notgedrungen zu. Nach dem der Spieler das Monster in der Mine
 
  
 
+# Kernmechaniken
 
-
-# Gameplayloop
+## Gameplayloop
 
 Upgraden und Equipen: Der Spieler startet immer im Dorf (Hub). In diesem gibt es verschiedene NPCs, die dem Spieler permanente Upgrades etc. im Tausch für Blutkristalle bieten:
 
@@ -64,7 +64,7 @@ Der Spieler kann zu jedem Zeitpunkt die Mine betreten und so einen Run starten.
 
 Looten und Kämpfen: In der Mine looten Spieler Blutkristalle und suchen Upgrades und Waffen zum Bekämpfen der Gegner. Die Mine ist unterteilt in viele Stages, Gegner werden von Stage zu Stage stärker und der Loot besser, zudem gibt es einen tödlichen, von Stage zu Stage stärker werdenden Nebel, der den Spieler langsam ersticken lässt. Alle ca. 10 Stages betritt der Spieler einen neuen Minenabschnitt, hier kann der Spieler sich entweder dazu entscheiden, die Mine durch ein Loren System zu verlassen, um seinen Loot zu sichern (und startet wieder im Dorf), oder aber weiterzugehen, um noch mehr Loot zu bekommen. Wenn der Spieler sich entscheidet die Mine zu verlassen kassiert die Firma alle Waffen und Upgrades ein, die Blutkristalle kann der Spieler nach Bedarf ausgeben. Beim Tod des Spielers verliert dieser sämtlichen momentan gehaltenen Loot und respawnt im Dorf, ein Teil des Loots kann bei der Leiche des Spielers in der Mine gerettet werden, bei erneutem vorzeitigen Tod despawnt die Leiche. Durch viele Runs wird der Spieler langsam stärker und kann immer tiefer in die Mine vordringen.
 
-# Level Design / Gameplay 
+## Level Design / Gameplay 
 
 Top down, tile based. 
 Zufällig platzierte Blutkristallvorkommen, enthalten eine zufällige Anzahl an Blutkristallen, Anzahl wird visuell angedeutet. An Wänden können ebenfalls Blutkristalle spawnen. Der Spieler kann diese mit einer Spitzhacke looten. Des Weiteren hat der Spieler eine Schaufel, mit der er tiles aus Erde aus dem Weg räumen kann.
@@ -87,7 +87,7 @@ Refill Heiltrank bei jedem neuen Minenabschnitt, vielleicht sogar bei jeder Stag
 
 Gameplay an sich nicht sonderlich fordernd, looten und gameplay in level recht simpel, tiefe kommt von konstanten Entscheidungen, die der Spieler zu treffen hat. Jede Stage der Mine ist in viele einzelne Räume mit unterschiedlichem Loot unterteilt. Räume werden visuell andeuten, welchen Loot sie beinhalten, beispielsweise Heilung, auffüllen des Sauerstoffes, Waffen, Rüstungen oder Upgrades. Aufgrund des dauerhaften Zeitdruckes, ausgelöst durch den Nebel, haben Spieler nicht die Zeit alles in einer Stage zu bekommen. So werden die verschiedenen Ressourcen des Spiels an unterschiedliche Orte verlagert, aber von denselben Spieler-Ressourcen abhängig gemacht, sodass der Spieler sich konstant dafür entscheiden muss was gerade wichtiger ist und was aus einer Stage er mitnehmen sollte. 
 
-# Kampsystem
+## Kampsystem
 
 Jede Kampfrunde besteht aus drei Aktionen, beide Parteien wählen gleichzeitig ihre Aktionen aus und führen sie auch gleichzeitig durch. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei oder sogar drei Aktionen. Spieler können jederzeit zwei Waffen bei sich führen und diese innerhalb eines Kampfes durch das Verwenden einer Aktion wechseln.
 Jede Waffe hat schnelle sowie starke Attacken, synergiert aber unterschiedlich gut mit diesen. Schnelle und Starke Waffen können mit ihren Angriffen Effekte übertragen, die vom jeweils anderen Waffentyp ausgelöst werden können. Das Ziel eines Kampfes ist es, unterschiedliche Synergien und Effekte der unterschiedlichen Waffen und Angriffstypen auszulösen und dabei das Aktionssystem clever auszunutzen. 
