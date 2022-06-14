@@ -31,6 +31,8 @@ Charaktere
 
 ## Main Character
  
+![grafik](https://user-images.githubusercontent.com/69767684/173552686-92b09ef6-c7c2-464d-92c7-e397306248a8.png)
+
 Der Main Character ist ein einfacher Minenarbeiter aus einem Deutschland ähnlichem Land. Wuchs in Armut auf und musste seit früher Kindheit arbeiten, um über die Runden zu kommen. Verliebte sich in die Nachbarstochter, die in ähnlichen Verhältnissen aufwuchs, und heiratete sie als er ca. 20 Jahre alt war. Sie arbeiteten beide hart, um sich eine Zukunft zu ermöglichen, kauften schließlich ein kleines Haus in ihrer Heimatstadt und bekamen eine Tochter. Das Leben war nicht einfach und bestand so gut wie ausschließlich aus Arbeit, als dann ihre Tochter krank wurde mussten sie sehr viel Geld für etliche Arztbesuche ausgeben, die alle erfolglos waren. Zu dieser Zeit wurden die Gerüchte über den neuen Kontinent immer größer, dass es dort möglich wäre durch harte Arbeit reich zu werden und vor allem kursierten Gerüchte über neuartige Heilmittel. So entschloss die Familie sich dazu ein neues Leben anzufangen, verkaufte ihr Haus und nahm ein Schiff nach „Amerika“.
 Charakter:
 Etwa wie Joel aus „The Last Of Us“, Hat schon viel Tod, Krankheit und Armut in seinem Leben gesehen und erlebt, daher sehr abgehärtet, möchte lediglich seiner Familie ein besseres Leben ermöglichen um jeden Preis, liebt seine Tochter sehr und möchte sie vor den Übeln der realen Welt schützen (etwas overprotective), harte Schale zu Fremden (recht empathielos, humorlos, kalt) aber sehr liebevoll zu Familie (kann sich nur bei seiner Familie öffnen), verbitterte Sicht auf die Welt aber hoffnungsvoll für sich und seine Familie das beste daraus machen zu können
