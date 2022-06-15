@@ -97,7 +97,7 @@ Es gibt verschiedenste defensive Optionen:
 -	Starke Angriffe, die in den auflade-Aktionen Schaden negieren.
 Defensive Optionen werden unterschiedlich gut gegen starke oder schnelle Angriffe funktionieren. So gibt es immer die Möglichkeit für einen perfekt ausgespielten Kampf, indem der Spieler so gut wie keinen Schaden nimmt. Die Schwierigkeit liegt nun darin, herauszufinden was jeder Gegner macht, zwei Waffen zu finden die gut zusammen funktionieren und sich für jeden Gegner die perfekte Strategie zu suchen.
 
-##Symmetrie-/Asymmetrie-Aspekte im Spiel
+## Symmetrie-/Asymmetrie-Aspekte im Spiel
 
 Crimson Mine ist eine reine Single-Player Erfahrung, daher gibt es keine Symmetrie-/Asymmetrie zwischen verschiedenen Spielerparteien, sondern lediglich zwischen dem Spieler und seinen NPC-Gegnern. Hierbei gibt es in Crimson Mine sowohl Symmetrische als auch Asymmetrische Aspekte.
 Symmetrische Aspekte: Der Spieler und alle Gegner folgen demselben grundlegenden Kampfsystem und müssen dieselben Regeln befolgen. Es wird immer gleichzeitig angegriffen, Elemente haben auf beiden Seiten dieselben Effekte und wenn Gegner und Spieler über den gleichen Angriff verfügen wird dieser auch das Exakt selbe verursachen.
