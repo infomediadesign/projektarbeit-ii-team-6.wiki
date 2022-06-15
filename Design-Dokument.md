@@ -129,11 +129,13 @@ Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese
 
 ## Symmetrie-/Asymmetrie-Aspekte im Spiel
 
-Crimson Mine ist eine reine Single-Player Erfahrung, daher gibt es keine Symmetrie-/Asymmetrie zwischen verschiedenen Spielerparteien, sondern lediglich zwischen dem Spieler und seinen NPC-Gegnern. Hierbei gibt es in Crimson Mine sowohl Symmetrische als auch Asymmetrische Aspekte.
+Crimson Mine ist eine reine Single-Player Erfahrung, daher gibt es keine Symmetrie-/Asymmetrie zwischen verschiedenen Spielerparteien, sondern lediglich zwischen dem Spieler und seinen NPC-Gegnern. Hierbei gibt es in Crimson Mine sowohl Symmetrische als auch Asymmetrische Aspekte:
+
 Symmetrische Aspekte: Der Spieler und alle Gegner folgen demselben grundlegenden Kampfsystem und müssen dieselben Regeln befolgen. Es wird immer gleichzeitig angegriffen, Elemente haben auf beiden Seiten dieselben Effekte und wenn Gegner und Spieler über den gleichen Angriff verfügen wird dieser auch das Exakt selbe verursachen.
+
 Asymmetrische Aspekte: Der Spieler muss in der Regel stärker als seine Gegner sein, da er viele hintereinander oder manchmal sogar mehrere gleichzeitig bekämpfen muss. Aufgrund dessen hat der Spieler seinen Gegnern gegenüber einige Vorteile. Zum einen kann der Spieler jederzeit zwei Waffen bei sich tragen, Gegner haben in der Regel keine Waffen, sondern greifen mit anderen Fähigkeiten an und haben daher meist eine kleinere Auswahl an Angriffen als der Spieler. Der Spieler verfügt über einen Heiltrank, wohingegen Gegner (bis auf wenige Ausnahmen) keine Leben regenerieren können. Der Spieler kann seine Auswahl an Angriffen und seine Wahl des Schadenstyps jederzeit anpassen, Gegner haben feste Movesets und sind somit eingeschränkter. Eine weitere Ungleichheit sind die Werte des Spielers und seiner Gegner. Je nach Gegnertyp werden Gegner schlechtere oder bessere Werte als der Spieler haben und von Level zu Level stärker werden. Gegen Ende des Spiels werden so gut wie alle Gegner bessere oder zumindest gleiche Werte wie der Spieler haben, allerdings haben Gegner feste Movesets und so kann der Spieler um diese herum Spielen. Außerdem besitzt der Spieler die Möglichkeit Blutkristalle zu erlangen, diese für permanente Verbesserungen seiner Werte auszugeben und somit konstant zwischen einzelnen Runden stärker zu werden, wohingegen jeder Gegner über das gesamte Spiel hinweg gleich bleiben wird.
 
-Des weiteren gibt es in Crimson Mine eine assymetrie zwischen einzelnen Runden. Durch Zufallsbasierte Mechaniken kann es dazu kommen, dass Spieler unterschiedliche Ressourcen zum Durchspielen haben.
+Des weiteren gibt es in Crimson Mine eine Asymetrie zwischen einzelnen Runden. Durch Zufallsbasierte Mechaniken kann es dazu kommen, dass Spieler unterschiedliche Ressourcen zum Durchspielen haben:
 
 Symmetrie Aspekte: 
 -	Gegner spawnen immer an den gleichen Stellen, haben die gleichen Movesets und Werte.
