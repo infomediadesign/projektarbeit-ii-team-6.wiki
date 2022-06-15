@@ -133,6 +133,22 @@ Crimson Mine ist eine reine Single-Player Erfahrung, daher gibt es keine Symmetr
 Symmetrische Aspekte: Der Spieler und alle Gegner folgen demselben grundlegenden Kampfsystem und müssen dieselben Regeln befolgen. Es wird immer gleichzeitig angegriffen, Elemente haben auf beiden Seiten dieselben Effekte und wenn Gegner und Spieler über den gleichen Angriff verfügen wird dieser auch das Exakt selbe verursachen.
 Asymmetrische Aspekte: Der Spieler muss in der Regel stärker als seine Gegner sein, da er viele hintereinander oder manchmal sogar mehrere gleichzeitig bekämpfen muss. Aufgrund dessen hat der Spieler seinen Gegnern gegenüber einige Vorteile. Zum einen kann der Spieler jederzeit zwei Waffen bei sich tragen, Gegner haben in der Regel keine Waffen, sondern greifen mit anderen Fähigkeiten an und haben daher meist eine kleinere Auswahl an Angriffen als der Spieler. Der Spieler verfügt über einen Heiltrank, wohingegen Gegner (bis auf wenige Ausnahmen) keine Leben regenerieren können. Der Spieler kann seine Auswahl an Angriffen und seine Wahl des Schadenstyps jederzeit anpassen, Gegner haben feste Movesets und sind somit eingeschränkter. Eine weitere Ungleichheit sind die Werte des Spielers und seiner Gegner. Je nach Gegnertyp werden Gegner schlechtere oder bessere Werte als der Spieler haben und von Level zu Level stärker werden. Gegen Ende des Spiels werden so gut wie alle Gegner bessere oder zumindest gleiche Werte wie der Spieler haben, allerdings haben Gegner feste Movesets und so kann der Spieler um diese herum Spielen. Außerdem besitzt der Spieler die Möglichkeit Blutkristalle zu erlangen, diese für permanente Verbesserungen seiner Werte auszugeben und somit konstant zwischen einzelnen Runden stärker zu werden, wohingegen jeder Gegner über das gesamte Spiel hinweg gleich bleiben wird.
 
+Des weiteren gibt es in Crimson Mine eine assymetrie zwischen einzelnen Runden. Durch Zufallsbasierte Mechaniken kann es dazu kommen, dass Spieler unterschiedliche Ressourcen zum Durchspielen haben.
+
+Symmetrie Aspekte: 
+-	Gegner spawnen immer an den gleichen Stellen, haben die gleichen Movesets und Werte.
+-	Spieler verfügen in der Gesamtheit des Spiels über dieselben Ressourcen, nur das Erlangen mancher Ressourcen ist zufallsbasiert.
+-	Spieler können nach jedem Spielversuch in einer Hub-Area ihre Werte verbessern, Waffen freischalten, Items kaufen etc. All dies steht jedem Spieler exakt gleich zur Verfügung für die exakt selben Preise.
+-	Die Level-Struktur ist immer dieselbe, ebenso kommt die Hauptressource des Spiels, die Blutkristalle, an den immer selben Orten vor.
+
+Asymmetrie Aspekte:
+-	Die Anzahl an Blutkristallen, die aus einem Vorkommen abbaubar sind, ist zufallsbasiert
+-	Loot ist zufallsbasiert, Waffen und Rüstungen kommen an den immer selben Orten vor, allerdings ist es zufällig welche Waffe oder Rüstung erscheint.
+
+Fairness:
+Wie gut ein Spieler sich in einem einzelnen Versuch schlägt, ist teilweise von Glück abhängig. Dies liegt in der Natur von Roguelite-Spielen, in denen Loot meist zufallsbasiert ist. Ein einzelner Versuch wird davon beeinflusst, welche Waffen, Rüstungen und Upgrades der Spieler findet, hier kann es selbstverständlich gelegentlich dazu kommen, dass Spieler durch glück einen Vorteil bekommen. Dies ist allerdings statistisch gesehen irrelevant, da alle Spieler dieselben Grundchance besitzen, droprates für Gegenstände sind bei jedem Spieler gleich und so besitzen alle Spieler dieselben Chancen. Individuelle Versuche können teilweise Glückbasiert sein allerdings werden über viele Versuche hinweg alle Spieler dieselben Chancen haben. Zudem bietet das Spiel bietet einem genug Möglichkeiten sehr schlechtes Glück auszugleichen: Am Ende eines jeden Levels gibt es einen Altar, bei dem man gegen eine Bezahlung in Form von Blutkristallen die Schadenstypen seiner Waffen und Upgrades anpassen kann. Grundsätzlich geht es in Crimson Mine hauptsächlich darum, in jedem Versuch, mit dem zu Improvisieren was einem gegeben wird. Man versucht sich für eine Waffen-Kombination und ein Element zu entscheiden und dann die dementsprechenden Upgrades zu nehmen. Wenn man viel Pech hat und nicht das richtige Element auf einer Waffe bekommt, oder eine sehr gute Waffe findet, die aber nicht zu den genommenen Upgrades passt, kann man dies am Altar ändern. Zudem ist das Level einer Waffe zufallsbasiert, lässt sich aber ebenfalls am Altar gegen Bezahlung verbessern.
+
+
 ## Consumables
 
 Dynamit zum sofortigem Abbau von Vorkommen und zerstören von brüchigen Wänden.
