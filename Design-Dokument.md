@@ -119,12 +119,13 @@ Des Weiteren haben Waffen desselben Elements oft ähnliche Effekte die miteinand
 
 ### States, Berechnungsvorschrift, Parameter
 
-Grundschaden: der Basis Wert eines Angriffs; 
-ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde; 
-angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung
-Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 20% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 5 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden. 
-Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese verfügen über einen Rüstungswert, der Schaden prozentual verringert. Eine Einheit Rüstung entspricht einer Schadensreduktion von 5%. Daher wird es nicht Möglich sein einen höheren Rüstungswert als 15 zu erreichen, also eine maximale Schadensreduktion von 75%. Um den tatsächlich ankommenden Schaden auszurechnen, benötigt man folgende Formel: ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.
+- Grundschaden: der Basis Wert eines Angriffs; 
+- ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde
+- angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung
 
+Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 20% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 5 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden. 
+
+Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese verfügen über einen Rüstungswert, der Schaden prozentual verringert. Eine Einheit Rüstung entspricht einer Schadensreduktion von 5%. Daher wird es nicht Möglich sein einen höheren Rüstungswert als 15 zu erreichen, also eine maximale Schadensreduktion von 75%. Um den tatsächlich ankommenden Schaden auszurechnen, benötigt man folgende Formel: ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.
 
 ## Symmetrie-/Asymmetrie-Aspekte im Spiel
 
