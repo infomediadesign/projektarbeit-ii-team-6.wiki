@@ -44,8 +44,6 @@ Nach dem ersten Tod wacht man in einem Raum der Firma auf, nach einem Dialog mit
 Der Spieler ist sichtlich verängstigt und wütend auf die Firma, die ihn mit Lügen in diese Situation gebracht hat und möchte kündigen. Daraufhin erwähnt der Chef das sie von der Krankheit der Tochter wissen und mithilfe der Blutkristalle sie vielleicht retten könnten, wenn der Spieler für die Firma in die Mine geht, Blutkristalle sucht und das Monster im Tiefsten Punkt der Mine besiegt.
 Der Spieler stimmt notgedrungen zu. Nach dem der Spieler das Monster in der Mine besiegt hat gibt es eine letzte cutscene, man steht wieder in der Firma, wo man sieht wie das Monster mit der Maschine verbaut ist und die Kräfte absorbiert werden. Mithilfe der Maschine wird die dem Tode nahe Tochter geheilt und der Spieler bekommt eine sehr große Bezahlung, mit der er vermutlich ausgesorgt hat. Die Familie verlässt das Dorf und man sieht, wie im Hintergrund der rote Nebel aus der Mine austritt, hier endet das Spiel.
 
- 
-
 # Kernmechaniken
 
 ## Gameplayloop
@@ -99,20 +97,26 @@ Es gibt verschiedenste defensive Optionen:
 -	Starke Angriffe, die in den auflade-Aktionen Schaden negieren.
 Defensive Optionen werden unterschiedlich gut gegen starke oder schnelle Angriffe funktionieren. So gibt es immer die Möglichkeit für einen perfekt ausgespielten Kampf, indem der Spieler so gut wie keinen Schaden nimmt. Die Schwierigkeit liegt nun darin, herauszufinden was jeder Gegner macht, zwei Waffen zu finden die gut zusammen funktionieren und sich für jeden Gegner die perfekte Strategie zu suchen.
 
-# Consumables
+##Symmetrie-/Asymmetrie-Aspekte im Spiel
+
+Crimson Mine ist eine reine Single-Player Erfahrung, daher gibt es keine Symmetrie-/Asymmetrie zwischen verschiedenen Spielerparteien, sondern lediglich zwischen dem Spieler und seinen NPC-Gegnern. Hierbei gibt es in Crimson Mine sowohl Symmetrische als auch Asymmetrische Aspekte.
+Symmetrische Aspekte: Der Spieler und alle Gegner folgen demselben grundlegenden Kampfsystem und müssen dieselben Regeln befolgen. Es wird immer gleichzeitig angegriffen, Elemente haben auf beiden Seiten dieselben Effekte und wenn Gegner und Spieler über den gleichen Angriff verfügen wird dieser auch das Exakt selbe verursachen.
+Asymmetrische Aspekte: Der Spieler muss in der Regel stärker als seine Gegner sein, da er viele hintereinander oder manchmal sogar mehrere gleichzeitig bekämpfen muss. Aufgrund dessen hat der Spieler seinen Gegnern gegenüber einige Vorteile. Zum einen kann der Spieler jederzeit zwei Waffen bei sich tragen, Gegner haben in der Regel keine Waffen, sondern greifen mit anderen Fähigkeiten an und haben daher meist eine kleinere Auswahl an Angriffen als der Spieler. Der Spieler verfügt über einen Heiltrank, wohingegen Gegner (bis auf wenige Ausnahmen) keine Leben regenerieren können. Der Spieler kann seine Auswahl an Angriffen und seine Wahl des Schadenstyps jederzeit anpassen, Gegner haben feste Movesets und sind somit eingeschränkter. Eine weitere Ungleichheit sind die Werte des Spielers und seiner Gegner. Je nach Gegnertyp werden Gegner schlechtere oder bessere Werte als der Spieler haben und von Level zu Level stärker werden. Gegen Ende des Spiels werden so gut wie alle Gegner bessere oder zumindest gleiche Werte wie der Spieler haben, allerdings haben Gegner feste Movesets und so kann der Spieler um diese herum Spielen. Außerdem besitzt der Spieler die Möglichkeit Blutkristalle zu erlangen, diese für permanente Verbesserungen seiner Werte auszugeben und somit konstant zwischen einzelnen Runden stärker zu werden, wohingegen jeder Gegner über das gesamte Spiel hinweg gleich bleiben wird.
+
+## Consumables
 
 Dynamit zum sofortigem Abbau von Vorkommen und zerstören von brüchigen Wänden.
 Streichhölzer
 Healing
 Drill, zum abbauen der riesen Vorkommen
 
-# Ressourcen und Upgrades
+## Ressourcen und Upgrades
 
 Bloodcrystals haben verschiedene Qualitätsstufen. In jedem Minenabschnitt gibt es eine Festgelegte Qualistufe, wird von Abschnitt zu Abschnitt größer. Bessere Upgrades können erst mit besseren Bloodcrystals freigeschaltet werden.
 Verbesserbarer Heiltrank, vielleicht auch mit extra Ressource (Corrupted Tree von dem Man eine Rote Frucht) oder einfach käuflich verbesserbar in hub
 Upgrades: Upgrades, die je mit einem Schadenstyp skalieren. Wenn der Spieler ein Upgrade findet, sucht er sich einen der Schadenstypen aus und bekommt darauf ein Upgrade, oder Upgrade ist immer festgelegt ein Typ.
 
-# Spezial Fähigkeiten
+## Spezial Fähigkeiten
 
 * Schwimmen: Es könnten Abschnitte einer Stage von einem Fluss blockiert werden oder eine kleine Insel sich in einem See befinden, wo mehr Loot ist und man nur durch eine Schwimmen-Fähigkeit hinkommt.
 * Klettern: Es könnte höhergelegene Abschnitte geben, die man nur durch Klettern erreichen kann.
