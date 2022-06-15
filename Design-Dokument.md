@@ -89,23 +89,36 @@ Gameplay an sich nicht sonderlich fordernd, looten und gameplay in level recht s
 
 Jede Kampfrunde besteht aus vier Aktionen, beide Parteien wählen gleichzeitig ihre Aktionen aus und führen sie auch gleichzeitig durch. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei bis vier Aktionen. Spieler können jederzeit zwei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln.
 Jede Waffe hat schnelle sowie starke Attacken, synergiert aber unterschiedlich gut mit diesen. Schnelle und Starke Waffen können mit ihren Angriffen Effekte übertragen, die vom jeweils anderen Waffentyp ausgelöst werden können. Das Ziel eines Kampfes ist es, unterschiedliche Synergien und Effekte der unterschiedlichen Waffen und Angriffstypen auszulösen und dabei das Aktionssystem clever auszunutzen. 
+
 Ablauf einer Runde:
+
 Der Spieler entscheidet für jede der vier Aktionen einen Angriff, bei starken Angriffen werden mindestens zwei Aktionen benötigt. Zwischen jedem planmäßig auszuführenden Angriff kann der Spieler seine Waffe wechseln. Nach dem alle Aktionen belegt wurden drückt der Spieler einen bestätigungs-Button und beide Parteien führen gleichzeitig ihre Aktionen aus.
-Beispiel: Ein Dolch, der mit einer schnellen Attacke einen stapelbaren Effekt auf den Gegner überträgt, der von einer starken Attacke ausgelöst wird und extra Schaden anrichtet. Der Spieler nutzt die erste Kampfrunde, um viermal diese Attacke zu benutzen und so den Effekt viermal auf den Gegner zu übertragen, in der zweiten Runde wechselt der Spieler zu seinem starken Zweihandschwert und benutzt alle 4 Aktionen für einen vernichtenden Angriff, zusammen mit dem Zusatzschaden des Dolch-Effektes wird der Gegner besiegt.
+
+Beispiel: 
+
+Ein Dolch, der mit einer schnellen Attacke einen stapelbaren Effekt auf den Gegner überträgt, der von einer starken Attacke ausgelöst wird und extra Schaden anrichtet. Der Spieler nutzt die erste Kampfrunde, um viermal diese Attacke zu benutzen und so den Effekt viermal auf den Gegner zu übertragen, in der zweiten Runde wechselt der Spieler zu seinem starken Zweihandschwert und benutzt alle 4 Aktionen für einen vernichtenden Angriff, zusammen mit dem Zusatzschaden des Dolch-Effektes wird der Gegner besiegt.
 Gegner haben vorhersagbare Angriffsmuster. Ein Golem wird so gut wie immer eine starke Attacke benutzen und ein Goblin (oder ähnliches) immer schnelle. So können geübte Spieler um die Gegnertypen herumspielen. 
+
 Es gibt verschiedenste defensive Optionen: 
+
 -	einfache Blocks, die während der Aktion, in der sie ausgeführt werden Schaden negieren.
 -	Schnelle Angriffe die den Schaden des Gegners für gewisse Zeit reduzieren
 -	Starke Angriffe, die in den auflade-Aktionen Schaden negieren.
 -	In seltenen Fällen wird es Möglichkeiten geben durch das Verursachen von Schaden Leben zu regenerieren
+
 Defensive Optionen werden unterschiedlich gut gegen starke oder schnelle Angriffe funktionieren. So gibt es immer die Möglichkeit für einen perfekt ausgespielten Kampf, indem der Spieler so gut wie keinen Schaden nimmt. Die Schwierigkeit liegt nun darin, herauszufinden was jeder Gegner macht, zwei Waffen zu finden die gut zusammen funktionieren und sich für jeden Gegner die perfekte Strategie zu suchen.
+
 Es gibt fünf verschiedene Schadenstypen: Physisch/Blut, Eis/Wasser, Erde, Feuer und Pflanze
 Der Spieler findet in den Leveln Powerups und kann sich dann jeweils für einen der Schadenstypen entscheiden, mit jedem genommenen Powerup wird der jeweilige Schadenstyp stärker. Der angerichtete Schadenstyp richtet sich nach der ausgerüsteten Waffe, diese haben einen festgelegten Schadenstyp, der mit den genommenen Powerups skaliert.
+
 An folgende generelle Regeln halten sich alle Waffen:
 -	Waffen haben 4 Moves, diese können folgenden primären Nutzen haben: Schaden, defensiv/Abwehr, utility/set up (generell nützliche Effekte wie buffs und debuffs, Effekte, von denen die sekundäre Waffe profitieren könnte).
 -	Moves haben keine Cooldowns.
+
 Des Weiteren haben Waffen desselben Elements oft ähnliche Effekte die miteinander synergieren. In selteneren Fällen synergieren allerdings auch Waffen mit verschiedenen Elementen miteinander.
-States, Berechnungsvorschrift, Parameter
+
+### States, Berechnungsvorschrift, Parameter
+
 Grundschaden: der Basis Wert eines Angriffs; 
 ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde; 
 angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung
