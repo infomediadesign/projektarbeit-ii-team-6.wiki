@@ -1,15 +1,20 @@
 # Setting / Lore / Narrative
 
+Genre:
+
 Crimson Mine ist ein Top-Down Rogue-lite Spiel mit rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
 
-Ziel-/Konfliktdarstellung: Ein Familienvater lässt sich auf einen Pakt mit einer ausbeuterischen Firma ein, die verspricht seine Todkranke Tochter zu retten. Um sich den irrsinnigen Reichtum einer mysteriösen Mine zu sichern, beutet die Firma den verzweifelten, vom Spieler kontrollierten, Vater aus und schickt ihn auf der Suche nach Blutkristallen in den fast sicheren Tod.
+Ziel-/Konfliktdarstellung: 
 
-Unser Spiel Crimson Mine spielt in einer Fantasy Welt, die sich stark an der Realität des 19. Jahrhunderts orientiert. 
-Es existiert ein Europa ähnlicher Kontinent, in dem es vor allem Monarchien herrschen, starke Gesellschaftliche Spaltung mit vielen Menschen in Armut.
-Amerika inspirierter Kontinent, der sich nun mitten in der Kolonialisierung befindet. Viele wertvolle Rohstoffe, daher sehr attraktiv für viele Menschen, es gibt eine Art „American Dream“ auf eine bessere Zukunft im neu entdeckten Kontinent.
-Low Fantasy, Magie nicht bekannt oder verbreitet. Einzige bekannte Quelle ist beim Handlungsort des Spiels.
-Auf dem neuen Kontinent hat sich noch keine wirkliche eigene Regierung gebildet, wir befinden uns in den Anfängen der Kolonialisierung. Viele verschiedene Staaten oder mächtige, reiche Einzelpersonen/Firmen versuchen unabhängig voneinander Fuß zu fassen und befinden sich in einem Machtkampf.
-Technologischer Stand: 19. Jahrhundert der Erde.
+Ein Familienvater lässt sich auf einen Pakt mit einer ausbeuterischen Firma ein, die verspricht seine Todkranke Tochter zu retten. Um sich den irrsinnigen Reichtum einer mysteriösen Mine zu sichern, beutet die Firma den verzweifelten, vom Spieler kontrollierten, Vater aus und schickt ihn auf der Suche nach Blutkristallen in den fast sicheren Tod.
+
+Crimson Mine spielt in einer Fantasy Welt, die sich stark an der Realität des 19. Jahrhunderts orientiert. 
+Es existiert ein Europa ähnlicher Kontinent namens Eulara, in dem vor allem Monarchien herrschen und es eine starke Gesellschaftliche Spaltung, mit vielen Menschen in Armut gibt.
+Ein zweiter, von Amerika inspirierter, Kontinent namens Amalthea wurde vor einiger Zeit endteckt und befindet sich nun mitten in der Kolonialisierung. Amalthea beherbegt viele wertvolle Rohstoffe und ist daher sehr attraktiv für viele Menschen, es gibt eine Art „American Dream“ auf eine bessere Zukunft im neu entdeckten Kontinent.
+
+Auf Amalthea hat sich noch keine wirkliche eigene Regierung gebildet. Viele verschiedene Staaten oder mächtige, reiche Einzelpersonen/Firmen versuchen unabhängig voneinander Fuß zu fassen und befinden sich in einem Machtkampf.
+
+Technologischer Stand: 19. Jahrhundert der Erde. Magie ist nicht sonderlich bekannt oder verbreitet. Die einzige bekannte Quelle ist beim Handlungsort des Spiels.
 
 ## Magie/Blutkristalle
 
