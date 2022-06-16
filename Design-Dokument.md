@@ -29,7 +29,7 @@ Mit der Lore erklärbare Gegnerdesigns:
 -	Elementar Wesen „Geister“
 -	Monster aus einem beliebigen Material wie beispielsweise der Golem aus Stein, Ent aus Holz, elementare „Golems“ aus beispielsweise Eis. Da das Monster quasi allem unbelebten einen Willen einhauchen und für sich Kämpfen lassen kann, gehen auch so etwas wie Zombies, Skelette etc.
 -	Reale oder Fantasie Kreaturen die in unser Fantasy-Setting halt passen. Wie beispielsweise der Wendigo, Wölfe, Bären, denke das viele Monster aus dem The Witcher Universum auch passen könnten. 
--	Geister von verstorbenen Cultists, in der Mine verstorbene Menschen, Geister von allen beliebigen Monstern, Geister sollten so „physisch“ wie möglich sein (also man soll erkennen, dass man sie anfassen könnte, sonst ergibt es keinen Sinn, dass man ihnen mit beispielsweise einem Schwert Schaden macht)
+-	Geister von verstorbenen Kultisten, in der Mine verstorbene Menschen, Geister von allen beliebigen Monstern, Geister sollten so „physisch“ wie möglich sein (also man soll erkennen, dass man sie anfassen könnte, sonst ergibt es keinen Sinn, dass man ihnen mit beispielsweise einem Schwert Schaden macht)
 
 ## Die Firma
 
@@ -202,7 +202,7 @@ Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level 
 Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
 Hier ein Beispiel eines Gegners:
 
-Cultist, Leben: 300; Initiative: Angriffe/Aktionen:
+Kultisten, Leben: 300; Initiative: Angriffe/Aktionen:
 
 1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
 2.	(Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
