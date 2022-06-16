@@ -85,7 +85,7 @@ Refill Heiltrank bei jedem neuen Minenabschnitt, vielleicht sogar bei jeder Stag
 
 Gameplay an sich nicht sonderlich fordernd, looten und gameplay in level recht simpel, tiefe kommt von konstanten Entscheidungen, die der Spieler zu treffen hat. Jede Stage der Mine ist in viele einzelne Räume mit unterschiedlichem Loot unterteilt. Räume werden visuell andeuten, welchen Loot sie beinhalten, beispielsweise Heilung, auffüllen des Sauerstoffes, Waffen, Rüstungen oder Upgrades. Aufgrund des dauerhaften Zeitdruckes, ausgelöst durch den Nebel, haben Spieler nicht die Zeit alles in einer Stage zu bekommen. So werden die verschiedenen Ressourcen des Spiels an unterschiedliche Orte verlagert, aber von denselben Spieler-Ressourcen abhängig gemacht, sodass der Spieler sich konstant dafür entscheiden muss was gerade wichtiger ist und was aus einer Stage er mitnehmen sollte. 
 
-## Kampsystem
+## Kampfsystem
 
 Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit drei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich.
 
@@ -176,6 +176,19 @@ Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese
 ##### Druidenstab, Angriffe:
 1.	(Stark) Heile alle momentan auf dir liegenden Statuseffekte.
 2.	(Stark) Konsumiere alle Statuseffekte aller Gegner, richte pro Instanz 5 Schaden an und heile dich um den Schaden.
+
+### Gegner
+
+Jeder Gegner wird ein individuelles, festgelegtes Moveset an Angriffen/Aktionen besitzen, dabei können Gegner teilweise dieselben Angriffe/Aktionen besitzen wie die der Waffen des Spielers, Gegner können allerdings auch Angriffe/Aktionen besitzen, die dem Spieler nicht zu Verfügung stehen.
+Die Werte der Angriffe/Aktionen von Gegnern werden einen bestimmten Grundwert haben und dann von Level zu Level steigen, dies wird über dieselben Formeln wie im Kapitel States, Berechnungsvorschrift, Parameter berechnet, Gegner werden also von Level zu Level mehr Powerups bekommen.
+Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level steigen wird.
+Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
+Hier ein Beispiel eines Gegners:
+
+Cultist, Leben: 300; Initiative: Angriffe/Aktionen:
+
+1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
+2.	(Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
 
 ## Symmetrie-/Asymmetrie-Aspekte im Spiel
 
