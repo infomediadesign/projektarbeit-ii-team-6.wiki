@@ -101,6 +101,8 @@ Waffen haben zwei verschiedene Angriffe/Aktionen. Angriffe/Aktionen haben keine 
 
 ### States, Berechnungsvorschrift, Parameter
 
+Alle Werte in den folgenden Kapiteln sind exemplarisch gewählt und noch nicht balanciert. Die Formeln zur Schadensberechnung folgen ebenfalls erstmal exemplarischen Prozentwerten und sind später aus Balancing-Gründen leicht anpassbar.
+
 - Grundschaden: der Basis Wert eines Angriffs.
 - ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde.
 - angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung.
