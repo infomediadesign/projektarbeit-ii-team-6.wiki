@@ -87,7 +87,7 @@ Gameplay an sich nicht sonderlich fordernd, looten und gameplay in level recht s
 
 ## Kampsystem
 
-Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit 4 Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich.
+Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit drei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich.
 
 Ablauf einer Runde:
 
