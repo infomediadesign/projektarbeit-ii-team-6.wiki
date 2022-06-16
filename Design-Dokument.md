@@ -50,7 +50,7 @@ Der Spieler stimmt notgedrungen zu. Nach dem der Spieler das Monster in der Mine
 
 Upgraden und Equipen: Der Spieler startet immer im Dorf (Hub). In diesem gibt es verschiedene NPCs, die dem Spieler permanente Upgrades etc. im Tausch für Blutkristalle bieten:
 
-•	Verbessern der Attribute des Spielers (dauerhaft).
+•	Verbessern der Attribute des Spielers (dauerhaft). Diese sind:
 
 •	In der Mine gefundene Blueprints umwandeln (Können nun in der Mine als reguläre Waffen gefunden werden).
 
@@ -60,7 +60,9 @@ Upgraden und Equipen: Der Spieler startet immer im Dorf (Hub). In diesem gibt es
 
 Der Spieler kann zu jedem Zeitpunkt die Mine betreten und so einen Run starten. 
 
-Looten und Kämpfen: In der Mine looten Spieler Blutkristalle und suchen Upgrades und Waffen zum Bekämpfen der Gegner. Die Mine ist unterteilt in viele Stages, Gegner werden von Stage zu Stage stärker und der Loot besser, zudem gibt es einen tödlichen, von Stage zu Stage stärker werdenden Nebel, der den Spieler langsam ersticken lässt. Alle ca. 10 Stages betritt der Spieler einen neuen Minenabschnitt, hier kann der Spieler sich entweder dazu entscheiden, die Mine durch ein Loren System zu verlassen, um seinen Loot zu sichern (und startet wieder im Dorf), oder aber weiterzugehen, um noch mehr Loot zu bekommen. Wenn der Spieler sich entscheidet die Mine zu verlassen kassiert die Firma alle Waffen und Upgrades ein, die Blutkristalle kann der Spieler nach Bedarf ausgeben. Beim Tod des Spielers verliert dieser sämtlichen momentan gehaltenen Loot und respawnt im Dorf, ein Teil des Loots kann bei der Leiche des Spielers in der Mine gerettet werden, bei erneutem vorzeitigen Tod despawnt die Leiche. Durch viele Runs wird der Spieler langsam stärker und kann immer tiefer in die Mine vordringen.
+Looten und Kämpfen: In der Mine looten Spieler Blutkristalle, suchen Powerups, Waffen und Rüstungen zum Bekämpfen der Gegner. Die Mine ist unterteilt in viele Level, Gegner werden von Level zu Level stärker und der Loot besser, zudem gibt es einen tödlichen, von Level zu Level stärker werdenden Nebel, der den Spieler langsam ersticken lässt. Am Ende eines jeden Levels kann der Spieler sich entweder dazu entscheiden, die Mine durch ein Loren System zu verlassen, um seinen Loot zu sichern (und startet wieder im Dorf), oder aber weiterzugehen, um noch mehr Loot zu bekommen. Wenn der Spieler sich entscheidet die Mine zu verlassen kassiert die Firma alle Waffen und Powerups ein, die Blutkristalle kann der Spieler nach Bedarf ausgeben. Beim Tod des Spielers verliert dieser sämtlichen momentan gehaltenen Loot und respawnt im Dorf, ein Teil der verlorenen Blutkristalle kann bei der Leiche des Spielers in der Mine gerettet werden, bei erneutem vorzeitigen Tod despawnt die Leiche. Durch viele Runs wird der Spieler langsam stärker und kann immer tiefer in die Mine vordringen.
+
+Ziel des Spiels ist zum untersten Level vorzudringen und den dort residierenden Endboss zu besiegen.
 
 ## Level Design / Gameplay 
 
