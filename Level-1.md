@@ -1,3 +1,9 @@
+# Tile Atlas
+![Tile Atlas](https://cdn.discordapp.com/attachments/976066442384539688/987056132004647023/TileAtlas.png)
+# Spritesheets
+![Spritesheets](https://cdn.discordapp.com/attachments/976066442384539688/987056131648151653/Entities.png)
+# Level1
+![level1](https://cdn.discordapp.com/attachments/976066442384539688/987071565478916116/level1chunks_mockup.png)
 # Im Folgenden wird das erste Level von Crimson Mine beschrieben.
 <br>
 
