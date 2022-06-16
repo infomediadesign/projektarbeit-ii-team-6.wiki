@@ -1,6 +1,6 @@
 # Setting / Lore / Narrative
 
-Crimson Mine ist ein Top-Down Rogue-like Spiel mit rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
+Crimson Mine ist ein Top-Down Rogue-lite Spiel mit rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
 
 Ziel-/Konfliktdarstellung: Ein Familienvater lässt sich auf einen Pakt mit einer ausbeuterischen Firma ein, die verspricht seine Todkranke Tochter zu retten. Um sich den irrsinnigen Reichtum einer mysteriösen Mine zu sichern, beutet die Firma den verzweifelten, vom Spieler kontrollierten Vater aus und schickt ihn auf der Suche nach Blutkristallen in den fast sicheren Tod.
 
