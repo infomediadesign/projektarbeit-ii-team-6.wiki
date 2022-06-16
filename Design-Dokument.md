@@ -8,6 +8,8 @@ Ziel-/Konfliktdarstellung:
 
 Ein Familienvater lässt sich auf einen Pakt mit einer ausbeuterischen Firma ein, die verspricht seine Todkranke Tochter zu retten. Um sich den irrsinnigen Reichtum einer mysteriösen Mine zu sichern, beutet die Firma den verzweifelten, vom Spieler kontrollierten, Vater aus und schickt ihn auf der Suche nach Blutkristallen in den fast sicheren Tod.
 
+Allgemeines zum Worldbuilding:
+
 Crimson Mine spielt in einer Fantasy Welt, die sich stark an der Realität des 19. Jahrhunderts orientiert. 
 Es existiert ein Europa ähnlicher Kontinent namens Eulara, in dem vor allem Monarchien herrschen und es eine starke Gesellschaftliche Spaltung, mit vielen Menschen in Armut gibt.
 Ein zweiter, von Amerika inspirierter, Kontinent namens Amalthea wurde vor einiger Zeit endteckt und befindet sich nun mitten in der Kolonialisierung. Amalthea beherbegt viele wertvolle Rohstoffe und ist daher sehr attraktiv für viele Menschen, es gibt eine Art „American Dream“ auf eine bessere Zukunft im neu entdeckten Kontinent.
