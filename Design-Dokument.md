@@ -87,45 +87,95 @@ Gameplay an sich nicht sonderlich fordernd, looten und gameplay in level recht s
 
 ## Kampsystem
 
-Jede Kampfrunde besteht aus vier Aktionen, beide Parteien wählen gleichzeitig ihre Aktionen aus und führen sie auch gleichzeitig durch. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei bis vier Aktionen. Spieler können jederzeit zwei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln.
-Jede Waffe hat schnelle sowie starke Attacken, synergiert aber unterschiedlich gut mit diesen. Schnelle und Starke Waffen können mit ihren Angriffen Effekte übertragen, die vom jeweils anderen Waffentyp ausgelöst werden können. Das Ziel eines Kampfes ist es, unterschiedliche Synergien und Effekte der unterschiedlichen Waffen und Angriffstypen auszulösen und dabei das Aktionssystem clever auszunutzen. 
+Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit 4 Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich.
 
 Ablauf einer Runde:
 
-Der Spieler entscheidet für jede der vier Aktionen einen Angriff, bei starken Angriffen werden mindestens zwei Aktionen benötigt. Zwischen jedem planmäßig auszuführenden Angriff kann der Spieler seine Waffe wechseln. Nach dem alle Aktionen belegt wurden drückt der Spieler einen bestätigungs-Button und beide Parteien führen gleichzeitig ihre Aktionen aus.
+Der Spieler entscheidet für jede der zwei Aktionen einen Angriff. Zwischen jedem planmäßig auszuführenden Angriff kann der Spieler seine Waffe wechseln. Nach dem alle Aktionen belegt wurden drückt der Spieler einen bestätigungs-Button und alle Parteien führen nach der Initiativ-Reihenfolge ihre Angriffe aus.
 
-Beispiel: 
-
-Ein Dolch, der mit einer schnellen Attacke einen stapelbaren Effekt auf den Gegner überträgt, der von einer starken Attacke ausgelöst wird und extra Schaden anrichtet. Der Spieler nutzt die erste Kampfrunde, um viermal diese Attacke zu benutzen und so den Effekt viermal auf den Gegner zu übertragen, in der zweiten Runde wechselt der Spieler zu seinem starken Zweihandschwert und benutzt alle 4 Aktionen für einen vernichtenden Angriff, zusammen mit dem Zusatzschaden des Dolch-Effektes wird der Gegner besiegt.
-Gegner haben vorhersagbare Angriffsmuster. Ein Golem wird so gut wie immer eine starke Attacke benutzen und ein Goblin (oder ähnliches) immer schnelle. So können geübte Spieler um die Gegnertypen herumspielen. 
-
-Es gibt verschiedenste defensive Optionen: 
-
--	einfache Blocks, die während der Aktion, in der sie ausgeführt werden Schaden negieren.
--	Schnelle Angriffe die den Schaden des Gegners für gewisse Zeit reduzieren
--	Starke Angriffe, die in den auflade-Aktionen Schaden negieren.
--	In seltenen Fällen wird es Möglichkeiten geben durch das Verursachen von Schaden Leben zu regenerieren
-
-Defensive Optionen werden unterschiedlich gut gegen starke oder schnelle Angriffe funktionieren. So gibt es immer die Möglichkeit für einen perfekt ausgespielten Kampf, indem der Spieler so gut wie keinen Schaden nimmt. Die Schwierigkeit liegt nun darin, herauszufinden was jeder Gegner macht, zwei Waffen zu finden die gut zusammen funktionieren und sich für jeden Gegner die perfekte Strategie zu suchen.
-
-Es gibt fünf verschiedene Schadenstypen: Physisch/Blut, Eis/Wasser, Erde, Feuer und Pflanze
+Es gibt fünf verschiedene Schadenstypen: Physisch/Blut, Eis/Wasser, Erde/Metall, Feuer und Natur/Pflanze
 Der Spieler findet in den Leveln Powerups und kann sich dann jeweils für einen der Schadenstypen entscheiden, mit jedem genommenen Powerup wird der jeweilige Schadenstyp stärker. Der angerichtete Schadenstyp richtet sich nach der ausgerüsteten Waffe, diese haben einen festgelegten Schadenstyp, der mit den genommenen Powerups skaliert.
 
 An folgende generelle Regeln halten sich alle Waffen:
--	Waffen haben 4 Moves, diese können folgenden primären Nutzen haben: Schaden, defensiv/Abwehr, utility/set up (generell nützliche Effekte wie buffs und debuffs, Effekte, von denen die sekundäre Waffe profitieren könnte).
--	Moves haben keine Cooldowns.
-
-Des Weiteren haben Waffen desselben Elements oft ähnliche Effekte die miteinander synergieren. In selteneren Fällen synergieren allerdings auch Waffen mit verschiedenen Elementen miteinander.
+Waffen haben zwei verschiedene Angriffe/Aktionen. Angriffe/Aktionen haben keine Abklingzeiten. 
 
 ### States, Berechnungsvorschrift, Parameter
 
-- Grundschaden: der Basis Wert eines Angriffs; 
-- ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde
-- angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung
+- Grundschaden: der Basis Wert eines Angriffs.
+- ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde.
+- angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung.
 
-Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 20% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 5 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden. 
+Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 20% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 5 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden. Nach derselben Formel richten sich Heilungen und Schilde, die wieder mit ihrem jeweiligen Element skalieren.
 
 Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese verfügen über einen Rüstungswert, der Schaden prozentual verringert. Eine Einheit Rüstung entspricht einer Schadensreduktion von 5%. Daher wird es nicht Möglich sein einen höheren Rüstungswert als 15 zu erreichen, also eine maximale Schadensreduktion von 75%. Um den tatsächlich ankommenden Schaden auszurechnen, benötigt man folgende Formel: ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.
+
+### Statuseffekte und sonstige Sondereffekte
+
+#### Brennen (Statuseffekt):
+
+-	Das Opfer fängt an zu brennen, erleidet zum Ende jeder Runde 10 Schaden und verliert sofort an Rüstungswert um 1, mit jeder zusätzlichen Runde, in der das Opfer brennt, sinkt dessen Rüstung um 1.  Wie lange dieser Effekt hält, hängt von der Attacke ab. Wiederholte, gleiche Angriffe können die Dauer von brennen stapeln.
+-	Wenn das Opfer für eine volle Runde nicht mehr brennt, stellt es seine Rüstung vollständig wieder her.
+
+#### Bluten (Statuseffekt):
+-	Das Opfer fängt an zu bluten und erleidet zum Ende jeder Runde 8 Schaden, dieser Effekt ist bis zu 4-mal stapelbar, ein Stapel baut sich nach 2 Runden ab.
+
+#### Kritische Treffer (Sondereffekt):
+-	Ein Effekt der den Schaden eines Angriffs um 200% verstärkt.
+
+#### Kälte:
+
+-	Das Opfer verursacht mit allen seinen Angriffen 20% weniger Schaden. Dieser Effekt lässt sich bis zu drei Mal Stapeln und hält für 4 Runden. Eingefrorene Gegner sind immun gegen Kälte.
+
+#### Einfrieren:
+-	Das Opfer kann für 2 Runden keine Aktionen ausführen. Wird das Opfer innerhalb dieser Zeit angegriffen, richtet dieser Angriff doppelten Schaden an und der Effekt verschwindet.
+
+### Waffen
+
+#### Feuer
+
+##### Feuerdolch, Angriffe:
+1. (Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
+2. (Schnell) Richte dem Opfer 15 Schaden an, dieser Angriff landet einen kritischen Treffer, wenn das Opfer brennt.
+
+##### Feuerstab, Angriffe:
+1. (Stark) Verbrenne alle am Kampf beteiligten Gegner für 4 Runden 
+2. (Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
+
+#### Physisch/Blut
+
+##### Dolch, Angriffe:
+1.	(Schnell) Richte am Opfer 5 Schaden an und schlage eine blutende Wunde.
+2.	(Schnell) Richte dem Gegner für jede Instanz bluten 5 Schaden an.
+
+##### Blutmagiestab, Angriffe:
+1.	(Stark) Alle Schadensbasierten Statuseffekte können für die nächsten 10 Runden mit einer 50% Chance einen kritischen Treffer landen.
+2.	(Stark) (Stark) Für die nächsten 5 Runden richten alle schellen Angriffe halben Schaden an, Statuseffekte dieser Angriffe werden allerdings doppelt auf den Gegner übertragen
+
+#### Wasser/Eis
+
+##### Wasserstab, Angriffe:
+1.	(Stark) Lasse es für 3 Runden Regnen, beim Ende einer Runde wird jedem am Kampf Beteiligtem Gegner ein Stapel Kälte zugefügt. 
+2.	(Stark) Schieße eine Welle aus Eis auf den Gegner, verursache 5 Schaden für jeden Stapel Kälte, die auf dem Gegner liegt, Wenn der Gegner 3 Stapel Kälte hat, friere ihn ein. 
+
+##### Eis Speer, Angriffe:
+3.	(Schnell) Verursache 10 Schaden und eine Instanz Kälte, plus 5 Schaden für jede Instanz Kälte, die bereits auf dem Gegner liegt.
+4.	(Stark) Konsumiere alle Kälte Instanzen eines Gegners und Heile dich Jeweils um 20.
+
+#### Erde/Metall
+
+##### Eisenhammer, Angriffe:
+1.	(Stark) Verursache dem Gegner 25 Schaden, dieser Angriff trifft kritisch, wenn der Gegner Handlungsunfähig ist.
+2.	(Stark) Schlage auf den Boden und verursache ein Erdbeben, alle am Kampf Beteiligten Gegner erhalten 20 Schaden und verlieren x Initiative für den Rest des Kampfes.
+
+##### Stab der Erde, Angriffe:
+1.	(Stark) Umgib dich mit einem Schild aus Erde und Metall, erhalte 25 Zusätzliche Leben für 2 Runden. 
+2.	(Stark) Konsumiere deinen Schild und schieße metallene Stacheln auf alle Gegner deiner Wahl. Für jeden Punkt Schild steht dir ein Schadenspunkt zur Verfügung, der Schaden wird auf alle Gegner gleichmäßig (aufgerundet) aufgeteilt.
+
+#### Natur/Pflanze
+
+##### Druidenstab, Angriffe:
+1.	(Stark) Heile alle momentan auf dir liegenden Statuseffekte.
+2.	(Stark) Konsumiere alle Statuseffekte aller Gegner, richte pro Instanz 5 Schaden an und heile dich um den Schaden.
 
 ## Symmetrie-/Asymmetrie-Aspekte im Spiel
 
