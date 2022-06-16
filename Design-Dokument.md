@@ -2,7 +2,7 @@
 
 Genre:
 
-Crimson Mine ist ein Top-Down Rogue-lite Spiel mit rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
+Crimson Mine ist ein Top-Down Rogue-lite Spiel mit einem rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
 
 Ziel-/Konfliktdarstellung: 
 
