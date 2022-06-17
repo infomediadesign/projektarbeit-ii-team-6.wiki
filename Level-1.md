@@ -66,4 +66,4 @@ Das erste Level dient als eine Art Tutorial, das den Spieler mit verschiedensten
 ### Narrative Elemente:
 > •	Siehe Gamedesigndokument<br>
 ### Gameplay Elemente:
-> •	Siehe Spielbaren Prototyp<br>
+> •	Siehe Spielbaren Prototyp und Gamedesigndokument<br>
