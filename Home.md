@@ -7,3 +7,9 @@ Ein Familienvater lässt sich auf einen Pakt mit einer ausbeuterischen Firma ein
 >Klicke [hier](https://github.com/infomediadesign/projektarbeit-ii-team-6/wiki/Design-Dokument) um das Designdokument zu sehen.
 
 >Klicke [hier](https://github.com/infomediadesign/projektarbeit-ii-team-6/wiki/Level-1) um die textuelle Beschreibung des ersten Levels zu sehen.
+
+
+Arbeitsanteile:<br>
+Linus: [Gamedesigndokument](https://github.com/infomediadesign/projektarbeit-ii-team-6/wiki/Design-Dokument), [Levelbeschreibung](https://github.com/infomediadesign/projektarbeit-ii-team-6/wiki/Level-1) <br>
+Laura: [Charaktere und Gegner](https://github.com/infomediadesign/projektarbeit-ii-team-6/wiki/Level-1) <br>
+Lucas: [Umgebung](https://github.com/infomediadesign/projektarbeit-ii-team-6/wiki/Level-1) <br>
