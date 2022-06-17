@@ -71,28 +71,72 @@ Looten und Kämpfen: In der Mine looten Spieler Blutkristalle, suchen Powerups, 
 
 Ziel des Spiels ist zum untersten Level vorzudringen und den dort residierenden Endboss zu besiegen.
 
-## Level Design / Gameplay 
+## Mechaniken
 
-Top down, tile based. 
-Zufällig platzierte Blutkristallvorkommen, enthalten eine zufällige Anzahl an Blutkristallen, Anzahl wird visuell angedeutet. An Wänden können ebenfalls Blutkristalle spawnen. Der Spieler kann diese mit einer Spitzhacke looten. Des Weiteren hat der Spieler eine Schaufel, mit der er tiles aus Erde aus dem Weg räumen kann.
-In der ersten Stage spawned am Eingang immer eine zufällige Waffe.
-In jedem Minenabschnitt gibt es eine mindest-und-maximal Anzahl an Gegnern die spawnen können, wird von Abschnitt zu Abschnitt mehr. Gegner spawnen zufällig platziert und laufen eine simple Route ab, bei Sichtkontakt mit Spieler laufen sie auf diesen zu und bei einer Distanz von ≤ 1 Tile beginnt der Kampf, Kämpfe gegen mehrere Gegner sind möglich. Wenn der Spieler sich im Kampf befindet und andere Gegner Sichtkontakt haben aber sich noch nicht im Kampf befinden, bewegen sich diese jede Kampfrunde x TIles auf den Spieler zu bis sie dem Kampf beitreten. Besiegte Gegner droppen ebenfalls Blutkristalle (Anzahl abhängig von Gegnertyp), allerdings weniger als richtige Vorkommen.
-An manchen Stellen im Level gibt es Fackeln, die der Spieler mit Streichhölzern anzünden kann und erstellt so eine safe Zone in der er keinen Schaden bekommt.
-Es können mit einer geringen dropchance Schatzkisten spawnen, die Waffen-und-Rüstungsblueprints enthalten. In jedem Minenabschnitt gibt es festgelegte Waffen und Rüstungen die so (und auch nur in diesem Abschnitt) gefunden werden können, stärkere Waffen und Rüstungen in späteren Abschnitten. Diese können nicht direkt benutzt werden, sondern müssen zum blueprint NPC gebracht werden und können anschließend in der Mine gefunden werden. Ideen für Orte an denen die Chests spawnen könnten:
--	Unter Vorkommen, Chest kommt zum Vorschein, wenn Vorkommen abgebaut wurde
--	Hinter brüchigen Wänden, diese können mit Spitzhacke zerstört werden, dahinter befindet sich ein kleiner Raum mit Chest
--	Einfach Random im Level, bewacht von Gegnern	
--	Zum ausgraben unter lockerer Erde
+![](https://cdn.discordapp.com/attachments/961576903850991617/972868300684021841/keybinds.png)
 
-Waffen und Rüstungen zum Ausrüsten spawnen zufällig platziert in Levels, immer bei einem Toten adventurer.
-Brüchige Wände: geringe spawnchance, Dahinter befindet sich immer etwas Wertvolles: Großes Vorkommen, treasure chest, toter adventurer mit Waffe oder Rüstung, Upgrade
-Alle x Stages wenn ein neuer Minenabschnitt betreten wird gibt es eine Lore mit der der Spieler zurück an die Oberfläche kann, diese wird von Gegnern bewacht, sodass der Spieler keine Chance hat sollte er mit der Lore die Mine betreten. Nur bei neuem Minenabschnitt für mehr Tragweite von Entscheidungen, Spieler muss vorausplanen, kann dafür sorgen, dass man versucht durch die Stages durchzurennen um zur nächsten Lore zu kommen.
-Idee: Am Ausgang teaser für Loot im nächsten Level, wenn sich ein Blueprint in der nächsten Stage befindet könnte es aus dem Ausgang leuchten oder so. Um nochmal mehr den Gamble Aspekt auszuspielen.
-Seltenes Event: Riesiges Vorkommen, benötigt lange zum abbauen und enthält eine sehr große Menge an Blutkristallen. Sobald der Spieler anfängt dieses abzubauen spawnen Gegner, welche den Spieler attackieren, endlos in einem bestimmten Zeitintervall, bis der Spieler das Vorkommen abgebaut hat.
-Shop, immer beim Übergang in den nächsten Minenabschnitt könnte es einen Shop geben, der Consumables verkauft.
-Refill Heiltrank bei jedem neuen Minenabschnitt, vielleicht sogar bei jeder Stage und Nebelschaden ist sehr hoch, um jeder einzelne Stage zeitlich begrenzt zu machen damit der Spieler sich mehr dafür entscheiden muss für was er in einer Stage geht.
+Innerhalb eines Levels (der Mine) sowie im Dorf (Hub) bewegen sich Spieler mit WASD aus der Vogelperspektive. Spieler werden in der Mine folgenden Mechaniken nachgehen (Sämtliche hier beschriebenen Steuerungsmöglichkeiten gelten nicht zwangsläufig wenn man sich in einem Kampf befindet): 
 
-Gameplay an sich nicht sonderlich fordernd, looten und gameplay in level recht simpel, tiefe kommt von konstanten Entscheidungen, die der Spieler zu treffen hat. Jede Stage der Mine ist in viele einzelne Räume mit unterschiedlichem Loot unterteilt. Räume werden visuell andeuten, welchen Loot sie beinhalten, beispielsweise Heilung, auffüllen des Sauerstoffes, Waffen, Rüstungen oder Upgrades. Aufgrund des dauerhaften Zeitdruckes, ausgelöst durch den Nebel, haben Spieler nicht die Zeit alles in einer Stage zu bekommen. So werden die verschiedenen Ressourcen des Spiels an unterschiedliche Orte verlagert, aber von denselben Spieler-Ressourcen abhängig gemacht, sodass der Spieler sich konstant dafür entscheiden muss was gerade wichtiger ist und was aus einer Stage er mitnehmen sollte. 
+Blutkristallvorkommen sind über das gesamt Level verteilt, mit einer Spitzhacke können diese abgebaut werden. Dafür muss die Spitzacke aus dem Inventar (zu öffnen mit der Taste I) per Drag and Drop auf einem Inventarslot auf den Tasten 1-5 platziert werden. Anschließend muss der entsprechende Invetarslot per Tastendruck ausgewählt werden, nun kann der Spieler mit Linkslklick die Spitzacke benutzen. Die Spitzacke wird in Blickrichtung des Spielers geschwungen, bei Kontakt mit einem Blutkristall wird dieser abgebaut, nach einigen Treffern zerstört (hier existieren noch keine exakten Zahlen) und der Spieler erhält eine Anzahl an Blutkristallen. Blutkristalle sind über das Level auf dem Boden, sowie an Wänden verteilt. Die selbe Steuerung gilt für alle konsumierbaren Gegenstände.
+
+![grafik](https://user-images.githubusercontent.com/69767684/174320618-99df9fad-b27b-4d8d-8461-adfd46f319f1.png)
+![grafik](https://user-images.githubusercontent.com/69767684/174320701-9eeb8b1e-57e8-4af4-8780-45089d13ebfd.png)
+
+Des weiteren sind in den Leveln Kisten platziert, diese können Rüstungen oder Waffen beinhalten, Kisten werden mit der Taste E (Interagieren) geöffnet. Welche Rüstung oder Waffe sich in einer Kiste befindet ist zufallsbasiert. Es wird unterschiedlich starke Waffen geben, die auch in verschiedenen Qualitätsstufen existieren (genauere Beschreibung im Waffen-Kapitel), jede Waffe wird eine prozentuale Chance besitzen in einer Kiste zu spawnen. von Level zu Level werden die Chancen immer höher, bessere Waffen und Rüstungen aus einer Kiste zu erhalten.
+
+![grafik](https://user-images.githubusercontent.com/69767684/174320879-e75a1b2d-2a8d-4fdb-b45c-2234f784cce6.png)
+
+Spärlich in den Leveln verteilt wird es Powerups geben, diese verstärken die Angriffe von Spielern (genauere Beschreibung im Kapitel Kampfsystem). Spieler müssen in der Nähe eines Powerups E drücken, hierauf wird sich ein Screen öffnen bei dem der Spieler sich eine von fünf Schadensarten aussuchen kann, woraufhin das bisher weiße Powerup die enstprechende Farbe annimmt und vom Spieler per Animation absorbiert wird.
+
+![grafik](https://user-images.githubusercontent.com/69767684/174322097-8354e2fb-c221-4093-a0a2-36c7f433bb0b.png)
+
+Der Spieler wird auf der Suche nach Blutkrisallen mit einigen Hindernissen konfrontiert. Einerseits wird es Steine geben die dem Spieler den Weg versperren und wie Blutkristalle mit der Spitzhacke abgebaut werden müssen
+
+![grafik](https://user-images.githubusercontent.com/69767684/174322538-08c520c7-d440-45cb-824f-fe2889d983e0.png)
+![grafik](https://user-images.githubusercontent.com/69767684/174322583-9aede132-538e-467b-b699-2fd4bd44b93f.png)
+![grafik](https://user-images.githubusercontent.com/69767684/174322610-21e7e605-4ecb-4005-8402-dc184a0c77f1.png)
+
+Ein weiteres Hinderniss sind Fallen, wenn der Spieler über eine Druckplatte läuft werden diese ausgelöst. 
+
+![grafik](https://user-images.githubusercontent.com/69767684/174323028-c3ab2ec2-c475-4fe5-97e0-56b37ccd9387.png)
+
+Es gibt zwei Arten von Fallen, aus dem Boden fahrende Stacheln und aus den Wänden schießende Pfeile. Sobald betätigt wird die Falle in gewissen (noch nicht festgelegten) Zeitabständen Pfeile schießen oder Stacheln ausfahren, die bei Kontakt dem Spieler Schaden zufügen.
+
+![grafik](https://user-images.githubusercontent.com/69767684/174323370-a8cc2ac2-c495-47a0-b76b-6fdecb79e03e.png)
+![grafik](https://user-images.githubusercontent.com/69767684/174323389-93328280-bedf-4cfb-855c-a91ee229bcd3.png)
+
+Der Boden wird an manchen Stellen eine andere Textur haben, dies ist Mud-Boden, der für Spieler zunächst nicht betretbar sein wird. Im ersten Level wird der Spieler nach einem Bosskampf einen Gegenstand bekommen, der es ihm erlaubt den Mud-Boden zu betreten, allerdings wird dieser den Spieler stark verlangsamen.
+
+Das letzte und wohl größte Hinderniss sind die in der Mine vorkommenden Gegner. Diese sind vorallem um Kisten und Upgrades herum platziert und laufen dort eine simple Route ab, bei Sichtkontakt mit dem Spieler laufen sie auf diesen zu und bei einer Distanz von ≤ 1 Tile beginnt der Kampf, Kämpfe gegen mehrere Gegner sind möglich. Wenn der Spieler sich im Kampf befindet und andere Gegner Sichtkontakt haben aber sich noch nicht im Kampf befinden, bewegen sich diese jede Kampfrunde auf den Spieler zu bis sie dem Kampf beitreten. Besiegte Gegner lassen ebenfalls Blutkristalle zurück (Anzahl abhängig von Gegnertyp), allerdings weniger als richtige Blutkristallvorkommen.
+
+Eine weitere Mechanik sind brüchige Wände. Diese lassen sich durch Risse bei genauerer Betrachtung von normalen Wänden unterscheiden. Spieler benötigen einen speziellen Gegenstand um brüchige Wände öffnen zu können (genauere Beschreibung im Kapitel Spezial-Fähigkeiten). Dahinter befindet sich ein kleiner Raum, der Kisten, Blutkristalle und Powerups beinhaltet, um den Spieler zu belohnen.
+
+Am Ende eines Levels wird es einen Altar geben, an diesem können Spieler durch Bezahlung in Form von Blutkristallen ihre bisher genommenen Powerups zu anderen Farben umtauschen und die Qualitätsstufe ihrer Waffen verbessern, dies wird allerdings recht teuer sein.
+
+![grafik](https://user-images.githubusercontent.com/69767684/174325990-d144ed47-0af9-4578-84bc-83d599aba3c4.png)
+
+Des weiteren wird hier die bereits im Kapitel Gameplayloop beschriebene Lore stehen, die den Spieler zurück zum Dorf befördern kann. Der Spieler muss in der Nähe der Lore E drücken und dann nochmal in einem UI Screen bestätigen das er seinen aktiven Run beenden möchte.
+
+Spieler werden einen Heiltrank besitzen. Dieser wird per F-Taste getrunken und stellt einen Teil der Leben des Spielers wieder her. Es ist geplant. das Spieler den Heiltrank innerhalb des Levels verbessern und wieder auffüllen können. In wiefern genau ist noch nicht festgelegt, Ideen währen: Ähnlich wie in Dark Souls ein Gegenstand, der sehr selten zufallsbasiert in Leveln erscheint und, wenn eingesammelt, dem Heiltrank einen Schluck hinzufügt und mehr Heilkraft verleiht, sodass er mehr Leben herstellt.
+
+Die letzte Mechanik innerhalb der Mine ist der Nebel. Spieler werden bei der Lebensleiste eine weitere Anzeige für ihren Sauerstoff besitzen. Solange sie sich in der Mine befinden wird diese konstant sinken und zwar von Level zu Level schneller. Sobald der Spieler keinen Sauerstoff mehr übrig hat wird er anfangen Leben zu verlieren, bis er schlussendlich stirbt und wieder im Dorf aufwacht. Eine Möglichkeit innerhalb von Leveln seinen Sauerstoff wieder aufzufüllen ist geplant.
+
+Das Dorf wird wie ein eigenes Level aufgebaut sein, es wird Häuser geben, in denen jeweils ein NPC haust und einem für Blutkristalle verschiedenste Dinge verkauft (genauere Beschreibung im Kapitel Ressourcen und Upgrades). Des weiteren findet man hier das Hauptgebäude der Firma, in dem man nach dem Tod durch die in der Narrative beschriebene Maschine wiederbelebt wird. Zuletzt kann der Spieler noch sein eigenes Haus betreten, hier kann man mit seiner Familier reden und Blutkristalle in einer Kiste ablegen. Diese Mechanik existiert, so dass Spieler die auf ein sehr teures Upgrade sparen nicht Gefahr laufen sehr viel Fortschritt zu verlieren.
+
+Weitere geplante Mechaniken, die aus Zeitgründen nicht sicher im Spiel landen werden: 
+- Einen Shop, der für Blutkristalle Heiltrankauffüllungen und konsumierbare Gegenstände verkauft, immer am Ausgang eines Levels.
+- Blueprint Waffen System, Waffen-Blueprints können in Leveln zufällig gefunden werden, müssen zu einem NPC im Dorf gebracht werden, anschließend wird eine neue Waffe freigeschaltet.
+- Zufällig generierte Level
+
+## Leveldesign und die grundlegende Design-Idee 
+
+Das Core-Gameplay an sich wird nicht sonderlich fordernd sein, Tiefe und Komplexität wird aus konstanten Entscheidungen kommen, die der Spieler zu treffen hat. Jedes Level der Mine ist in viele einzelne Räume mit unterschiedlichem Loot unterteilt. Räume werden visuell andeuten, welchen Loot sie beinhalten, beispielsweise Heilung, auffüllen des Sauerstoffes, Waffen, Rüstungen oder Powerups. Aufgrund des dauerhaften Zeitdruckes, ausgelöst durch den Nebel, haben Spieler nicht die Zeit alles in einem Level zu bekommen. So werden die verschiedenen Ressourcen des Spiels an unterschiedliche Orte verlagert, aber von denselben Spieler-Ressourcen abhängig gemacht, sodass der Spieler sich konstant dafür entscheiden muss was gerade wichtiger ist und was aus einer Stage er mitnehmen sollte, beziehunsweise welchen Weg er einschlagen sollte. Die wohl entscheidenste Skillabfrage von Spielern wird es sein, ihre Zeit gut einzuteilen. Es wird nicht möglich sein von Anfang an bis zum Endboss des Spiels zu kommen. Spieler werden viele Blutkristalle benötigen, um an entscheidende Upgrades zu kommen die es ihnen ermöglichen in späteren Leveln zu überleben. Allerdins benötigt man auch gute Waffen, Rüstungen und Powerups, diese werden räumlich in gewissem Maße von Blutkristallen getrennt sein. Es wird einen Hauptweg durch ein Level geben, das den Spieler zum Ausgang (zum nächsten Level und der Lore) führt. Auf diesem Weg wird es die meisten Blutkristalle aber auch die wenigsten Kisten und Powerups geben. Spieler müssen gut abwägen wie viel Zeit sie für Blutkristalle, Waffen, Rüstungen und Powerups jeweils  verwenden und wann sie die Mine verlassen. Es wird von jedem Punkt des Levels aus höchstens ca. fünf Minuten dauern zur Lore zu kommen, allerdings werden einen Gegner aufhalten, Spieler müssen gut abwägen, wann sie sich zur Lore begeben, da sie jederzeit Gefahr laufen sämtliche Blutkristalle zu verlieren, um die es hauptsächlich geht. Dieses Risk-Reward-System werden wir versuchen so weit wie möglich mit allen anderen Mechaniken auszuspielen. Spieler werden beispielsweise nicht dazu in der Lage sein, einfach das erste Level immer wieder zu besuchen und zu verlassen um relativ sicher an Blutkristalle zu kommen. Es wird verschiedene Qualitätsstufen an Blutkristallen geben, bessere permanente Upgrades werden besere Blutkristalle benötigen (mehr dazu im Kapitel Ressourcen und Upgrades).
+
+So werden Spieler dazu motiviert Crimson-Mine zu Spielen. Einerseits wird ein Flow-Gefühl, durch einen konstanten Anstieg der Schwierigkeit, angeregt. Von Level zu Level werden Gegner stärker und der Nebel wird einem immer mehr Gefährden. Man wird allerdins auch konstant mächtiger und das nächste Upgrade ist immer nur ein paar mehr Blutkristalle entfernt, um mehr Upgrades zu bekommen muss man sich immer tiefer wagen und größere Risiken eingehen, für die man jedoch mehr belohnt wird. Schlussendlich werden die Gegner aus dem ersten Level kaum noch ein Hinderniss sein, was dem Spieler ein Machtgefühl geben soll, allerdings wird der Endboss immer eine Herausforderung sein. 
+
+## Leveldramaturgie und Obstacle-Planung
+
+Crimson-Mine ist ein Rogue-Lite, daher wird es weniger feste narrative Ereignisse innerhalb von Leveln geben und die Level werden sich weder vom Gameplay noch von der Dramaturgie her sonderlich unterscheiden, sondern hauptsächlich immer schwerer werden und besseren Loot bieten. Die Narrative des Spiels wird einmal über eine Cutscene zu Beginn und zum Ende des Spiels erzählt (Siehe Kapitel Setting / Lore / Narrative). Alles weitere geht aus wenigen Dialogen und visuellem Storytelling hervor. Level werden, desto weiter man in die Mine vordringt, immer mehr sichtbar unter dem Einfluss des Monsters stehen. Gegner werden immer sichtbarer vom Monster kontrolliert und es werden mehr Kultisten als Gegner vorkommen. Dadurch soll angedeutet werden, dass man dem Monster und somit seinem Ziel immer näher kommt. Die Lore um das Monster, die Kultisten und Magie wird durch visuelle Dinge angedeudet, beispielsweise das Kultisten Statuen des Monsters anbeten und Augen von Gegnern im selben Rotton der Blutkristalle leuchten. Das man mit seinen Taten das Leben des gesamten Kontinenten bedroht, wird durch die letzte Cut Scene angedeutet (Nebel tritt aus der Mine aus). Ansonten wird die Tochter des Hauptcharakters im Laufe des Spielers immer sichtbarer Krank, somit wird man in der Gesamtdramaturgie immer mehr dazu motiviert den Endboss zu besiegen, um die Tochter zu retten. Zur Obstacle Planung wurde im obrigen Kapitel alles gesagt, Gegner werden immer stärker, es wird immer mehr und gefährlichere Fallen geben, ausserdem werden diese immer sichtbarer unter dem Einfluss des Monsters stehen.
 
 ## Kampfsystem
 
@@ -231,24 +275,42 @@ Fairness:
 Wie gut ein Spieler sich in einem einzelnen Versuch schlägt, ist teilweise von Glück abhängig. Dies liegt in der Natur von Roguelite-Spielen, in denen Loot meist zufallsbasiert ist. Ein einzelner Versuch wird davon beeinflusst, welche Waffen, Rüstungen und Upgrades der Spieler findet, hier kann es selbstverständlich gelegentlich dazu kommen, dass Spieler durch glück einen Vorteil bekommen. Dies ist allerdings statistisch gesehen irrelevant, da alle Spieler dieselben Grundchance besitzen, droprates für Gegenstände sind bei jedem Spieler gleich und so besitzen alle Spieler dieselben Chancen. Individuelle Versuche können teilweise Glückbasiert sein allerdings werden über viele Versuche hinweg alle Spieler dieselben Chancen haben. Zudem bietet das Spiel bietet einem genug Möglichkeiten sehr schlechtes Glück auszugleichen: Am Ende eines jeden Levels gibt es einen Altar, bei dem man gegen eine Bezahlung in Form von Blutkristallen die Schadenstypen seiner Waffen und Upgrades anpassen kann. Grundsätzlich geht es in Crimson Mine hauptsächlich darum, in jedem Versuch, mit dem zu Improvisieren was einem gegeben wird. Man versucht sich für eine Waffen-Kombination und ein Element zu entscheiden und dann die dementsprechenden Upgrades zu nehmen. Wenn man viel Pech hat und nicht das richtige Element auf einer Waffe bekommt, oder eine sehr gute Waffe findet, die aber nicht zu den genommenen Upgrades passt, kann man dies am Altar ändern. Zudem ist das Level einer Waffe zufallsbasiert, lässt sich aber ebenfalls am Altar gegen Bezahlung verbessern.
 
 
-## Consumables
+## Konsumierbare Gegenstände
 
-Dynamit zum sofortigem Abbau von Vorkommen und zerstören von brüchigen Wänden.
-Streichhölzer
-Healing
-Drill, zum abbauen der riesen Vorkommen
+(Work in Progress)
+
+- Dynamit zum sofortigem Abbau von Vorkommen in einem großen Radius, hiermit kann man viel Zeit sparen.
+- Extra Heilung
+- Temporäre Schadensboosts
 
 ## Ressourcen und Upgrades
 
-Bloodcrystals haben verschiedene Qualitätsstufen. In jedem Minenabschnitt gibt es eine Festgelegte Qualistufe, wird von Abschnitt zu Abschnitt größer. Bessere Upgrades können erst mit besseren Bloodcrystals freigeschaltet werden.
-Verbesserbarer Heiltrank, vielleicht auch mit extra Ressource (Corrupted Tree von dem Man eine Rote Frucht) oder einfach käuflich verbesserbar in hub
-Upgrades: Upgrades, die je mit einem Schadenstyp skalieren. Wenn der Spieler ein Upgrade findet, sucht er sich einen der Schadenstypen aus und bekommt darauf ein Upgrade, oder Upgrade ist immer festgelegt ein Typ.
+Blutkristalle haben verschiedene Qualitätsstufen. In jedem Level gibt es eine Festgelegte Qualitätsstufe an Blutkristallen, diese werden von Level zu Level besser. Bessere Upgrades können erst mit besseren Blutkristallen freigeschaltet werden.
+
+Von Blutkristallen kann man sich im Dorf folgende Dinge Kaufen:
+
+Verbessern der Attribute des Spielers (dauerhaft):
+
+- Initiative
+- Leben
+- Bewegungsgeschwindigkeit
+- Nebel-Resistenz 
+- Pro Run einmalig mit 50% der Leben und Nebelleiste wiederbelebt werden
+
+Konzept, nicht unbedingt im Spiel: In der Mine gefundene Blueprints umwandeln (Können nun in der Mine als reguläre Waffen gefunden werden).
+
+Einkaufen von konsumierbaren Gegenständen
+
+Verbessern der Attribute von gefundenen Waffen (dauerhaft). Man wird hierdurch spezifische Waffen dauerhaft verbessern können, also die Werte ihrer Angriffe.
+
+Verbessern der Chancen auf Waffen und Rüstungen mit hohen Qualitätsstufen.
 
 ## Spezial Fähigkeiten
 
-* Schwimmen: Es könnten Abschnitte einer Stage von einem Fluss blockiert werden oder eine kleine Insel sich in einem See befinden, wo mehr Loot ist und man nur durch eine Schwimmen-Fähigkeit hinkommt.
-* Klettern: Es könnte höhergelegene Abschnitte geben, die man nur durch Klettern erreichen kann.
-* Graben: Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man sich drunter durchgraben und kommt in einen kleinen Extra Raum.
+- Schwimmen: Es könnten Abschnitte einer Stage von einem Fluss blockiert werden oder eine kleine Insel sich in einem See befinden, wo mehr Loot ist und man nur durch eine Schwimmen-Fähigkeit hinkommt.
+- Klettern: Es könnte höhergelegene Abschnitte geben, die man nur durch Klettern erreichen kann.
+- Graben: Wände mit sichtbar anderer Erde davor, mit Graben-Fähigkeit kann man sich drunter durchgraben und kommt in einen kleinen Extra Raum.
+- Mud-Boden: im ersten Level wird ein Bossgegner einen Gegnstand fallen lassen, der es dem Spieler ermöglicht den Mud-Boden zu betreten, welcher den Spieler stark verlangsamt
 
 # UI
 
@@ -302,6 +364,4 @@ Upgrades: Upgrades, die je mit einem Schadenstyp skalieren. Wenn der Spieler ein
 * Stil: Eher "realistisch" und "Körnig". Keine großen einfarbigen Flächen. Dafür aber viel Textur.
 * Nebel: Wolkenartige Flächen die sich langsam über den Boden bewegen (Von Links nach Rechts und umgekehrt)
 
-# Steuerung
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972868300684021841/keybinds.png)
