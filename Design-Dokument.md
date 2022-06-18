@@ -79,31 +79,31 @@ Innerhalb eines Levels (der Mine) sowie im Dorf (Hub) bewegen sich Spieler mit W
 
 Blutkristallvorkommen sind über das gesamt Level verteilt, mit einer Spitzhacke können diese abgebaut werden. Dafür muss die Spitzacke aus dem Inventar (zu öffnen mit der Taste I) per Drag and Drop auf einem Inventarslot auf den Tasten 1-5 platziert werden. Anschließend muss der entsprechende Invetarslot per Tastendruck ausgewählt werden, nun kann der Spieler mit Linkslklick die Spitzacke benutzen. Die Spitzacke wird in Blickrichtung des Spielers geschwungen, bei Kontakt mit einem Blutkristall wird dieser abgebaut, nach einigen Treffern zerstört (hier existieren noch keine exakten Zahlen) und der Spieler erhält eine Anzahl an Blutkristallen. Blutkristalle sind über das Level auf dem Boden, sowie an Wänden verteilt. Die selbe Steuerung gilt für alle konsumierbaren Gegenstände.
 
-![grafik](https://user-images.githubusercontent.com/69767684/174320618-99df9fad-b27b-4d8d-8461-adfd46f319f1.png)
-![grafik](https://user-images.githubusercontent.com/69767684/174320701-9eeb8b1e-57e8-4af4-8780-45089d13ebfd.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987366410206457856/bloodcrystalsWall.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987366410504257547/bloodcrystals.png)
 
 Des weiteren sind in den Leveln Kisten platziert, diese können Rüstungen oder Waffen beinhalten, Kisten werden mit der Taste E (Interagieren) geöffnet. Welche Rüstung oder Waffe sich in einer Kiste befindet ist zufallsbasiert. Es wird unterschiedlich starke Waffen geben, die auch in verschiedenen Qualitätsstufen existieren (genauere Beschreibung im Waffen-Kapitel), jede Waffe wird eine prozentuale Chance besitzen in einer Kiste zu spawnen. von Level zu Level werden die Chancen immer höher, bessere Waffen und Rüstungen aus einer Kiste zu erhalten.
 
-![grafik](https://user-images.githubusercontent.com/69767684/174320879-e75a1b2d-2a8d-4fdb-b45c-2234f784cce6.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987364862105616484/TruheAnimation1-Sheet.png)
 
 Spärlich in den Leveln verteilt wird es Powerups geben, diese verstärken die Angriffe von Spielern (genauere Beschreibung im Kapitel Kampfsystem). Spieler müssen in der Nähe eines Powerups E drücken, hierauf wird sich ein Screen öffnen bei dem der Spieler sich eine von fünf Schadensarten aussuchen kann, woraufhin das bisher weiße Powerup die enstprechende Farbe annimmt und vom Spieler per Animation absorbiert wird.
 
-![grafik](https://user-images.githubusercontent.com/69767684/174322097-8354e2fb-c221-4093-a0a2-36c7f433bb0b.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987365586222854144/upgrade.gif)
 
 Der Spieler wird auf der Suche nach Blutkrisallen mit einigen Hindernissen konfrontiert. Einerseits wird es Steine geben die dem Spieler den Weg versperren und wie Blutkristalle mit der Spitzhacke abgebaut werden müssen
 
-![grafik](https://user-images.githubusercontent.com/69767684/174322538-08c520c7-d440-45cb-824f-fe2889d983e0.png)
-![grafik](https://user-images.githubusercontent.com/69767684/174322583-9aede132-538e-467b-b699-2fd4bd44b93f.png)
-![grafik](https://user-images.githubusercontent.com/69767684/174322610-21e7e605-4ecb-4005-8402-dc184a0c77f1.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987365425107067000/unknown.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987365425459376148/unknown.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987365425807523910/unknown.png)
 
 Ein weiteres Hinderniss sind Fallen, wenn der Spieler über eine Druckplatte läuft werden diese ausgelöst. 
 
-![grafik](https://user-images.githubusercontent.com/69767684/174323028-c3ab2ec2-c475-4fe5-97e0-56b37ccd9387.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987367524100345856/unknown.png)
 
 Es gibt zwei Arten von Fallen, aus dem Boden fahrende Stacheln und aus den Wänden schießende Pfeile. Sobald betätigt wird die Falle in gewissen (noch nicht festgelegten) Zeitabständen Pfeile schießen oder Stacheln ausfahren, die bei Kontakt dem Spieler Schaden zufügen.
 
-![grafik](https://user-images.githubusercontent.com/69767684/174323370-a8cc2ac2-c495-47a0-b76b-6fdecb79e03e.png)
-![grafik](https://user-images.githubusercontent.com/69767684/174323389-93328280-bedf-4cfb-855c-a91ee229bcd3.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987367524368801922/unknown.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987367523865481266/unknown.png)
 
 Der Boden wird an manchen Stellen eine andere Textur haben, dies ist Mud-Boden, der für Spieler zunächst nicht betretbar sein wird. Im ersten Level wird der Spieler nach einem Bosskampf einen Gegenstand bekommen, der es ihm erlaubt den Mud-Boden zu betreten, allerdings wird dieser den Spieler stark verlangsamen.
 
@@ -113,7 +113,7 @@ Eine weitere Mechanik sind brüchige Wände. Diese lassen sich durch Risse bei g
 
 Am Ende eines Levels wird es einen Altar geben, an diesem können Spieler durch Bezahlung in Form von Blutkristallen ihre bisher genommenen Powerups zu anderen Farben umtauschen und die Qualitätsstufe ihrer Waffen verbessern, dies wird allerdings recht teuer sein.
 
-![grafik](https://user-images.githubusercontent.com/69767684/174325990-d144ed47-0af9-4578-84bc-83d599aba3c4.png)
+![](https://cdn.discordapp.com/attachments/960886591411331082/987367889734615090/altar.png)
 
 Des weiteren wird hier die bereits im Kapitel Gameplayloop beschriebene Lore stehen, die den Spieler zurück zum Dorf befördern kann. Der Spieler muss in der Nähe der Lore E drücken und dann nochmal in einem UI Screen bestätigen das er seinen aktiven Run beenden möchte.
 
