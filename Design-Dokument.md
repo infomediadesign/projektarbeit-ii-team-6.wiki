@@ -354,7 +354,7 @@ Verbessern der Chancen auf Waffen und Rüstungen mit hohen Qualitätsstufen.
 * Ohne Outlines
 * Farben: Beige- und Erdtöne kombiniert mit Rot
 
-![Walkingcycle](https://cdn.discordapp.com/attachments/908031977431646228/973209583524933672/Smallerdudall-Sheet-Recovered-Recovered.png)
+![Walkingcycle](https://cdn.discordapp.com/attachments/976066442384539688/987745055852884048/unknown.png)
 
 ### Environment:
 
