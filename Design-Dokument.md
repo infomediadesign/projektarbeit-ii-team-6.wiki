@@ -358,7 +358,7 @@ Verbessern der Chancen auf Waffen und Rüstungen mit hohen Qualitätsstufen.
 
 ### Environment:
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972869539484270662/UI_Mockup.gif)
+![](https://cdn.discordapp.com/attachments/976066442384539688/987747988334071948/UIMockup.png)
 
 * Tilesize: 16 x 16 Pixel
 * Stil: Eher "realistisch" und "Körnig". Keine großen einfarbigen Flächen. Dafür aber viel Textur.
