@@ -140,7 +140,7 @@ Crimson-Mine ist ein Rogue-Lite, daher wird es weniger feste narrative Ereigniss
 
 ## Kampfsystem
 
-Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit drei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich.
+Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit drei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich, dabei wird abwechselnd von der höchsten Initiative bis nur niedrigsten Angegriffen, wenn zwei Charaktere die selbe Initiative besitzen ist es mit einer 50/50% Chance zufällig, wer zuerst angreift.
 
 Ablauf einer Runde:
 
@@ -169,6 +169,8 @@ Nach derselben Formel richten sich Heilungen und Schilde, die wieder mit ihrem j
 Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese verfügen über einen Rüstungswert, der Schaden prozentual verringert. Eine Einheit Rüstung entspricht einer Schadensreduktion von 5%. Daher wird es nicht Möglich sein einen höheren Rüstungswert als 15 zu erreichen, also eine maximale Schadensreduktion von 75%. Um den tatsächlich ankommenden Schaden auszurechnen, benötigt man folgende Formel: 
 
 ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.
+
+Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine gewisse Grundinitiative. Der Spieler kann seine Initiative durch Waffen, Rüstungen und im Dorf durch Blutkristalle verbessern, dabei wird einfach seine Grundinitiative um einen bestimmten Wert addiert. Jede Waffe und Rüstung hat einen bestimmten Initiativwert, der mit dem Initiativwert des Spielers addiert wird.
 
 ### Statuseffekte und sonstige Sondereffekte
 
@@ -226,7 +228,7 @@ ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.
 
 ##### Eisenhammer, Angriffe:
 1.	(Stark) Verursache dem Gegner 25 Schaden, dieser Angriff trifft kritisch, wenn der Gegner Handlungsunfähig ist.
-2.	(Stark) Schlage auf den Boden und verursache ein Erdbeben, alle am Kampf Beteiligten Gegner erhalten 20 Schaden und verlieren x Initiative für den Rest des Kampfes.
+2.	(Stark) Schlage auf den Boden und verursache ein Erdbeben, alle am Kampf Beteiligten Gegner erhalten 20 Schaden und verlieren 2 Initiative für den Rest des Kampfes.
 
 ##### Stab der Erde, Angriffe:
 1.	(Stark) Umgib dich mit einem Schild aus Erde und Metall, erhalte 25 Zusätzliche Leben für 2 Runden. 
@@ -246,7 +248,7 @@ Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level 
 Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
 Hier ein Beispiel eines Gegners:
 
-Kultisten, Leben: 300; Initiative: Angriffe/Aktionen:
+Kultisten, Leben: 300; Initiative: 10; Angriffe/Aktionen:
 
 1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
 2.	(Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
@@ -291,7 +293,7 @@ Von Blutkristallen kann man sich im Dorf folgende Dinge Kaufen:
 
 Verbessern der Attribute des Spielers (dauerhaft):
 
-- Initiative
+- Initiative, ein Punt pro verbesserung
 - Leben
 - Bewegungsgeschwindigkeit
 - Nebel-Resistenz 
