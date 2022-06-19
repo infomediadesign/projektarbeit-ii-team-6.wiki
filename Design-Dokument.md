@@ -243,7 +243,7 @@ Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine
 ### Gegner
 
 Jeder Gegner wird ein individuelles, festgelegtes Moveset an Angriffen/Aktionen besitzen, dabei können Gegner teilweise dieselben Angriffe/Aktionen besitzen wie die der Waffen des Spielers, Gegner können allerdings auch Angriffe/Aktionen besitzen, die dem Spieler nicht zu Verfügung stehen.
-Die Werte der Angriffe/Aktionen von Gegnern werden einen bestimmten Grundwert haben und dann von Level zu Level steigen, dies wird über dieselben Formeln wie im Kapitel [States, Berechnungsvorschrift, Parameter](#states,-berechnungsvorschrift,-parameter) berechnet, Gegner werden also von Level zu Level mehr Powerups bekommen.
+Die Werte der Angriffe/Aktionen von Gegnern werden einen bestimmten Grundwert haben und dann von Level zu Level steigen, dies wird über dieselben Formeln wie im Kapitel [States, Berechnungsvorschrift, Parameter](#states-berechnungsvorschrift-parameter) berechnet, Gegner werden also von Level zu Level mehr Powerups bekommen.
 Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level steigen wird.
 Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
 Hier ein Beispiel eines Gegners:
