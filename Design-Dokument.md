@@ -82,7 +82,7 @@ Blutkristallvorkommen sind über das gesamt Level verteilt, mit einer Spitzhacke
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987366410206457856/bloodcrystalsWall.png)
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987366410504257547/bloodcrystals.png)
 
-Des weiteren sind in den Leveln Kisten platziert, diese können Rüstungen oder Waffen beinhalten, Kisten werden mit der Taste E (Interagieren) geöffnet. Welche Rüstung oder Waffe sich in einer Kiste befindet ist zufallsbasiert. Es wird unterschiedlich starke Waffen geben, die auch in verschiedenen Qualitätsstufen existieren (genauere Beschreibung im Waffen-Kapitel), jede Waffe wird eine prozentuale Chance besitzen in einer Kiste zu spawnen. von Level zu Level werden die Chancen immer höher, bessere Waffen und Rüstungen aus einer Kiste zu erhalten.
+Des weiteren sind in den Leveln Kisten platziert, diese können Rüstungen oder Waffen beinhalten, Kisten werden mit der Taste E (Interagieren) geöffnet. Welche Rüstung oder Waffe sich in einer Kiste befindet ist zufallsbasiert. Es wird unterschiedlich starke Waffen geben, die auch in verschiedenen Qualitätsstufen existieren (genauere Beschreibung im [Waffen-Kapitel](#waffen)), jede Waffe wird eine prozentuale Chance besitzen in einer Kiste zu spawnen. von Level zu Level werden die Chancen immer höher, bessere Waffen und Rüstungen aus einer Kiste zu erhalten.
 
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987364862105616484/TruheAnimation1-Sheet.png)
 
