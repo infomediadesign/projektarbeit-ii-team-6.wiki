@@ -279,13 +279,15 @@ Wie gut ein Spieler sich in einem einzelnen Versuch schlägt, ist teilweise von 
 
 ## Konsumierbare Gegenstände
 
-(Work in Progress)
+(Work in progress)
 
 - Dynamit zum sofortigem Abbau von Vorkommen in einem großen Radius, hiermit kann man viel Zeit sparen.
 - Extra Heilung
 - Temporäre Schadensboosts
 
 ## Ressourcen und Upgrades 
+
+(Work in progress)
 
 Blutkristalle haben verschiedene Qualitätsstufen. In jedem Level gibt es eine Festgelegte Qualitätsstufe an Blutkristallen, diese werden von Level zu Level besser. Bessere Upgrades können erst mit besseren Blutkristallen freigeschaltet werden.
 
@@ -308,6 +310,8 @@ Verbessern der Attribute von gefundenen Waffen (dauerhaft). Man wird hierdurch s
 Verbessern der Chancen auf Waffen und Rüstungen mit hohen Qualitätsstufen.
 
 ## Spezial Fähigkeiten
+
+(Work in progress)
 
 - Schwimmen: Es könnten Abschnitte einer Stage von einem Fluss blockiert werden oder eine kleine Insel sich in einem See befinden, wo mehr Loot ist und man nur durch eine Schwimmen-Fähigkeit hinkommt.
 - Klettern: Es könnte höhergelegene Abschnitte geben, die man nur durch Klettern erreichen kann.
