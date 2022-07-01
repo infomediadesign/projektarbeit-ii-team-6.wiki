@@ -137,7 +137,7 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 • Zahlen
 > • Zahlen aller Mechaniken die etwas mit dem Kampfsystem zutun haben oder mit dieses in irgend einer Weise beeinflussen so balancen, dass das Spiel anspruchsvoll und spaßig ist. <br>
 
-## Zeitplan
+### Zeitplan
 
 Da unser Spiel zum jetzigen Zeitpunkt (01.07) noch nicht soweit ist, auf funktioneller und technischer Ebene getestet zu werden, wird sich die nächsten Wochen hauptsächlich mit dem Balancing beschäftigt. Die oben erwähnte balancierte Grundbasis soll bis zum 29.07 fertiggestellt werden und ab da konstant am balancing durch Testen weitergearbeitet werden. Funktionelle und Technische Tests werden anhand von Annahmen geplant, wann welche zu testenden Mechaniken vorliegen werden.
 
