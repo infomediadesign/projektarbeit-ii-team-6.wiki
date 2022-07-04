@@ -1,14 +1,14 @@
 # Setting / Lore / Narrative
 
-Genre:
+**Genre:**
 
 Crimson Mine ist ein Top-Down Rogue-lite Spiel mit einem rundenbasiertem Kampfsystem in einem Wild West / Fantasy Setting. 
 
-Ziel-/Konfliktdarstellung: 
+**Ziel-/Konfliktdarstellung:**
 
 Ein Familienvater lässt sich auf einen Pakt mit einer ausbeuterischen Firma ein, die verspricht seine Todkranke Tochter zu retten. Um sich den irrsinnigen Reichtum einer mysteriösen Mine zu sichern, beutet die Firma den verzweifelten, vom Spieler kontrollierten Vater aus und schickt ihn auf der Suche nach Blutkristallen in den fast sicheren Tod.
 
-Allgemeines zum Worldbuilding:
+**Allgemeines zum Worldbuilding:**
 
 Crimson Mine spielt in einer Fantasy Welt, die sich stark an der Realität des 19. Jahrhunderts orientiert. 
 Es existiert ein Europa ähnlicher Kontinent namens Eulara, in dem vor allem Monarchien herrschen und es eine starke Gesellschaftliche Spaltung, mit vielen Menschen in Armut gibt.
@@ -16,7 +16,7 @@ Ein zweiter, von Amerika inspirierter, Kontinent namens Amalthea wurde vor einig
 
 Auf Amalthea hat sich noch keine wirkliche eigene Regierung gebildet. Viele verschiedene Staaten oder mächtige, reiche Einzelpersonen/Firmen versuchen unabhängig voneinander Fuß zu fassen und befinden sich in einem Machtkampf.
 
-Technologischer Stand: 19. Jahrhundert der Erde. Magie ist nicht sonderlich bekannt oder verbreitet. Die einzige bekannte Quelle ist beim Handlungsort des Spiels.
+**Technologischer Stand:** 19. Jahrhundert der Erde. Magie ist nicht sonderlich bekannt oder verbreitet. Die einzige bekannte Quelle ist beim Handlungsort des Spiels.
 
 ## Magie/Blutkristalle
 
@@ -25,7 +25,8 @@ Wo das Monster genau herkommt, und seinen Ursprung hat, wird zur Anregung der Im
 Die Lebens Feindlichkeit des Kontinentes könnte auch vom Nebel kommen, der eigentlich überall herrschen würde, aber vom Monster zurückgehalten und unter die Erde gezogen wird.
 Alle als Gegner vorkommenden tierischen Monster sind auf dem Kontinent natürlich vorkommende Lebewesen. Sie verteidigen die Mine vor der Firma und dem Spieler, da das Monster sie beeinflusst, es kontrolliert sie nicht per se, sondern kommuniziert mit ihnen das wir eine Gefahr für das Leben auf dem Kontinent sind. Sonstige Gegner können unbelebte Materie sein, die durch die Kraft des Monsters/Kultes zum Leben erweckt und kontrolliert wird (Golems), vom Monster kontrollierte Dinge lassen sich durch ein rotes Leuchten erkennen, beispielsweise rote Augen des Golems. 
 So kann der Kult indirekt Element-Magie, sie hauchen unbelebter Materie, beispielsweise Feuer, Leben und einen Willen ein und können mit diesem dann kommunizieren, es auf ihre Seite bringen und den Spieler angreifen lassen.
-Mit der Lore erklärbare Gegnerdesigns: 
+
+**Mit der Lore erklärbare Gegnerdesigns:** 
 -	Elementar Wesen „Geister“
 -	Monster aus einem beliebigen Material wie beispielsweise der Golem aus Stein, Ent aus Holz, elementare „Golems“ aus beispielsweise Eis. Da das Monster quasi allem unbelebten einen Willen einhauchen und für sich Kämpfen lassen kann, gehen auch so etwas wie Zombies, Skelette etc.
 -	Reale oder Fantasie Kreaturen die in unser Fantasy-Setting halt passen. Wie beispielsweise der Wendigo, Wölfe, Bären, denke das viele Monster aus dem The Witcher Universum auch passen könnten. 
@@ -41,7 +42,8 @@ Charaktere
 ![grafik](https://user-images.githubusercontent.com/69767684/173552686-92b09ef6-c7c2-464d-92c7-e397306248a8.png)
 
 Der Main Character ist ein einfacher Minenarbeiter aus einem Deutschland ähnlichem Land. Wuchs in Armut auf und musste seit früher Kindheit arbeiten, um über die Runden zu kommen. Verliebte sich in die Nachbarstochter, die in ähnlichen Verhältnissen aufwuchs, und heiratete sie als er ca. 20 Jahre alt war. Sie arbeiteten beide hart, um sich eine Zukunft zu ermöglichen, kauften schließlich ein kleines Haus in ihrer Heimatstadt und bekamen eine Tochter. Das Leben war nicht einfach und bestand so gut wie ausschließlich aus Arbeit, als dann ihre Tochter krank wurde mussten sie sehr viel Geld für etliche Arztbesuche ausgeben, die alle erfolglos waren. Zu dieser Zeit wurden die Gerüchte über den neuen Kontinent immer größer, dass es dort möglich wäre durch harte Arbeit reich zu werden und vor allem kursierten Gerüchte über neuartige Heilmittel. So entschloss die Familie sich dazu ein neues Leben anzufangen, verkaufte ihr Haus und nahm ein Schiff nach Amalthea.
-Charakter:
+
+**Charakter:**
 Etwa wie Joel aus „The Last Of Us“, Hat schon viel Tod, Krankheit und Armut in seinem Leben gesehen und erlebt, daher sehr abgehärtet, möchte lediglich seiner Familie ein besseres Leben ermöglichen um jeden Preis, liebt seine Tochter sehr und möchte sie vor den Übeln der realen Welt schützen (etwas overprotective), harte Schale zu Fremden (recht empathielos, humorlos, kalt) aber sehr liebevoll zu Familie (kann sich nur bei seiner Familie öffnen), verbitterte Sicht auf die Welt aber hoffnungsvoll für sich und seine Familie das beste daraus machen zu können
 
 ## Story
@@ -55,7 +57,7 @@ Der Spieler stimmt notgedrungen zu. Nach dem der Spieler das Monster in der Mine
 
 ## Gameplayloop
 
-Upgraden und Equipen: Der Spieler startet immer im Dorf (Hub). In diesem gibt es verschiedene NPCs, die dem Spieler permanente Upgrades etc. im Tausch für Blutkristalle bieten:
+**Upgraden und Equipen:** Der Spieler startet immer im Dorf (Hub). In diesem gibt es verschiedene NPCs, die dem Spieler permanente Upgrades etc. im Tausch für Blutkristalle bieten:
 
 •	Verbessern der Attribute des Spielers (dauerhaft). Diese sind:
 
