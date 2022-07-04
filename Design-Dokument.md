@@ -69,7 +69,7 @@ Der Spieler stimmt notgedrungen zu. Nach dem der Spieler das Monster in der Mine
 
 Der Spieler kann zu jedem Zeitpunkt die Mine betreten und so einen Run starten. 
 
-Looten und Kämpfen: In der Mine looten Spieler Blutkristalle, suchen Powerups, Waffen und Rüstungen zum Bekämpfen der Gegner. Die Mine ist unterteilt in viele Level, Gegner werden von Level zu Level stärker und der Loot besser, zudem gibt es einen tödlichen, von Level zu Level stärker werdenden Nebel, der den Spieler langsam ersticken lässt. Am Ende eines jeden Levels kann der Spieler sich entweder dazu entscheiden, die Mine durch ein Loren System zu verlassen, um seinen Loot zu sichern (und startet wieder im Dorf), oder aber weiterzugehen, um noch mehr Loot zu bekommen. Wenn der Spieler sich entscheidet die Mine zu verlassen kassiert die Firma alle Waffen und Powerups ein, die Blutkristalle kann der Spieler nach Bedarf ausgeben. Beim Tod des Spielers verliert dieser sämtlichen momentan gehaltenen Loot und respawnt im Dorf, ein Teil der verlorenen Blutkristalle kann bei der Leiche des Spielers in der Mine gerettet werden, bei erneutem vorzeitigen Tod despawnt die Leiche. Durch viele Runs wird der Spieler langsam stärker und kann immer tiefer in die Mine vordringen.
+**Looten und Kämpfen:** In der Mine looten Spieler Blutkristalle, suchen Powerups, Waffen und Rüstungen zum Bekämpfen der Gegner. Die Mine ist unterteilt in viele Level, Gegner werden von Level zu Level stärker und der Loot besser, zudem gibt es einen tödlichen, von Level zu Level stärker werdenden Nebel, der den Spieler langsam ersticken lässt. Am Ende eines jeden Levels kann der Spieler sich entweder dazu entscheiden, die Mine durch ein Loren System zu verlassen, um seinen Loot zu sichern (und startet wieder im Dorf), oder aber weiterzugehen, um noch mehr Loot zu bekommen. Wenn der Spieler sich entscheidet die Mine zu verlassen kassiert die Firma alle Waffen und Powerups ein, die Blutkristalle kann der Spieler nach Bedarf ausgeben. Beim Tod des Spielers verliert dieser sämtlichen momentan gehaltenen Loot und respawnt im Dorf, ein Teil der verlorenen Blutkristalle kann bei der Leiche des Spielers in der Mine gerettet werden, bei erneutem vorzeitigen Tod despawnt die Leiche. Durch viele Runs wird der Spieler langsam stärker und kann immer tiefer in die Mine vordringen.
 
 Ziel des Spiels ist zum untersten Level vorzudringen und den dort residierenden Endboss zu besiegen.
 
@@ -144,7 +144,7 @@ Crimson-Mine ist ein Rogue-Lite, daher wird es weniger feste narrative Ereigniss
 
 Jede Kampfrunde besteht aus 2 Aktionen, die Partei mit der höchsten Initiative fängt an, anschließend wird abwechselnd weitergemacht. Alle Parteien wählen gleichzeitig ihre Angriffe aus, führen diese aber nach der Initiativ-Reihenfolge aus. Es gibt zwei verschiedene Arten von Attacken, schnelle und starke. Schnelle Attacken benötigen eine Aktion, starke Attacken benötigen zwei Aktionen. Spieler können jederzeit drei Waffen bei sich führen und diese beliebig während eines Kampfes wechseln. Kämpfe gegen mehrere Gegner gleichzeitig sind möglich, dabei wird abwechselnd von der höchsten Initiative bis nur niedrigsten Angegriffen, wenn zwei Charaktere die selbe Initiative besitzen ist es mit einer 50/50% Chance zufällig, wer zuerst angreift.
 
-Ablauf einer Runde:
+**Ablauf einer Runde:**
 
 Der Spieler entscheidet für jede der zwei Aktionen einen Angriff. Zwischen jedem planmäßig auszuführenden Angriff kann der Spieler seine Waffe wechseln. Nach dem alle Aktionen belegt wurden drückt der Spieler einen bestätigungs-Button und alle Parteien führen nach der Initiativ-Reihenfolge ihre Angriffe aus.
 
@@ -158,19 +158,19 @@ Waffen haben zwei verschiedene Angriffe/Aktionen. Angriffe/Aktionen haben keine 
 
 Alle Werte in den folgenden Kapiteln sind exemplarisch gewählt und noch nicht balanciert. Die Formeln zur Schadensberechnung folgen ebenfalls erstmal exemplarischen Prozentwerten und sind später aus Balancing-Gründen leicht anpassbar.
 
-- Grundschaden: der Basis Wert eines Angriffs.
-- ausgehender Schaden: Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde.
-- angerichteter Schaden: tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung.
+- **Grundschaden:** der Basis Wert eines Angriffs.
+- **ausgehender Schaden:** Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde.
+- **angerichteter Schaden:** tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung.
 
 Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 20% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 5 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: 
 
-Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden. 
+**Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden.** 
 
 Nach derselben Formel richten sich Heilungen und Schilde, die wieder mit ihrem jeweiligen Element skalieren.
 
 Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese verfügen über einen Rüstungswert, der Schaden prozentual verringert. Eine Einheit Rüstung entspricht einer Schadensreduktion von 5%. Daher wird es nicht Möglich sein einen höheren Rüstungswert als 15 zu erreichen, also eine maximale Schadensreduktion von 75%. Um den tatsächlich ankommenden Schaden auszurechnen, benötigt man folgende Formel: 
 
-ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.
+**Ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.**
 
 Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine gewisse Grundinitiative. Der Spieler kann seine Initiative durch Waffen, Rüstungen und im Dorf durch Blutkristalle verbessern, dabei wird einfach seine Grundinitiative um einen bestimmten Wert addiert. Jede Waffe und Rüstung hat einen bestimmten Initiativwert, der mit dem Initiativwert des Spielers addiert wird.
 
@@ -250,7 +250,7 @@ Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level 
 Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
 Hier ein Beispiel eines Gegners:
 
-Kultisten, Leben: 300; Initiative: 10; Angriffe/Aktionen:
+#### Kultisten, Leben: 300; Initiative: 10; Angriffe/Aktionen:
 
 1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
 2.	(Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
@@ -259,23 +259,23 @@ Kultisten, Leben: 300; Initiative: 10; Angriffe/Aktionen:
 
 Crimson Mine ist eine reine Single-Player Erfahrung, daher gibt es keine Symmetrie-/Asymmetrie zwischen verschiedenen Spielerparteien, sondern lediglich zwischen dem Spieler und seinen NPC-Gegnern. Hierbei gibt es in Crimson Mine sowohl Symmetrische als auch Asymmetrische Aspekte:
 
-Symmetrische Aspekte: Der Spieler und alle Gegner folgen demselben grundlegenden Kampfsystem und müssen dieselben Regeln befolgen. Es wird immer gleichzeitig angegriffen, Elemente haben auf beiden Seiten dieselben Effekte und wenn Gegner und Spieler über den gleichen Angriff verfügen wird dieser auch das Exakt selbe verursachen.
+**Symmetrische Aspekte:** Der Spieler und alle Gegner folgen demselben grundlegenden Kampfsystem und müssen dieselben Regeln befolgen. Es wird immer gleichzeitig angegriffen, Elemente haben auf beiden Seiten dieselben Effekte und wenn Gegner und Spieler über den gleichen Angriff verfügen wird dieser auch das Exakt selbe verursachen.
 
-Asymmetrische Aspekte: Der Spieler muss in der Regel stärker als seine Gegner sein, da er viele hintereinander oder manchmal sogar mehrere gleichzeitig bekämpfen muss. Aufgrund dessen hat der Spieler seinen Gegnern gegenüber einige Vorteile. Zum einen kann der Spieler jederzeit zwei Waffen bei sich tragen, Gegner haben in der Regel keine Waffen, sondern greifen mit anderen Fähigkeiten an und haben daher meist eine kleinere Auswahl an Angriffen als der Spieler. Der Spieler verfügt über einen Heiltrank, wohingegen Gegner (bis auf wenige Ausnahmen) keine Leben regenerieren können. Der Spieler kann seine Auswahl an Angriffen und seine Wahl des Schadenstyps jederzeit anpassen, Gegner haben feste Movesets und sind somit eingeschränkter. Eine weitere Ungleichheit sind die Werte des Spielers und seiner Gegner. Je nach Gegnertyp werden Gegner schlechtere oder bessere Werte als der Spieler haben und von Level zu Level stärker werden. Gegen Ende des Spiels werden so gut wie alle Gegner bessere oder zumindest gleiche Werte wie der Spieler haben, allerdings haben Gegner feste Movesets und so kann der Spieler um diese herum Spielen. Außerdem besitzt der Spieler die Möglichkeit Blutkristalle zu erlangen, diese für permanente Verbesserungen seiner Werte auszugeben und somit konstant zwischen einzelnen Runden stärker zu werden, wohingegen jeder Gegner über das gesamte Spiel hinweg gleich bleiben wird.
+**Asymmetrische Aspekte:** Der Spieler muss in der Regel stärker als seine Gegner sein, da er viele hintereinander oder manchmal sogar mehrere gleichzeitig bekämpfen muss. Aufgrund dessen hat der Spieler seinen Gegnern gegenüber einige Vorteile. Zum einen kann der Spieler jederzeit zwei Waffen bei sich tragen, Gegner haben in der Regel keine Waffen, sondern greifen mit anderen Fähigkeiten an und haben daher meist eine kleinere Auswahl an Angriffen als der Spieler. Der Spieler verfügt über einen Heiltrank, wohingegen Gegner (bis auf wenige Ausnahmen) keine Leben regenerieren können. Der Spieler kann seine Auswahl an Angriffen und seine Wahl des Schadenstyps jederzeit anpassen, Gegner haben feste Movesets und sind somit eingeschränkter. Eine weitere Ungleichheit sind die Werte des Spielers und seiner Gegner. Je nach Gegnertyp werden Gegner schlechtere oder bessere Werte als der Spieler haben und von Level zu Level stärker werden. Gegen Ende des Spiels werden so gut wie alle Gegner bessere oder zumindest gleiche Werte wie der Spieler haben, allerdings haben Gegner feste Movesets und so kann der Spieler um diese herum Spielen. Außerdem besitzt der Spieler die Möglichkeit Blutkristalle zu erlangen, diese für permanente Verbesserungen seiner Werte auszugeben und somit konstant zwischen einzelnen Runden stärker zu werden, wohingegen jeder Gegner über das gesamte Spiel hinweg gleich bleiben wird.
 
 Des weiteren gibt es in Crimson Mine eine Asymetrie zwischen einzelnen Runden. Durch Zufallsbasierte Mechaniken kann es dazu kommen, dass Spieler unterschiedliche Ressourcen zum Durchspielen haben:
 
-Symmetrie Aspekte: 
+**Symmetrie Aspekte:** 
 -	Gegner spawnen immer an den gleichen Stellen, haben die gleichen Movesets und Werte.
 -	Spieler verfügen in der Gesamtheit des Spiels über dieselben Ressourcen, nur das Erlangen mancher Ressourcen ist zufallsbasiert.
 -	Spieler können nach jedem Spielversuch in einer Hub-Area ihre Werte verbessern, Waffen freischalten, Items kaufen etc. All dies steht jedem Spieler exakt gleich zur Verfügung für die exakt selben Preise.
 -	Die Level-Struktur ist immer dieselbe, ebenso kommt die Hauptressource des Spiels, die Blutkristalle, an den immer selben Orten vor.
 
-Asymmetrie Aspekte:
+**Asymmetrie Aspekte:**
 -	Die Anzahl an Blutkristallen, die aus einem Vorkommen abbaubar sind, ist zufallsbasiert
 -	Loot ist zufallsbasiert, Waffen und Rüstungen kommen an den immer selben Orten vor, allerdings ist es zufällig welche Waffe oder Rüstung erscheint.
 
-Fairness:
+**Fairness:**
 Wie gut ein Spieler sich in einem einzelnen Versuch schlägt, ist teilweise von Glück abhängig. Dies liegt in der Natur von Roguelite-Spielen, in denen Loot meist zufallsbasiert ist. Ein einzelner Versuch wird davon beeinflusst, welche Waffen, Rüstungen und Upgrades der Spieler findet, hier kann es selbstverständlich gelegentlich dazu kommen, dass Spieler durch glück einen Vorteil bekommen. Dies ist allerdings statistisch gesehen irrelevant, da alle Spieler dieselben Grundchance besitzen, droprates für Gegenstände sind bei jedem Spieler gleich und so besitzen alle Spieler dieselben Chancen. Individuelle Versuche können teilweise Glückbasiert sein allerdings werden über viele Versuche hinweg alle Spieler dieselben Chancen haben. Zudem bietet das Spiel bietet einem genug Möglichkeiten sehr schlechtes Glück auszugleichen: Am Ende eines jeden Levels gibt es einen Altar, bei dem man gegen eine Bezahlung in Form von Blutkristallen die Schadenstypen seiner Waffen und Upgrades anpassen kann. Grundsätzlich geht es in Crimson Mine hauptsächlich darum, in jedem Versuch, mit dem zu Improvisieren was einem gegeben wird. Man versucht sich für eine Waffen-Kombination und ein Element zu entscheiden und dann die dementsprechenden Upgrades zu nehmen. Wenn man viel Pech hat und nicht das richtige Element auf einer Waffe bekommt, oder eine sehr gute Waffe findet, die aber nicht zu den genommenen Upgrades passt, kann man dies am Altar ändern. Zudem ist das Level einer Waffe zufallsbasiert, lässt sich aber ebenfalls am Altar gegen Bezahlung verbessern.
 
 
