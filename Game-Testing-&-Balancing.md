@@ -6,6 +6,8 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 
 ## Testing
 
+![Zeitplan](https://cdn.discordapp.com/attachments/976066442384539688/995338684041810000/Zeitplan.png)
+
 ### Main Menu
 
 • Functional suitability 
@@ -137,27 +139,12 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 • Zahlen
 > • Zahlen aller Mechaniken die etwas mit dem Kampfsystem zutun haben oder mit dieses in irgend einer Weise beeinflussen so balancen, dass das Spiel anspruchsvoll und spaßig ist. <br>
 
-## Zeitplan
+# Erstellung von Testkombinationstabellen, Test Tree und Test Flow Diagramme inkl. Kurzbeschreibung/Herleitung
 
-Da unser Spiel zum jetzigen Zeitpunkt (01.07) noch nicht soweit ist, auf funktioneller und technischer Ebene getestet zu werden, wird sich die nächsten Wochen hauptsächlich mit dem Balancing beschäftigt. Die oben erwähnte balancierte Grundbasis soll bis zum 29.07 fertiggestellt werden und ab da konstant am balancing durch Testen weitergearbeitet werden. Funktionelle und Technische Tests werden anhand von Annahmen geplant, wann welche zu testenden Mechaniken vorliegen werden.
-
-• Balancing
-> • bis 29.07 (balancierte Grundbasis)
-> • bis zum Projektende
-
-• Main Menu
-> • bis 05.08
-
-• General
-> • bis 12.08
-
-• Hub
-> • bis 19.08
-
-• Erkunden
-> • bis 28.08
-
-• Kampf
-> • bis 11.09
-
+## Testkombinationstabellen
+![Teskombinationtabelle](https://cdn.discordapp.com/attachments/976066442384539688/995348424843067483/Testkombinationstabelle.png)
+## Test Tree
+![TestTree](https://cdn.discordapp.com/attachments/976066442384539688/995357124840411166/TestTree.png)
+## Test Flow Diagramme
+![TestFlowDiagramm](https://cdn.discordapp.com/attachments/976066442384539688/995361977612369930/TestFlowDiagramme.png)
 
