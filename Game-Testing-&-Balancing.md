@@ -142,7 +142,7 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 # Erstellung von Testkombinationstabellen, Test Tree und Test Flow Diagramme inkl. Kurzbeschreibung/Herleitung
 
 ## Testkombinationstabellen
-![Teskombinationtabelle](https://cdn.discordapp.com/attachments/976066442384539688/995348424843067483/Testkombinationstabelle.png)
+![Teskombinationtabelle](https://cdn.discordapp.com/attachments/905830757598126110/996747237747069048/Testkombinationstabelle.png)
 ## Test Tree
 ![TestTree](https://cdn.discordapp.com/attachments/976066442384539688/995357124840411166/TestTree.png)
 ## Test Flow Diagramme
