@@ -202,6 +202,7 @@ Intern gab es einige Diskussionen über abgestufte oder stufenlose radiale Verla
 „Nur“ noch 74% aller Befragten stimmten hier für 4 oder höher. Das heißt, dass nochmal über eine leichte Anpassung der Farben nachgedacht wird.
 
 > Frage12: Der große schwebende rote Kristall schafft den Eindruck als könnte dort etwas sein.
+
 96% aller befragen stimmten hier für 4 oder höher (davon 76% für 5) Dieses Element wird in Zukunft also dafür benutzt um die Aufmerksamkeit des Spielers auf sich zu ziehen und ihn so zu lenken.
 
 > Frage13: Ich empfinde, dass sich der Matschboden gut in den Steinboden einfügt.
