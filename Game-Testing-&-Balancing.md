@@ -151,6 +151,30 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 # Umfragen Auswertung
 
 ## Umfrage zum Kampfsystem
+Alle Fragen konnten mit 1 = Trifft überhaupt nicht zu bis 5 = Trifft voll zu beantwortet werden.
+
+> • Frage 1: Ich habe durch den Tutorial Text eine gute Vorstellung bekommen, wie das Kampfsystem funktioniert.
+>> • Die Antworten befanden sich alle im Bereich „trifft voll zu“. Daraus schließen wir das der Beschreibungstext des Kampfsystems gut geeignet ist für unser Kampf – Tutorial.
+
+> • Frage 2: Ich konnte die Beschreibungen der Statuseffekte gut verstehen und weiß genau was diese in einem Kampf bewirken.
+>> • Auswertung: Auch hier befanden sich die Antworten alle im Bereich „trifft voll zu“. Daher können die Beschreibungen der Statuseffekte so im Spiel bleiben.
+
+> • Frage 3: Die Statuseffekte erscheinen mir zu komplex.
+>> • Auswertung: Hier fallen die Ergebnisse zwischen „trifft nicht zu“ und eine Antwort befindet sich in der Mitte. Die Statuseffekte scheinen also tendenziell die richtige Komplexität zu besitzen benötigen allerdings noch ein wenig feinschliff.
+
+> • Frage 4: Ich schätze die Statuseffekte als in etwa gleich stark ein.
+>> • Auswertung: Auswertung: Die Antworten befinden sich bei Frage 4 fast alle im „trifft nicht zu“ Bereich und wir können sehen warum. Die Zahlen sind noch nicht sonderlich balanciert und die Statuseffekte fallen in ihrem Power-Level teilweise stark auseinander. Daher müssen die Zahlen der Statuseffekte noch stark überarbeitet werden.
+
+> • Frage 5: Ich konnte die Beschreibungen der Waffen gut verstehen und weiß genau was diese in einem Kampf bewirken.
+>> • Auswertung: Alle Antworten befinden sich im „trifft voll zu“ Bereich. Also können die Beschreibungstexte der Waffen so im Spiel verwendet werden
+
+> • Frage 6: Die Attacken der Waffen erscheinen mir zu komplex.
+>> • Auswertung: Alle Antworten befinden sich im „trifft nicht zu“ Bereich. Daher scheint die Komplexität der Attacken der Waffen gut zu sein.
+
+> • Frage 7: Ich schätze die Waffen als in etwa gleich stark ein
+>> • Auswertung: Hier fallen die Antworten sehr gemischt aus. Es wurden alle Bereiche ausgewählt, tendenziell aber mehr im „trifft nicht zu“ Bereich. Daher muss auch hier wohl noch etwas an den Zahlen gearbeitet werden.
+
+
 
 ## Umfrage zum Charakter Art Style
 
