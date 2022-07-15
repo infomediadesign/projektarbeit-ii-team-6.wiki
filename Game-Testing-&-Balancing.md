@@ -153,30 +153,108 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 ## Umfrage zum Kampfsystem
 Alle Fragen konnten mit 1 = Trifft überhaupt nicht zu bis 5 = Trifft voll zu beantwortet werden.
 
-> • Frage 1: Ich habe durch den Tutorial Text eine gute Vorstellung bekommen, wie das Kampfsystem funktioniert.
->> • Die Antworten befanden sich alle im Bereich „trifft voll zu“. Daraus schließen wir das der Beschreibungstext des Kampfsystems gut geeignet ist für unser Kampf – Tutorial.
+> Frage 1: Ich habe durch den Tutorial Text eine gute Vorstellung bekommen, wie das Kampfsystem funktioniert.
 
-> • Frage 2: Ich konnte die Beschreibungen der Statuseffekte gut verstehen und weiß genau was diese in einem Kampf bewirken.
->> • Auswertung: Auch hier befanden sich die Antworten alle im Bereich „trifft voll zu“. Daher können die Beschreibungen der Statuseffekte so im Spiel bleiben.
+Auswertung: Die Antworten befanden sich alle im Bereich „trifft voll zu“. Daraus schließen wir das der Beschreibungstext des Kampfsystems gut geeignet ist für unser Kampf – Tutorial.
 
-> • Frage 3: Die Statuseffekte erscheinen mir zu komplex.
->> • Auswertung: Hier fallen die Ergebnisse zwischen „trifft nicht zu“ und eine Antwort befindet sich in der Mitte. Die Statuseffekte scheinen also tendenziell die richtige Komplexität zu besitzen benötigen allerdings noch ein wenig feinschliff.
+> Frage 2: Ich konnte die Beschreibungen der Statuseffekte gut verstehen und weiß genau was diese in einem Kampf bewirken.
 
-> • Frage 4: Ich schätze die Statuseffekte als in etwa gleich stark ein.
->> • Auswertung: Auswertung: Die Antworten befinden sich bei Frage 4 fast alle im „trifft nicht zu“ Bereich und wir können sehen warum. Die Zahlen sind noch nicht sonderlich balanciert und die Statuseffekte fallen in ihrem Power-Level teilweise stark auseinander. Daher müssen die Zahlen der Statuseffekte noch stark überarbeitet werden.
+Auswertung: Auch hier befanden sich die Antworten alle im Bereich „trifft voll zu“. Daher können die Beschreibungen der Statuseffekte so im Spiel bleiben.
 
-> • Frage 5: Ich konnte die Beschreibungen der Waffen gut verstehen und weiß genau was diese in einem Kampf bewirken.
->> • Auswertung: Alle Antworten befinden sich im „trifft voll zu“ Bereich. Also können die Beschreibungstexte der Waffen so im Spiel verwendet werden
+> Frage 3: Die Statuseffekte erscheinen mir zu komplex.
 
-> • Frage 6: Die Attacken der Waffen erscheinen mir zu komplex.
->> • Auswertung: Alle Antworten befinden sich im „trifft nicht zu“ Bereich. Daher scheint die Komplexität der Attacken der Waffen gut zu sein.
+Auswertung: Hier fallen die Ergebnisse zwischen „trifft nicht zu“ und eine Antwort befindet sich in der Mitte. Die Statuseffekte scheinen also tendenziell die richtige Komplexität zu besitzen benötigen allerdings noch ein wenig feinschliff.
 
-> • Frage 7: Ich schätze die Waffen als in etwa gleich stark ein
->> • Auswertung: Hier fallen die Antworten sehr gemischt aus. Es wurden alle Bereiche ausgewählt, tendenziell aber mehr im „trifft nicht zu“ Bereich. Daher muss auch hier wohl noch etwas an den Zahlen gearbeitet werden.
+> Frage 4: Ich schätze die Statuseffekte als in etwa gleich stark ein.
 
+Auswertung: Auswertung: Die Antworten befinden sich bei Frage 4 fast alle im „trifft nicht zu“ Bereich und wir können sehen warum. Die Zahlen sind noch nicht sonderlich balanciert und die Statuseffekte fallen in ihrem Power-Level teilweise stark auseinander. Daher müssen die Zahlen der Statuseffekte noch stark überarbeitet werden.
 
+> Frage 5: Ich konnte die Beschreibungen der Waffen gut verstehen und weiß genau was diese in einem Kampf bewirken.
+
+Auswertung: Alle Antworten befinden sich im „trifft voll zu“ Bereich. Also können die Beschreibungstexte der Waffen so im Spiel verwendet werden
+
+> Frage 6: Die Attacken der Waffen erscheinen mir zu komplex.
+
+Auswertung: Alle Antworten befinden sich im „trifft nicht zu“ Bereich. Daher scheint die Komplexität der Attacken der Waffen gut zu sein.
+
+> Frage 7: Ich schätze die Waffen als in etwa gleich stark ein
+
+Auswertung: Hier fallen die Antworten sehr gemischt aus. Es wurden alle Bereiche ausgewählt, tendenziell aber mehr im „trifft nicht zu“ Bereich. Daher muss auch hier wohl noch etwas an den Zahlen gearbeitet werden.
 
 ## Umfrage zum Charakter Art Style
+Alle Fragen konnten mit 1( = Stimme überhaupt nicht zu) bis 5 (= Stimme voll zu) beantwortet werden.
+
+
+> Frage 1: Ich empfinde, dass der Hauptcharakter (roter Kasten) stark hervorsticht.
+
+Viele Leute haben auf diese Frage mit 1(47,1%) oder 2 (23,5%) geantwortet, keiner hat mit 5 geantwortet und es waren ein paar gemischte Antworten in der Mitte mit 3 (11,8%) und 4 (17,6%). 
+Für uns ist das ein positives Ergebnis, da es unser Ziel war einen eher „normal“ aussehenden Hauptcharakter zu erstellen. In der Story ist es ein wichtiger Punkt, dass der Charakter kein besonderer zu sein scheint, deswegen wird  das vom Design reflektiert.
+
+
+> Frage 2: Ich empfinde, dass sich alle Charaktere voneinander unterscheiden. 
+
+Viele Leute haben auf diese Frage mit 5 (58,8%) oder 4 (29,4%) geantwortet, keiner hat mit 1 oder 2 geantwortet und es waren ein paar die 3 (11,8%) antworteten.
+Auch das ist ein positives Ergebnis für uns, da wir natürlich wollten, dass man die NPC´s, die eine Interaktionsmöglichkeit geben und Gameplay relevant sind, sich voneinander unterscheiden. 
+
+
+> Frage 3: Ich kann mir vorstellen, dass alle Charaktere aus dem gleichen Spiel kommen.
+
+Der größte Anteil an antworten war 5 (88,2%) und der Rest war 4 (11,8%). 
+Das ist ein sehr gutes Ergebnis, da es uns zeigt, dass unser Charakterdesign stimmig untereinander ist. Mit dem Kontext der vorherigen Frage wissen wir, aber auch das sich unsere Charaktere gut unterscheiden, obwohl sie stimmig wirken.
+
+> Frage 4: Dieser Charakter könnte ein Wissenschaftler sein.
+
+Das Ergebnis ist gemischt ausgefallen mit der Mehrheit bei 3 (41,2%) und bei 4 (29,4%). Die anderen Antworten liegen bei 1 (5,9%), 2 (5,9%) und 5 (17,6%). 
+Auch wenn die Antworten eher zu einer Zustimmung tendieren, kann man nicht davon reden, dass der gewünschte Effekt an die Leute gekommen ist. Hier muss das Design überarbeitet werden und mehr Elemente eines Wissenschaftlers gezeigt werden.
+
+
+> Frage 5: Dieser Charakter könnte eine Händlerin sein.
+
+Das Ergebnis ist gemischt ausgefallen mit der Mehrheit bei 3 (41,2%) und bei 2 (29,4%). Die anderen Antworten liegen bei 5 (5,9%), 4 (17,6%). 
+Hier ist dieses Ergebnis keine Überraschung, da dieses Design eher eine nicht gewöhnliche Händlerin darstellt. Ihr Design wird wahrscheinlich etwas angepasst, damit es mehr erkennbar wird, dass mit ihr verhandelt, werden kann. Vieles wird durch ihr Haus gezeigt, wodurch es klarer werden könnten, dass sie eine Händlerin ist. 
+
+
+> Frage 6: Dieser Charakter könnte ein Schmied sein.
+
+Der größte Anteil an Antworten war 5 (52,9%) und 4 (35,3%). Ein kleiner Rest war bei 3 (11,8%).
+Hier ist das Ergebnis positiv und der gewünschte Effekt kam rüber.
+
+
+> Frage 7: Dieser Charakter könnte ein Bänker sein.
+
+Der größte Anteil an antworten war 5 (41,2%) und 4 (41,2%). Ein kleiner Rest war bei 3 (11,8%) und 2 (5,9%).
+Hier ist das auch Ergebnis positiv und der gewünschte Effekt kam rüber, aber nicht so ideal, wie bei der vorherigen Frage.
+
+
+> Frage 8: Diese zwei Charaktere kann ich gut auseinanderhalten.
+
+Ein sehr ausgeglichenes Ergebnis  die Antworten 2, 3 und 4 (29,4%) wurden gleich oft gewählt und ein paar Mal 5 (11,8).
+Ein zu ausgeglichenes Ergebnis, was nicht gewünscht wurde. Es wird nochmal an den NPC´s gearbeitet werden müssen, da sie sich nicht genug vom Hauptcharakter unterscheiden.
+
+> Frage 9: Ich erkenne, dass sich in diesem GIF der Character heilt.
+
+Der größte Anteil an Antworten war 5 (76,5%). Ein kleiner Rest war bei 3 (11,8%) und 2,4 (5,9%).
+Ein gutes Ergebnis und zeigt uns, dass wir in die richtige Richtung gehen.
+
+
+
+> Frage 10: Ich könnte mir vorstellen diesen Gegner im Spiel anzutreffen.
+
+Der größte Anteil an antworten war 5 (70,6%) und 4 (23,5%). Ein kleiner Rest war bei 3 (5,9%).
+Ein gutes Ergebnis, um abzuschätzen, wie gut welche Designs in das Spiel passen. Mit Skeleten gehen wir in eine gute Richtung.
+
+
+> Frage 11: Ich könnte mir vorstellen diesen Gegner im Spiel anzutreffen
+
+Der größte Anteil an antworten war 5 (70,6%). Ein kleiner Rest war bei 4 (11,8%), 3 (11,8%) und 2 (5,9%).
+Ein gutes Ergebnis, um abzuschätzen, wie gut welche Designs in das Spiel passen. Mit dem Slime gehen wir in eine gute Richtung, aber nicht so ideal, wie beim Skelett.
+
+
+> Frage 12: Ich könnte mir vorstellen diesen Gegner im Spiel anzutreffen
+
+Der größte Anteil an antworten war 5 (82,4%). Ein kleiner Rest war bei 4 (11,8%) und 3 (5,9%).
+Ein gutes Ergebnis, um abzuschätzen, wie gut welche Designs in das Spiel passen. Mit der Fledermaus gehen wir in eine sehr gute Richtung.
+
 
 ## Umfrage zum Environment Art Style
 Alle Fragen konnten mit 1 = Trifft überhaupt nicht zu bis 5 = Trifft voll zu beantwortet werden.
