@@ -148,3 +148,71 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 ## Test Flow Diagramme
 ![TestFlowDiagramm](https://cdn.discordapp.com/attachments/976066442384539688/995361977612369930/TestFlowDiagramme.png)
 
+# Umfragen Auswertung
+
+## Umfrage zum Kampfsystem
+
+## Umfrage zum Charakter Art Style
+
+## Umfrage zum Environment Art Style
+Alle Fragen konnten mit 1 = Trifft überhaupt nicht zu bis 5 = Trifft voll zu beantwortet werden.
+
+### Fragen zum HUB:
+> Frage1: Ich empfand die Spannung zwischen dem Hub und der Mine als passend
+
+88% aller befragten wählten 4 (68%) oder 5 (20%). Hiermit ist gezeigt, dass die beiden Umgebungen zueinander passen.
+
+> Frage2: Das Hub erinnerte mich an Western
+
+Auch hier wählten 88% alle befragten 4 (24%) oder 5 (64%). Daraus lässt sich schließen, dass das Western Gefühl schon sehr gut rüberkommt. Einige wenige jedoch stimmten für 2 und 3. Also werden noch einige Kleinigkeiten die zum Westernsetting beitragen hinzugefügt.
+
+> Frage3: Häuser mit Saloon Türen machen den Eindruck als könnte man sie betreten
+> Frage4: Häuser ohne Türen (nur schwarz) machen den Eindruck als könnte man sie betreten
+
+Ein Großteil der befragten empfand bei beiden Türvarianten, dass sie betretbar wären. Jedoch soll bei beiden dieser Eindruck nicht entstehen. Hier muss also noch nachgearbeitet werden.
+
+> Frage5: Ich empfand, dass das Hub genug Props hat und nicht "leer" aussieht
+
+Hier haben nur noch 64% alle befragten für 4 oder höher gestimmt. Weniger als bei den Vorherigen Aussagen. Auch hier ist es also das Ziel nachzuarbeiten und das Hub mit etwas mehr Gegenständen zu füllen.
+
+> Frage6: Ich empfand die Kakteen als stimmig
+
+Diese aussage wurde zu 92% mit 4 oder 5 bewertet. Demnach bleiben die Kakteen wie sie sind und es werden eventuell mehr hinzugefügt.
+
+> Frage7: Ich empfand, dass der Art Style des Hubs zu dem der Mine passt
+
+Hier antworteten 76% mit 4 oder 5 (44%). Dies ist ein zufriedenstellendes Ergebnis und es werden keine großen Veränderungen am Art Style getätigt
+
+> Frage8: Ich empfand die Farbwirkung des Hubs als in sich schlüssig und passend
+
+84% aller befragten antwortete für 4 oder höher davon 56% für 5. Auch dieses Ergebnis zeigt, dass in diesem Bereich keine weiteren Grundlegenden Änderungen Notwendig sind.
+
+### Fragen zum MINE:
+
+> Frage9: Auch wenn das Leuchten des Spielers und der Fackeln nicht im Pixelstil ist, empfinde ich es als passend
+
+Intern gab es einige Diskussionen über abgestufte oder stufenlose radiale Verlauf. Wir haben uns dann auf stufenlose geändert und so den Pixelartstil gebrochen. Dieser Stilbruch scheint laut Ergebnissen 4 (24%) und 5 (56%) scheint dieser Stilbruch angemessen und wir daher so beibehalten.
+
+> Frage10: Ich empfinde, dass die Steinbauten (Statuen, und andere Gebilde aus Stein) gut in das Level passen
+
+88% aller Befragten stimmten für 4 oder höher. Der Stil der Steinbauten wird daher beibehalten und eventuell weiter ausgeführt.
+
+> Frage11: Ich empfinde, dass die Farben der Steinbauten (Statuen, und andere Gebilde aus Stein) gut zu den anderen Farben der Mine passen
+
+„Nur“ noch 74% aller Befragten stimmten hier für 4 oder höher. Das heißt, dass nochmal über eine leichte Anpassung der Farben nachgedacht wird.
+
+> Frage12: Der große schwebende rote Kristall schafft den Eindruck als könnte dort etwas sein.
+96% aller befragen stimmten hier für 4 oder höher (davon 76% für 5) Dieses Element wird in Zukunft also dafür benutzt um die Aufmerksamkeit des Spielers auf sich zu ziehen und ihn so zu lenken.
+
+> Frage13: Ich empfinde, dass sich der Matschboden gut in den Steinboden einfügt.
+
+80% aller befragten stimmten hier für 4 oder höher. Auch hier wird also vorerst keine weitere Arbeit geleistet und der Matschboden als „fertig“ angesehen.
+
+> Frage14: Die Stacheln im Matschboden erwecken den Anschein, als würden sie dem Spieler Schaden zufügen
+
+Die Befragten lieferten bei dieser Aussage ein sehr durchwachsenes Ergebnis.
+1 (8%) 2 (24%) 3 (16%) 4 (20%) 5 (32%). Es wird also noch nicht genug klar, dass diese Zacken gefährlich sind. Demnach wird hier noch nachgearbeitet.
+
+> Frage15: Die allgemeine Farbwirkung in der Mine wirkt auf mich stimmig
+
+100% aller befragten stimmten für 4 oder höher, davon 64% für 5. Dies ist das deutlichste Ergebnis dieser Umfrage. Die Farben werden also beibehalten und nicht weiter verändert.
