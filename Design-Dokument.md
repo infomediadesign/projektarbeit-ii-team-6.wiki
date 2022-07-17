@@ -250,7 +250,8 @@ Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level 
 Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
 Hier ein Beispiel eines Gegners:
 
-#### Kultisten, Leben: 300; Initiative: 10; Angriffe/Aktionen:
+#### Kultisten, 
+Leben: 300; Initiative: 10; Angriffe/Aktionen:
 
 1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
 2.	(Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
