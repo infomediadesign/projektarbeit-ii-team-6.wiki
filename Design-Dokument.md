@@ -162,7 +162,7 @@ Alle Werte in den folgenden Kapiteln sind exemplarisch gewählt und noch nicht b
 - **ausgehender Schaden:** Schaden, nachdem er mit den Upgrades im Besitz des Spielers verrechnet wurde.
 - **angerichteter Schaden:** tatsächlich angerichteter Schaden nach der Schadensnegierung durch Rüstung.
 
-Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 20% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 5 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: 
+Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 10% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 10 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: 
 
 **Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden.** 
 
