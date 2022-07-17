@@ -164,7 +164,7 @@ Alle Werte in den folgenden Kapiteln sind exemplarisch gewählt und noch nicht b
 
 Jeder Angriff im Spiel hat einen festen Schadenswert, dieser wird prozentual von Upgrades im Besitz des Spielers verstärkt. Ein Upgrade entspricht einer Schadensverstärkung von 10% mit dem jeweiligen Element, weitere Upgrades werden addiert, der angerichtete Schaden mit einem Element verdoppelt sich also alle 10 Upgrades des jeweiligen Elementes. Der tatsächlich ausgehende Schaden folgt also der Formel: 
 
-**Grundschaden * (1 + (0,2 * Upgrades)) = ausgehender Schaden.** 
+**Grundschaden * (1 + (0,1 * Upgrades)) = ausgehender Schaden.** 
 
 Nach derselben Formel richten sich Heilungen und Schilde, die wieder mit ihrem jeweiligen Element skalieren.
 
