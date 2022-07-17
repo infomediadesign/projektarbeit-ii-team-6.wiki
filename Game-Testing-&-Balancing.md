@@ -163,7 +163,7 @@ Auswertung: Auch hier befanden sich die Antworten alle im Bereich „trifft voll
 
 > Frage 3: Die Statuseffekte erscheinen mir zu komplex.
 
-Auswertung: Hier fallen die Ergebnisse zwischen „trifft nicht zu“ und eine Antwort befindet sich in der Mitte. Die Statuseffekte scheinen also tendenziell die richtige Komplexität zu besitzen benötigen allerdings noch ein wenig feinschliff.
+Auswertung: Hier fallen die Ergebnisse eher auf „trifft nicht zu“ und eine Antwort befindet sich in der Mitte. Die Statuseffekte scheinen also tendenziell die richtige Komplexität zu besitzen benötigen allerdings noch ein wenig feinschliff.
 
 > Frage 4: Ich schätze die Statuseffekte als in etwa gleich stark ein.
 
