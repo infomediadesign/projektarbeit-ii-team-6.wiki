@@ -283,7 +283,7 @@ Diese aussage wurde zu 92% mit 4 oder 5 bewertet. Demnach bleiben die Kakteen wi
 
 > Frage7: Ich empfand, dass der Art Style des Hubs zu dem der Mine passt
 
-Hier antworteten 76% mit 4 oder 5 (44%). Dies ist ein zufriedenstellendes Ergebnis und es werden keine großen Veränderungen am Art Style getätigt
+Hier antworteten 76% mit 4 (32%) oder 5 (44%). Dies ist ein zufriedenstellendes Ergebnis und es werden keine großen Veränderungen am Art Style getätigt
 
 > Frage8: Ich empfand die Farbwirkung des Hubs als in sich schlüssig und passend
 
