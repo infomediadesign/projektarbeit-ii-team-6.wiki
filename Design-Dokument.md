@@ -170,7 +170,7 @@ Nach derselben Formel richten sich Heilungen und Schilde, die wieder mit ihrem j
 
 Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese verfügen über einen Rüstungswert, der Schaden prozentual verringert. Eine Einheit Rüstung entspricht einer Schadensreduktion von 5%. Daher wird es nicht Möglich sein einen höheren Rüstungswert als 15 zu erreichen, also eine maximale Schadensreduktion von 75%. Um den tatsächlich ankommenden Schaden auszurechnen, benötigt man folgende Formel: 
 
-**Ausgehender Schaden * (1 – (00,5 * Rüstung)) = angerichteter Schaden.**
+**Ausgehender Schaden * (1 – (0,05 * Rüstung)) = angerichteter Schaden.**
 
 Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine gewisse Grundinitiative. Der Spieler kann seine Initiative durch Waffen, Rüstungen und im Dorf durch Blutkristalle verbessern, dabei wird einfach seine Grundinitiative um einen bestimmten Wert addiert. Jede Waffe und Rüstung hat einen bestimmten Initiativwert, der mit dem Initiativwert des Spielers addiert wird.
 
