@@ -172,8 +172,6 @@ Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese
 
 **Ausgehender Schaden * (1 – (0,05 * Rüstung)) = angerichteter Schaden.**
 
-Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine gewisse Grundinitiative. Der Spieler kann seine Initiative durch Waffen, Rüstungen und im Dorf durch Blutkristalle verbessern, dabei wird einfach seine Grundinitiative um einen bestimmten Wert addiert. Jede Waffe und Rüstung hat einen bestimmten Initiativwert, der mit dem Initiativwert des Spielers addiert wird.
-
 ### Statuseffekte und sonstige Sondereffekte
 
 #### Brennen (Statuseffekt):
@@ -182,14 +180,14 @@ Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine
 -	Wenn das Opfer für eine volle Runde nicht mehr brennt, stellt es seine Rüstung vollständig wieder her.
 
 #### Bluten (Statuseffekt):
--	Das Opfer fängt an zu bluten und erleidet zum Ende jeder Runde 8 Schaden, dieser Effekt ist bis zu 4-mal stapelbar, ein Stapel baut sich nach 2 Runden ab.
+-	Das Opfer fängt an zu bluten und erleidet zum Ende jeder Runde 5 Schaden, dieser Effekt ist bis zu 4-mal stapelbar, ein Stapel baut sich nach 2 Runden ab.
 
 #### Kritische Treffer (Sondereffekt):
 -	Ein Effekt der den Schaden eines Angriffs um 200% verstärkt.
 
 #### Kälte:
 
--	Das Opfer verursacht mit allen seinen Angriffen 20% weniger Schaden. Dieser Effekt lässt sich bis zu drei Mal Stapeln und hält für 4 Runden. Eingefrorene Gegner sind immun gegen Kälte.
+-	Das Opfer verursacht mit allen seinen Angriffen 15% weniger Schaden. Dieser Effekt lässt sich bis zu drei Mal Stapeln und hält für 4 Runden. Eingefrorene Gegner sind immun gegen Kälte.
 
 #### Einfrieren:
 -	Das Opfer kann für 2 Runden keine Aktionen ausführen. Wird das Opfer innerhalb dieser Zeit angegriffen, richtet dieser Angriff doppelten Schaden an und der Effekt verschwindet.
@@ -198,13 +196,13 @@ Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine
 
 #### Feuer
 
-##### Feuerdolch, Angriffe:
+##### Feuerschwert, Angriffe:
 1. (Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
-2. (Schnell) Richte dem Opfer 15 Schaden an, dieser Angriff landet einen kritischen Treffer, wenn das Opfer brennt.
+2. (Schnell) Richte dem Opfer 5 Schaden an, dieser Angriff landet einen kritischen Treffer, wenn das Opfer brennt.
 
 ##### Feuerstab, Angriffe:
 1. (Stark) Verbrenne alle am Kampf beteiligten Gegner für 4 Runden 
-2. (Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
+2. (Stark) Wenn das Opfer brennt, konsumiere seinen Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz des Opfers um 25% zu steigern. Richte die selbst 5 Schaden an.
 
 #### Physisch/Blut
 
@@ -213,34 +211,47 @@ Initiative funktioniert wesentlich einfacher, jeder Kampfteilnehmer besitzt eine
 2.	(Schnell) Richte dem Gegner für jede Instanz bluten 5 Schaden an.
 
 ##### Blutmagiestab, Angriffe:
-1.	(Stark) Alle Schadensbasierten Statuseffekte können für die nächsten 10 Runden mit einer 50% Chance einen kritischen Treffer landen.
-2.	(Stark) (Stark) Für die nächsten 5 Runden richten alle schellen Angriffe halben Schaden an, Statuseffekte dieser Angriffe werden allerdings doppelt auf den Gegner übertragen
+1.	(Schnell) Alle Schadensbasierten Statuseffekte können für die nächsten 4 Runden mit einer 50% Chance einen kritischen Treffer landen.
+2.	(Schnell) (Stark) Für die nächsten 4 Runden richten alle schellen Angriffe halben Schaden an, Statuseffekte dieser Angriffe werden allerdings doppelt auf den Gegner übertragen
 
 #### Wasser/Eis
 
 ##### Wasserstab, Angriffe:
-1.	(Stark) Lasse es für 3 Runden Regnen, beim Ende einer Runde wird jedem am Kampf Beteiligtem Gegner ein Stapel Kälte zugefügt. 
-2.	(Stark) Schieße eine Welle aus Eis auf den Gegner, verursache 5 Schaden für jeden Stapel Kälte, die auf dem Gegner liegt, Wenn der Gegner 3 Stapel Kälte hat, friere ihn ein. 
+1.	(Stark) Lasse es für 3 Runden Regnen, beim Ende einer Runde wird jedem am Kampf Beteiligtem Gegner ein Stapel Kälte zugefügt. Wenn es bereits Regnet hat dieser Angriff keine Wirkung. 
+2.	(Schnell) Schieße eine Welle aus Eis auf den Gegner, verursache 5 Schaden für jeden Stapel Kälte, die auf dem Gegner liegt, Wenn der Gegner 3 Stapel Kälte hat, friere ihn ein.
 
 ##### Eis Speer, Angriffe:
 3.	(Schnell) Verursache 10 Schaden und eine Instanz Kälte, plus 5 Schaden für jede Instanz Kälte, die bereits auf dem Gegner liegt.
-4.	(Stark) Konsumiere alle Kälte Instanzen eines Gegners und Heile dich Jeweils um 20.
+4.	(Stark) Konsumiere alle Kälte Instanzen eines Gegners und Heile dich Jeweils um 10.
 
 #### Erde/Metall
 
 ##### Eisenhammer, Angriffe:
-1.	(Stark) Verursache dem Gegner 25 Schaden, dieser Angriff trifft kritisch, wenn der Gegner Handlungsunfähig ist.
+1.	(Stark) Verursache dem Gegner 25 Schaden, dieser Angriff richtet für jede Instanz Schild einen extra Schaden an.
 2.	(Stark) Schlage auf den Boden und verursache ein Erdbeben, alle am Kampf Beteiligten Gegner erhalten 20 Schaden und verlieren 2 Initiative für den Rest des Kampfes.
 
 ##### Stab der Erde, Angriffe:
-1.	(Stark) Umgib dich mit einem Schild aus Erde und Metall, erhalte 25 Zusätzliche Leben für 2 Runden. 
-2.	(Stark) Konsumiere deinen Schild und schieße metallene Stacheln auf alle Gegner deiner Wahl. Für jeden Punkt Schild steht dir ein Schadenspunkt zur Verfügung, der Schaden wird auf alle Gegner gleichmäßig (aufgerundet) aufgeteilt.
+1.	(Stark) Umgib dich mit einem Schild aus Erde und Metall mit einem Wert von 35. 
+2.	(Stark) Konsumiere deinen Schild und verstärke deinen Schaden für jede Instanz Schild um 5% für den nächsten Angriff.
 
 #### Natur/Pflanze
 
 ##### Druidenstab, Angriffe:
 1.	(Stark) Heile alle momentan auf dir liegenden Statuseffekte.
-2.	(Stark) Konsumiere alle Statuseffekte aller Gegner, richte pro Instanz 5 Schaden an und heile dich um den Schaden.
+2.	(Stark) Konsumiere alle Statuseffekte aller Gegner, richte pro Instanz 10 Schaden an und heile dich um den Schaden.
+
+##### Druidentalisman, Angriffe:
+1.	(Schnell) Lasse eine Ranke wachsen, die das Opfer festhält. Jede Ranke verursacht am Ende einer Runde 5 Schaden, Heilt dich um 5 und reduziert die Initiative des Opfers um 1. Du kannst maximal 5 Ranken gleichzeitig im Kampf haben.
+2.	(Stark) Alle Ranken greifen ihr Opfer an und verursachen dabei 10 Schaden, heile dich um den Schaden, die Ranken sterben danach ab.
+
+### Spieler Start Stats
+
+Mit diesen Werten beginnt der Spieler Crimson Mine
+
+- Initiative: 5
+- Leben: 100
+- Sauerstoff: 100
+- Bewegungsgeschwindigkeit: -
 
 ### Gegner
 
@@ -248,13 +259,41 @@ Jeder Gegner wird ein individuelles, festgelegtes Moveset an Angriffen/Aktionen 
 Die Werte der Angriffe/Aktionen von Gegnern werden einen bestimmten Grundwert haben und dann von Level zu Level steigen, dies wird über dieselben Formeln wie im Kapitel [States, Berechnungsvorschrift, Parameter](#states-berechnungsvorschrift-parameter) berechnet, Gegner werden also von Level zu Level mehr Powerups bekommen.
 Gegner besitzen einen Grundwert an Initiative und Leben, der von Level zu Level steigen wird.
 Gegner sind nicht an das Waffensystem gebunden, sie können beliebig viele Angriffe/Aktionen besitzen.
-Hier ein Beispiel eines Gegners:
 
-#### Kultisten, 
-Leben: 300; Initiative: 10; Angriffe/Aktionen:
+#### Fledermaus, 50 Leben ; Ini 15
+- 10 Schaden jede Runde
 
+#### Schleim, 75 Leben ; Ini 5
+- 10 Schaden jede Runde
+
+Skelett, 100 Leben ; Ini 10
+- 5 Schaden jede Runde
+
+Kultist, 100 Leben ; Ini 15
 1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
-2.	(Stark) Wenn das Opfer brennt, konsumiere den Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz um 25% zu steigern und 5 Schaden an dir selbst zu verursachen. Dies stellt nicht die verlorene Rüstung des Gegners wieder her.
+2.	(Schnell) Richte dem Opfer 5 Schaden an, dieser Angriff landet einen kritischen Treffer, wenn das Opfer brennt.
+
+Golem, 100 Leben ; Ini 1
+1.	(Stark) Verursache dem Gegner 10 Schaden, dieser Angriff richtet für jede Instanz Schild einen extra Schaden an.
+2.	(Stark) Umgib dich mit einem Schild aus Erde und Metall mit einem Wert von 20. 
+
+Pflanzenimp, 200 Leben ; Ini 1
+1.	(Stark) Heile alle momentan auf dir liegenden Statuseffekte.
+2.	(Stark) Konsumiere alle Statuseffekte aller Gegner, richte pro Instanz 5 Schaden an und heile dich um den Schaden.
+3.	(Schnell) Lasse eine Ranke wachsen, die das Opfer festhält. Jede Ranke verursacht am Ende einer Runde 5 Schaden.
+4.	(Stark) Alle Ranken greifen ihr Opfer an und verursachen dabei 10 Schaden, heile dich um die Hälfte des Schadens, die Ranken sterben danach ab.
+
+Fireimp, 150 Leben ; Ini 5
+1.	(Schnell) Verursache dem Gegner 5 Schaden und verbrenne ihn für eine Runde.
+2.	(Schnell) Richte dem Opfer 5 Schaden an, dieser Angriff landet einen kritischen Treffer, wenn das Opfer brennt.
+3.	(Stark) Verbrenne alle am Kampf beteiligten Gegner für 4 Runden
+4.	(Stark) Wenn das Opfer brennt, konsumiere seinen Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz des Opfers um 20% zu steigern. Richte die selbst 5 Schaden an.
+
+Wasserimp, 200 Leben ; Ini 1
+1.	(Stark) Lasse es für 3 Runden Regnen, beim Ende einer Runde wird jedem am Kampf Beteiligtem Gegner ein Stapel Kälte zugefügt. Wenn es bereits Regnet hat dieser Angriff keine Wirkung.
+2.	(Schnell) Schieße eine Welle aus Eis auf den Gegner, verursache 5 Schaden für jeden Stapel Kälte, die auf dem Gegner liegt, Wenn der Gegner 3 Stapel Kälte hat, friere ihn ein.
+3.	(Schnell) Verursache 5 Schaden und zwei Instanzen Kälte, plus 5 Schaden für jede Instanz Kälte, die bereits auf dem Gegner liegt.
+4.	(Stark) Konsumiere alle Kälte Instanzen eines Gegners und Heile dich Jeweils um 10.
 
 ## Symmetrie-/Asymmetrie-Aspekte im Spiel
 
@@ -279,38 +318,49 @@ Des weiteren gibt es in Crimson Mine eine Asymetrie zwischen einzelnen Runden. D
 **Fairness:**
 Wie gut ein Spieler sich in einem einzelnen Versuch schlägt, ist teilweise von Glück abhängig. Dies liegt in der Natur von Roguelite-Spielen, in denen Loot meist zufallsbasiert ist. Ein einzelner Versuch wird davon beeinflusst, welche Waffen, Rüstungen und Upgrades der Spieler findet, hier kann es selbstverständlich gelegentlich dazu kommen, dass Spieler durch glück einen Vorteil bekommen. Dies ist allerdings statistisch gesehen irrelevant, da alle Spieler dieselben Grundchance besitzen, droprates für Gegenstände sind bei jedem Spieler gleich und so besitzen alle Spieler dieselben Chancen. Individuelle Versuche können teilweise Glückbasiert sein allerdings werden über viele Versuche hinweg alle Spieler dieselben Chancen haben. Zudem bietet das Spiel bietet einem genug Möglichkeiten sehr schlechtes Glück auszugleichen: Am Ende eines jeden Levels gibt es einen Altar, bei dem man gegen eine Bezahlung in Form von Blutkristallen die Schadenstypen seiner Waffen und Upgrades anpassen kann. Grundsätzlich geht es in Crimson Mine hauptsächlich darum, in jedem Versuch, mit dem zu Improvisieren was einem gegeben wird. Man versucht sich für eine Waffen-Kombination und ein Element zu entscheiden und dann die dementsprechenden Upgrades zu nehmen. Wenn man viel Pech hat und nicht das richtige Element auf einer Waffe bekommt, oder eine sehr gute Waffe findet, die aber nicht zu den genommenen Upgrades passt, kann man dies am Altar ändern. Zudem ist das Level einer Waffe zufallsbasiert, lässt sich aber ebenfalls am Altar gegen Bezahlung verbessern.
 
+## Ressourcen / Upgrades
 
-## Konsumierbare Gegenstände
+### Upgrades
 
-(Work in progress)
+Spieler können sich im Dorf bei unterschiedlichen NPCs Upgrades und Items mit Blutkristallen kaufen. 
 
-- Dynamit zum sofortigem Abbau von Vorkommen in einem großen Radius, hiermit kann man viel Zeit sparen.
-- Extra Heilung
-- Temporäre Schadensboosts
+Beim Wissenschaflter kann man seine Stats verbessern:
 
-## Ressourcen und Upgrades 
+• Initiative
+> • Kosten: 150 / 300 / 450 / 600 / 750
+> • Upgrade pro kauf: 5
 
-(Work in progress)
+• Leben 
+> • Kosten: 100, mit jedem Upgrade wird es 50 teurer
+> • Upgrade pro kauf: 10, maximale Leben des Spielers: 200
 
-Blutkristalle haben verschiedene Qualitätsstufen. In jedem Level gibt es eine Festgelegte Qualitätsstufe an Blutkristallen, diese werden von Level zu Level besser. Bessere Upgrades können erst mit besseren Blutkristallen freigeschaltet werden.
+• Sauerstoff
+> • Kosten: 100, mit jedem Upgrade wird es 50 teurer
+> • Upgrade pro kauf: 10, maximaler Sauerstoff des Spielers: 200
 
-Von Blutkristallen kann man sich im Dorf folgende Dinge Kaufen:
+• Pro Run einmalig mit 10% der Leben und 30% der Nebelleiste wiederbelebt werden
+> • Kosten: 500 / 1000 / 1500 / 2000 	
+> • Upgrade pro kauf: +10% Leben +5% Nebelleiste
 
-Verbessern der Attribute des Spielers (dauerhaft):
+Beim Schmied kann man seine Spitzhacke verbessern:<br>
+(falls die verbliebene Zeit für Projektarbeit 2 ausreicht, ist es geplant das der Spieler hier auch Waffen verbessern kann)
 
-- Initiative, ein Punt pro verbesserung
-- Leben
-- Bewegungsgeschwindigkeit
-- Nebel-Resistenz 
-- Pro Run einmalig mit 50% der Leben und Nebelleiste wiederbelebt werden
+• Spitzhacke Upgraden
+> • Kosten: 150 / 300 / 450 / 600 / 750	Upgrade pro kauf: Blutkristalldrop plus 5
 
-Konzept, nicht unbedingt im Spiel: In der Mine gefundene Blueprints umwandeln (Können nun in der Mine als reguläre Waffen gefunden werden).
+Beim der Shopkeeperin kann man Heiltränke kaufen und verbessern:
+...
 
-Einkaufen von konsumierbaren Gegenständen
+### Ressourcen
 
-Verbessern der Attribute von gefundenen Waffen (dauerhaft). Man wird hierdurch spezifische Waffen dauerhaft verbessern können, also die Werte ihrer Angriffe.
+Wie viel Sauerstoff Schaden macht Nebel: 10 Pro Minute
 
-Verbessern der Chancen auf Waffen und Rüstungen mit hohen Qualitätsstufen.
+• Wie viele Blutkristalle droppen
+> • Normales Vorkommen: 20		
+> • Wand Vorkommen: 10
+
+• Abbauzeit eines Vorkommens:
+> • Spitzhacke: 1 swing für Wand Vorkommen; 3 swings für normales Vorkommen
 
 ## Spezial Fähigkeiten
 
