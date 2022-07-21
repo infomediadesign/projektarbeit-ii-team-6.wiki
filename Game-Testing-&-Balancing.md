@@ -168,6 +168,7 @@ Auswerten Zeitaufwand: bis 11.09
 ## Testkombinationstabellen
 ![Teskombinationtabelle](https://cdn.discordapp.com/attachments/905830757598126110/996747237747069048/Testkombinationstabelle.png)
 ## Test Tree
+Wir haben die 4 Testbereiche unseres Spiels anhand der 4 Szenen die unser Spiel anzeigen kann: Das Hauptmenü, die Optionen, das Dungeon und das Hub. Innerhalb dieser Szenen werden dann alle Notwendigen Dinge wie Sound, Grafik, Steuerung etc. getestet.
 ![TestTree](https://cdn.discordapp.com/attachments/976066442384539688/999650923334881390/TestTree.png)
 ## Test Flow Diagramme
 ![TestFlowDiagramm](https://cdn.discordapp.com/attachments/976066442384539688/999651302848086056/TestFlowDiagramme.png)
