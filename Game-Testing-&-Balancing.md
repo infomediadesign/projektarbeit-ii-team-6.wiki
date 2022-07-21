@@ -86,7 +86,7 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 >> • Funktioniert das Game auf anderen OS?<br>
 
 ### Hub
-
+• Functional suitability 
 > • Funktioniert der Fahrstuhl richtig?<br>
 > • Spawnt man, wenn man stirbt am richtigen Ort im Hub?<br>
 > • Spawnt man, wenn man extractet am richtigen Ort im Hub?<br>
