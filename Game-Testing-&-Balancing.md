@@ -8,6 +8,31 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 
 ![Zeitplan](https://cdn.discordapp.com/attachments/976066442384539688/995338684041810000/Zeitplan.png)
 
+### Balancing
+
+• Ökonomie 
+> • Bekommt man genug aber nicht zu viele Bloodcrystals<br>
+> • Passen die Kosten von Items und Upgrades im Vergleich zur Menge and Bloodcrystals die man bekommt?<br>
+
+• Kampf
+> • Sind Gegner so stark/schwach, dass mehrere davon hintereinander getötet werden können sie auf Dauer aber eine Bedrohung darstellen<br>
+> • Macht der Nebel so viel Schaden das man sich im Kampf beeilen sollte aber nicht so viel dass man zu oft während eines Kampfes durch den Nebel stirbt.<br>
+
+• Erkunden
+> • Macht der Nebel so viel Schaden das man sich beeilen muss, ab und zu durch ihn stirbt es aber nicht zu schwer ist. <br>
+> • Nebel soll in späteren Leveln mehr Schaden machen und so deren Schwierigkeit steigern, jedoch nur so sehr, dass das Level immer noch machbar ist.<br>
+> • Dinge die hierbei beachtet werden müssen:<br>
+>> • Levelgröße, Movementspeed, Nebeldmg<br>
+
+> • Platzierung von Kisten und Upgrades<br>
+
+• Waffen/Rüstungen
+> • Waffen und Rüstungen sollten alle ungefähr gleich gut sein/eine Daseinsberechtigung haben<br>
+> • Dropchance<br>
+
+• Zahlen
+> • Zahlen aller Mechaniken die etwas mit dem Kampfsystem zutun haben oder mit dieses in irgend einer Weise beeinflussen so balancen, dass das Spiel anspruchsvoll und spaßig ist. <br>
+
 ### Main Menu
 
 • Functional suitability 
@@ -114,30 +139,7 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 > • Sind alle Hitboxen richtig?<br>
 > • Sehen alle Sprites, Tiles richtig aus?<br>
 
-### Balancing
 
-• Ökonomie 
-> • Bekommt man genug aber nicht zu viele Bloodcrystals<br>
-> • Passen die Kosten von Items und Upgrades im Vergleich zur Menge and Bloodcrystals die man bekommt?<br>
-
-• Kampf
-> • Sind Gegner so stark/schwach, dass mehrere davon hintereinander getötet werden können sie auf Dauer aber eine Bedrohung darstellen<br>
-> • Macht der Nebel so viel Schaden das man sich im Kampf beeilen sollte aber nicht so viel dass man zu oft während eines Kampfes durch den Nebel stirbt.<br>
-
-• Erkunden
-> • Macht der Nebel so viel Schaden das man sich beeilen muss, ab und zu durch ihn stirbt es aber nicht zu schwer ist. <br>
-> • Nebel soll in späteren Leveln mehr Schaden machen und so deren Schwierigkeit steigern, jedoch nur so sehr, dass das Level immer noch machbar ist.<br>
-> • Dinge die hierbei beachtet werden müssen:<br>
->> • Levelgröße, Movementspeed, Nebeldmg<br>
-
-> • Platzierung von Kisten und Upgrades<br>
-
-• Waffen/Rüstungen
-> • Waffen und Rüstungen sollten alle ungefähr gleich gut sein/eine Daseinsberechtigung haben<br>
-> • Dropchance<br>
-
-• Zahlen
-> • Zahlen aller Mechaniken die etwas mit dem Kampfsystem zutun haben oder mit dieses in irgend einer Weise beeinflussen so balancen, dass das Spiel anspruchsvoll und spaßig ist. <br>
 
 # Erstellung von Testkombinationstabellen, Test Tree und Test Flow Diagramme inkl. Kurzbeschreibung/Herleitung
 
