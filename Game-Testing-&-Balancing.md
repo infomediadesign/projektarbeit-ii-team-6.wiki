@@ -10,6 +10,9 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 
 ### Balancing
 
+Testen Zeitaufwand: bis 03.08
+Auswerten Zeitaufwand: bis 05.08
+
 • Ökonomie 
 > • Bekommt man genug aber nicht zu viele Bloodcrystals<br>
 > • Passen die Kosten von Items und Upgrades im Vergleich zur Menge and Bloodcrystals die man bekommt?<br>
@@ -35,6 +38,9 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 
 ### Main Menu
 
+Testen Zeitaufwand: bis 07.08
+Auswerten Zeitaufwand: bis 12.08
+
 • Functional suitability 
 > • Start<br>
 > • Settings<br>
@@ -46,6 +52,10 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 ### General
 
 • Reliabilty
+
+Testen Zeitaufwand: bis 13.08
+Auswerten Zeitaufwand: bis 14.08
+
 > • Spiel speichern<br>
 > • Spielcrash<br>
 >> • Werden Daten gesichert?<br>
@@ -55,6 +65,10 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 >> • Oft auf einen Knopf drücken etc.<br>
 
 • Operability
+
+Testen Zeitaufwand: bis 15.08
+Auswerten Zeitaufwand: bis 19.08
+
 > • UI tests<br>
 >> • Zeigt das UI das an was soll?<br>
 >> • Ist es gut verständlich?<br>
@@ -86,6 +100,10 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 >> • Funktioniert das Game auf anderen OS?<br>
 
 ### Hub
+
+Testen Zeitaufwand: bis 20.08
+Auswerten Zeitaufwand: bis 22.08
+
 • Functional suitability 
 > • Funktioniert der Fahrstuhl richtig?<br>
 > • Spawnt man, wenn man stirbt am richtigen Ort im Hub?<br>
@@ -98,6 +116,9 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 > • Sehen alle Sprites, Tiles richtig aus?<br>
 
 ### Erkunden
+
+Testen Zeitaufwand: bis 25.08
+Auswerten Zeitaufwand: bis 29.08
 
 • Functional suitability 
 > • Kisten öffnen<br>
@@ -121,6 +142,9 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 > • Kann man mit den Magischen Stiefeln LANGSAM über den Matschboden laufen?<br>
 
 ### Kampf
+
+Testen Zeitaufwand: bis 3.09
+Auswerten Zeitaufwand: bis 11.09
 
 • Functional suitability 
 > • Triggern die Kämpfe?<br>
