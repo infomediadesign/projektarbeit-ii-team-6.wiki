@@ -6,7 +6,7 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 
 ## Testing
 
-![Zeitplan](https://cdn.discordapp.com/attachments/976066442384539688/995338684041810000/Zeitplan.png)
+![Zeitplan](https://cdn.discordapp.com/attachments/976066442384539688/999650116040413254/Zeitplan.png)
 
 ### Balancing
 
@@ -168,7 +168,7 @@ Auswerten Zeitaufwand: bis 11.09
 ## Testkombinationstabellen
 ![Teskombinationtabelle](https://cdn.discordapp.com/attachments/905830757598126110/996747237747069048/Testkombinationstabelle.png)
 ## Test Tree
-![TestTree](https://cdn.discordapp.com/attachments/976066442384539688/995357124840411166/TestTree.png)
+![TestTree](https://cdn.discordapp.com/attachments/976066442384539688/999650923334881390/TestTree.png)
 ## Test Flow Diagramme
 ![TestFlowDiagramm](https://cdn.discordapp.com/attachments/976066442384539688/999649787328598046/TestFlowDiagramme.png)
 
