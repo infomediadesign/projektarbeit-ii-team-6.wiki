@@ -291,6 +291,7 @@ Ein gutes Ergebnis, um abzuschätzen, wie gut welche Designs in das Spiel passen
 Der größte Anteil an antworten war 5 (82,4%). Ein kleiner Rest war bei 4 (11,8%) und 3 (5,9%).
 Ein gutes Ergebnis, um abzuschätzen, wie gut welche Designs in das Spiel passen. Mit der Fledermaus gehen wir in eine sehr gute Richtung.
 
+Umfrage Insgesamt: Allgemein gab es ein positives Feedback zu der Umfrage, dabei sind die Gegnerdesigns besonders positiv aufgefallen. Anhand dessen können wir schon sagen, dass unsere Gegnerdesigns gut ins Spiel passen und wir weiter in diese Richtung gehen sollten. Zu unserer ersten Kampfanimation gab es auch größtenteils sehr positives Feedback, also gehen wir zumindest mit dieser Animation in die richtige Richtung. Wir werden uns an diese Animation richten was Lesbarkeit angeht. Bei den NPC’s gab es auch hauptsächlich gutes Feedback, aber es gibt zwei Fälle die tendenziell ein eher schlechtes Feedback hatten. Das sind der Wissenschaftler und der namenlose NPC der unserem Maincharacter ähnelt die schlechten Fälle. Bei dem Wissenschaftler war es bei fielen nicht klar, dass es sich um einen Wissenschaftler handelt, also werden wir es anpassen. Bei dem namenlosen NPC handelt es sich um einen anderen Arbeiter, welche im Hub stehen sollen, deswegen die Ähnlichkeit. Trotzdem sollten sie sich nicht zu sehr ähneln, deswegen wird das Design auch angepasst.
 
 ## Umfrage zum Environment Art Style
 Alle Fragen konnten mit 1 = Trifft überhaupt nicht zu bis 5 = Trifft voll zu beantwortet werden.
