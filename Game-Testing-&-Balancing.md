@@ -319,3 +319,25 @@ Die Befragten lieferten bei dieser Aussage ein sehr durchwachsenes Ergebnis.
 > Frage15: Die allgemeine Farbwirkung in der Mine wirkt auf mich stimmig
 
 100% aller befragten stimmten für 4 oder höher, davon 64% für 5. Dies ist das deutlichste Ergebnis dieser Umfrage. Die Farben werden also beibehalten und nicht weiter verändert.
+
+# Balancingaspekte für die rundenbasierten Kampfmechaniken des Gameprojekts
+
+Das Grundsätzliche Balancing Konzept wurde bereits in der Testplanung beschrieben, die konkrete Herangehensweise wird nun weiter ausgeführt. (Alle hier erwähnten Gegner und Waffen sind im Design Dokument zu finden).
+
+Für das Balancing in Crimson Mine sind 2 Faktoren zu beachten: Das Balancing der Stärke des Spielers im Verhältniss zu den Gegnern und das Balancing der Waffen untereinander.
+
+Balancing der Gegner:
+Für die Herstellung der balancierten Grundbasis haben wir uns zunächst überlegt, wie viele Runden ein Kampf in etwa dauern sollte. Wir haben uns darauf festgelegt, dass ein Kampf zwischen 2 und 10 Runden dauern sollte. Einfache Kämpfe gegen schwächere Gegner um die 2-5 Runden und Kämpfe gegen stärkere oder sogar Boss-Gegner um die 5-10 Runden. Demenstprechend haben wir Leben an die Gegner verteilt und uns darauf festgelegt, dass alle Waffen ungefähr 25 Schaden die Runde verursachen sollten. So dauert ein Kampf gegen eine Fledermaus (50 Leben) in der Regel 2 RUnden und ein Kampf gegen einen Pflanzenimp (200 Leben) 8. 
+
+Der angerichtete Schaden von Gegnern ist in der Regel recht gering. Die meisten Gegner werden einen festen Schadenswert haben den sie pro Runde anrichten. Da der Spieler sehr vielen Gegnern gegenüberstehen wird, können die meisten Gegner nciht sonderlich stark sein. Ziel ist es, dass Spieler durch Skill so effektiv wie möglich sich durch viele Gegner Kämpfen, um dabei so wenig Schaden zu erhalten wie möglich, so dass der Spieler dazu in der Lage ist einige Wenige stärkere Gegner zu bekämpfen, die selten in den Leveln vorkommen. So haben Skelette, Fledermäuse, Schleime etc. einen Schadenswert von 5-10 die Runde. Im Gegensatz dazu sollen Bossgegner tatsächliche Bedrohungen darstellen, und einen ähnlichen Schaden pro Runde wie der Spieler anrichten. Hier wird Playtesting erfolgen, um die genauen Schadenswerte der stärkeren Gegner festzulegen. Spieler sollen wenn sie zu viel Schaden an bisherigen Gegnern genommen haben, zu wenige Upgrades besitzen oder den Kampf schlecht spielen diesen verlieren und ansonten Gewinnen. 
+
+Dies wird durch die Upgrades gebalanced, wenn der Spieler bei einem Bossgegner ankommt wird er schon einige Upgrades genommen haben. Wie viele Upgrades ein Spieler besitzen wird, wenn er jeweils bei einem Gegner ankommt werden wir durch Playtesting ermitteln, sobald das Spiel soweit programmiert ist. Dann können wir demensprechend den Gegnern Rüstungswerte geben oder ihre Leben anheben, um die Spielbalance nicht zu brechen. Spieler werden rasant durch die Upgrades stärker, um die Rundenanzahl von 2-10 aufrechtzuerhalten werden wir also Gegnern mehr Leben und Rüstung geben, abhängig davon wie viele Upgrades Spieler im Schnitt bei jeweiligen Gegner besitzen.
+
+Balancing der Waffen:
+Wie bereits erwähnt werden die Waffen ungefähr 25 Schaden die Runde verursachen. Dieses Prinzip funktioniert allerdings nur bedingt, da wir viele verschiedene Strategien in den Waffen haben. Einerseits gibt es die Feuer und Blut Waffen, die darauf ausgelegt sind so viel Schaden wie möglich anzurichten, wohingegen die Wasser Waffen Schaden von Gegnern reduzieren und einfrieren können. Daher wäre es nicht gebalanced, wenn die Wasserwaffen genauso viel Schaden anrichten wie beispielsweise die Feuerwaffen. Daher sind die 25 Schaden die Runde nur ein ungefährer Richtwert, der je nach Strategie der Waffe abweichen kann. Waffen die auf Schaden ausgelegt sind sollen also mehr Schaden anrichten als Waffen die defeniver sind. So sind auch die 5-10 Runden nur ein ungefährer Richtwert, der abweichen kann. Schadensfokussierte Waffen werden vermutlich etwas schneller Kämpfe beenden als Defensive Waffen. So sollen Schadensfokussierte Waffen mehr Risiko besitzen als defensivere, da man zwar mehr Schaden anrichtet aber auch verletzlicher ist, wohingegen defensive Waffen sehr viel Sicherheit in Kämpfen bringen, dafür die Kämpfe aber länger dauern und man somit mehr Nebelschaden erhält. 
+
+
+
+
+
+
