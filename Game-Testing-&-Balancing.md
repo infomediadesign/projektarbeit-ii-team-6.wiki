@@ -174,6 +174,10 @@ Wir haben die 4 Testbereiche unseres Spiels anhand der 4 Szenen die unser Spiel 
 
 ![TestTree](https://cdn.discordapp.com/attachments/976066442384539688/999650923334881390/TestTree.png)
 ## Test Flow Diagramme
+Die beiden Testflow Diagramme zeigen zwei der Mechaniken von Crimson Mine. Zum einen die Upgrades durch die der Spieler neue Bereiche in den Level betreten kann. Zum anderen die Hauptressource des Spiels, die Blutkristalle.
+
+<br>
+
 ![TestFlowDiagramm](https://cdn.discordapp.com/attachments/976066442384539688/999651302848086056/TestFlowDiagramme.png)
 
 # Umfragen Auswertung
