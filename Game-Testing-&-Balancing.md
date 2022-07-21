@@ -175,6 +175,8 @@ Auswerten Zeitaufwand: bis 11.09
 # Umfragen Auswertung
 
 ## Umfrage zum Kampfsystem
+
+Den Befragten wurde Zugang zu den entsprechenden Passagen im Design Dokument gewährt.
 Alle Fragen konnten mit 1 = Trifft überhaupt nicht zu bis 5 = Trifft voll zu beantwortet werden.
 
 > Frage 1: Ich habe durch den Tutorial Text eine gute Vorstellung bekommen, wie das Kampfsystem funktioniert.
