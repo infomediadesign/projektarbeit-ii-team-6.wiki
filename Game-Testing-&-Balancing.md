@@ -85,6 +85,17 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 > • Transferability<br>
 >> • Funktioniert das Game auf anderen OS?<br>
 
+### Hub
+
+> • Funktioniert der Fahrstuhl richtig?<br>
+> • Spawnt man, wenn man stirbt am richtigen Ort im Hub?<br>
+> • Spawnt man, wenn man extractet am richtigen Ort im Hub?<br>
+> • Kann man mit allen NPCs interagieren<br>
+>> • Tun die NPCs das was sie tun sollen?<br>
+
+> • Sind die Animationen der NPCs richtig?<br>
+> • Sind alle Hitboxen richtig?<br>
+> • Sehen alle Sprites, Tiles richtig aus?<br>
 
 ### Erkunden
 
@@ -126,19 +137,6 @@ Das Balancing wird ähnlichen Prinzipien folgen. Wir werden unter Beachtung alle
 > • Funktionieren die Animationen für den Charakter?<br>
 >> • Sehen sie aus, wie sie aussehen sollen?<br>
 >> • Werden sie zum richtigen Zeitpunkt abgespielt?<br>
-
-### Hub
-
-> • Funktioniert der Fahrstuhl richtig?<br>
-> • Spawnt man, wenn man stirbt am richtigen Ort im Hub?<br>
-> • Spawnt man, wenn man extractet am richtigen Ort im Hub?<br>
-> • Kann man mit allen NPCs interagieren<br>
->> • Tun die NPCs das was sie tun sollen?<br>
-
-> • Sind die Animationen der NPCs richtig?<br>
-> • Sind alle Hitboxen richtig?<br>
-> • Sehen alle Sprites, Tiles richtig aus?<br>
-
 
 
 # Erstellung von Testkombinationstabellen, Test Tree und Test Flow Diagramme inkl. Kurzbeschreibung/Herleitung
