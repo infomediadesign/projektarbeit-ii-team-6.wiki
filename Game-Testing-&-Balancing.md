@@ -205,6 +205,8 @@ Auswertung: Alle Antworten befinden sich im „trifft nicht zu“ Bereich. Daher
 
 Auswertung: Hier fallen die Antworten sehr gemischt aus. Es wurden alle Bereiche ausgewählt, tendenziell aber mehr im „trifft nicht zu“ Bereich. Daher muss auch hier wohl noch etwas an den Zahlen gearbeitet werden.
 
+Auswertung insgesamt: Die Beschreibungstexte der Waffen und Statuseffekte, sowie der Tutotial Text zum Kampfsystem sind gut verständlich und können so im Spiel verwendet werden. Das Balancing der Waffen und Statuseffekte untereinander ist noch nicht ganz ausgereift. Im Nachgespräch mit einigen Befragten wurde deutlich, dass vorallem der Statuseffekt "Kälte" zu viel Schaden reduziert, dies wurde angepasst. Ansonten erfolgt noch Playtesting, um inbalance der Waffen und Statuseffekte zu identifizieren.
+
 ## Umfrage zum Charakter Art Style
 Alle Fragen konnten mit 1( = Stimme überhaupt nicht zu) bis 5 (= Stimme voll zu) beantwortet werden.
 
