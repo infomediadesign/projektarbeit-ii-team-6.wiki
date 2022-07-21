@@ -356,6 +356,8 @@ Die Befragten lieferten bei dieser Aussage ein sehr durchwachsenes Ergebnis.
 
 100% aller befragten stimmten für 4 oder höher, davon 64% für 5. Dies ist das deutlichste Ergebnis dieser Umfrage. Die Farben werden also beibehalten und nicht weiter verändert.
 
+Auswertung Insgesamt: Die Umfrage brachte größtenteils positive Ergebnisse ein. 3 Dinge sollten aber unbedingt geändert werden und einige weitere Dinge, wenn genug Zeit übrigbleibt. Zu den Dingen die auf jeden Fall geändert werden müssen zählen der Fahrstuhl im Hub. Einige befragte meldeten sich privat bei uns und sagten, dass es unnatürlich und falsch aussehe wie die Holzbalken auf Erde die aus dem nichts kommt stehen.  Außerdem werden die Türen der Häuser im Hub mehr wie verschlossene Türen aussehen und die Spikes in der Mine mehr nach einer Gefahr aussehen. Wenn dann noch genug Zeit übrig ist, werden weitere Deko Elemente für das Hub und die Mine designt um mehr Variation zu erzeugen. 
+
 # Balancingaspekte für die rundenbasierten Kampfmechaniken des Gameprojekts
 
 Das Grundsätzliche Balancing Konzept wurde bereits in der Testplanung beschrieben, die konkrete Herangehensweise wird nun weiter ausgeführt. (Alle hier erwähnten Gegner und Waffen sind im Design Dokument zu finden).
