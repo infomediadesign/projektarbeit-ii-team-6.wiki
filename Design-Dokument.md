@@ -202,7 +202,7 @@ Der Spieler verfügt über die Möglichkeit Rüstungen im Spiel zu finden, diese
 
 ##### Feuerstab, Angriffe:
 1. (Stark) Verbrenne alle am Kampf beteiligten Gegner für 4 Runden 
-2. (Stark) Wenn das Opfer brennt, konsumiere seinen Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz des Opfers um 25% zu steigern. Richte die selbst 5 Schaden an.
+2. (Stark) Wenn das Opfer brennt, konsumiere seinen Effekt um deinen Schaden für jede verlorene Rüstungs-Instanz des Opfers um 25% zu steigern. Richte dir selbst 5 Schaden an.
 
 #### Physisch/Blut
 
