@@ -417,7 +417,7 @@ Wie viel Sauerstoff Schaden macht Nebel: 10 Pro Minute
 
 ### Environment:
 
-![](https://cdn.discordapp.com/attachments/976066442384539688/987747988334071948/UIMockup.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018913438149382254/unknown.png)
 
 * Tilesize: 16 x 16 Pixel
 * Stil: Eher "realistisch" und "Körnig". Keine großen einfarbigen Flächen. Dafür aber viel Textur.
