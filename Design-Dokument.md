@@ -104,7 +104,7 @@ Ein weiteres Hinderniss sind Fallen, wenn der Spieler über eine Druckplatte lä
 
 Es gibt zwei Arten von Fallen, aus dem Boden fahrende Stacheln und aus den Wänden schießende Pfeile. Sobald betätigt wird die Falle in gewissen (noch nicht festgelegten) Zeitabständen Pfeile schießen oder Stacheln ausfahren, die bei Kontakt dem Spieler Schaden zufügen.
 
-![](https://cdn.discordapp.com/attachments/961576811291095040/1018908351150698557/unknown.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018911348169654392/unknown.png)
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987367523865481266/unknown.png)
 
 Der Boden wird an manchen Stellen eine andere Textur haben, dies ist Mud-Boden, der für Spieler zunächst nicht betretbar sein wird. Im ersten Level wird der Spieler nach einem Bosskampf einen Gegenstand bekommen, der es ihm erlaubt den Mud-Boden zu betreten, allerdings wird dieser den Spieler stark verlangsamen.
@@ -373,19 +373,19 @@ Wie viel Sauerstoff Schaden macht Nebel: 10 Pro Minute
 
 # UI
 
-![](https://cdn.discordapp.com/attachments/961576811291095040/1018910695980544041/UI.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018911469628297226/UI.png)
 
 > **Lebensleiste:** Besteht aus HP (rot) und Sauerstoff (Grau)
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972853017688813588/HPBar2.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018912205128876143/HPBarMockup.png)
 
 > **Waffenslots:** Haben 2 unterschiedliche größen. (Groß = Diese Waffe wird von dem Charakter geführt | Klein = Diese Waffe trägt der Charakter bei sich und kann jederzeit zu dieser wechseln.) **Waffen wechseln standarthaft mit E**
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972871598682042439/Waffenslot.gif)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018912594796499074/Waffenslotsss.gif)
 
-> **Inventar:** 5 Slots die der Spieler mit consumables belegen kann. **Items werden mit den Tasten 1-5 benutzt**
+> **Inventar:** 3 Slots wovon der Spieler 2 mit consumables belegen kann. **Items werden mit den Tasten Q und R benutzt mit F heilt man sich**
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972853018024349766/Inventar.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018913113355079690/unknown.png)
 
 > **Blutkristall Anzeige:** Zeigt die Anzahl an Blutkristallen die der Spieler bei sich trägt an.
 
