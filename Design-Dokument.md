@@ -104,7 +104,7 @@ Ein weiteres Hinderniss sind Fallen, wenn der Spieler über eine Druckplatte lä
 
 Es gibt zwei Arten von Fallen, aus dem Boden fahrende Stacheln und aus den Wänden schießende Pfeile. Sobald betätigt wird die Falle in gewissen (noch nicht festgelegten) Zeitabständen Pfeile schießen oder Stacheln ausfahren, die bei Kontakt dem Spieler Schaden zufügen.
 
-![](https://cdn.discordapp.com/attachments/960886591411331082/987367524368801922/unknown.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018908351150698557/unknown.png)
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987367523865481266/unknown.png)
 
 Der Boden wird an manchen Stellen eine andere Textur haben, dies ist Mud-Boden, der für Spieler zunächst nicht betretbar sein wird. Im ersten Level wird der Spieler nach einem Bosskampf einen Gegenstand bekommen, der es ihm erlaubt den Mud-Boden zu betreten, allerdings wird dieser den Spieler stark verlangsamen.
@@ -373,7 +373,7 @@ Wie viel Sauerstoff Schaden macht Nebel: 10 Pro Minute
 
 # UI
 
-![](https://cdn.discordapp.com/attachments/961576903850991617/972871899644301382/UI.gif)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1018910695980544041/UI.png)
 
 > **Lebensleiste:** Besteht aus HP (rot) und Sauerstoff (Grau)
 
