@@ -79,7 +79,7 @@ Ziel des Spiels ist zum untersten Level vorzudringen und den dort residierenden 
 
 Innerhalb eines Levels (der Mine) sowie im Dorf (Hub) bewegen sich Spieler mit WASD aus der Vogelperspektive. Spieler werden in der Mine folgenden Mechaniken nachgehen (Sämtliche hier beschriebenen Steuerungsmöglichkeiten gelten nicht zwangsläufig wenn man sich in einem Kampf befindet): 
 
-Blutkristallvorkommen sind über das gesamt Level verteilt, mit einer Spitzhacke können diese abgebaut werden. Dafür muss die Spitzacke aus dem Inventar (zu öffnen mit der Taste I) per Drag and Drop auf einem Inventarslot auf den Tasten 1-5 platziert werden. Anschließend muss der entsprechende Invetarslot per Tastendruck ausgewählt werden, nun kann der Spieler mit Linkslklick die Spitzacke benutzen. Die Spitzacke wird in Blickrichtung des Spielers geschwungen, bei Kontakt mit einem Blutkristall wird dieser abgebaut, nach einigen Treffern zerstört (hier existieren noch keine exakten Zahlen) und der Spieler erhält eine Anzahl an Blutkristallen. Blutkristalle sind über das Level auf dem Boden, sowie an Wänden verteilt. Die selbe Steuerung gilt für alle konsumierbaren Gegenstände.
+Blutkristallvorkommen sind über das gesamt Level verteilt, mit einer Spitzhacke können diese abgebaut werden. Die Spitzacke wird in Blickrichtung des Spielers geschwungen, bei Kontakt mit einem Blutkristall wird dieser abgebaut, nach einigen Treffern zerstört (hier existieren noch keine exakten Zahlen) und der Spieler erhält eine Anzahl an Blutkristallen. Blutkristalle sind über das Level auf dem Boden, sowie an Wänden verteilt. Die selbe Steuerung gilt für alle konsumierbaren Gegenstände.
 
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987366410206457856/bloodcrystalsWall.png)
 ![](https://cdn.discordapp.com/attachments/960886591411331082/987366410504257547/bloodcrystals.png)
@@ -383,9 +383,9 @@ Wie viel Sauerstoff Schaden macht Nebel: 10 Pro Minute
 
 ![](https://cdn.discordapp.com/attachments/961576811291095040/1018912594796499074/Waffenslotsss.gif)
 
-> **Inventar:** 3 Slots wovon der Spieler 2 mit consumables belegen kann. **Items werden mit den Tasten Q und R benutzt mit F heilt man sich**
+> **Healslot:** Hier wird der Trank und wie voll dieser noch ist dargestellt. **mit F benutzt man eine Trankladung**
 
-![](https://cdn.discordapp.com/attachments/961576811291095040/1018913113355079690/unknown.png)
+![](https://cdn.discordapp.com/attachments/961576811291095040/1019207600396574780/unknown.png)
 
 > **Blutkristall Anzeige:** Zeigt die Anzahl an Blutkristallen die der Spieler bei sich trägt an.
 
