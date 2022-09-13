@@ -59,11 +59,9 @@ Der Spieler stimmt notgedrungen zu. Nach dem der Spieler das Monster in der Mine
 
 **Upgraden und Equipen:** Der Spieler startet immer im Dorf (Hub). In diesem gibt es verschiedene NPCs, die dem Spieler permanente Upgrades etc. im Tausch für Blutkristalle bieten:
 
-•	Verbessern der Attribute des Spielers (dauerhaft). Diese sind:
+•	Verbessern der Attribute des Spielers (dauerhaft).
 
-•	In der Mine gefundene Blueprints umwandeln (Können nun in der Mine als reguläre Waffen gefunden werden).
-
-•	Einkaufen von Gegenständen, beispielsweise Heiltränke oder Dynamit, zum schnelleren abbauen von Blutkristallen.
+•	Verbessern von Heiltränken (dauerhaft).
 
 •	Verbessern der Attribute von gefundenen Waffen (dauerhaft).
 
@@ -126,7 +124,7 @@ Die letzte Mechanik innerhalb der Mine ist der Nebel. Spieler werden bei der Leb
 Das Dorf wird wie ein eigenes Level aufgebaut sein, es wird Häuser geben, in denen jeweils ein NPC haust und einem für Blutkristalle verschiedenste Dinge verkauft (genauere Beschreibung im Kapitel [Ressourcen und Upgrades](#ressourcen-und-upgrades)). Des weiteren findet man hier das Hauptgebäude der Firma, in dem man nach dem Tod durch die in der Narrative beschriebene Maschine wiederbelebt wird. Zuletzt kann der Spieler noch sein eigenes Haus betreten, hier kann man mit seiner Familier reden und Blutkristalle in einer Kiste ablegen. Diese Mechanik existiert, so dass Spieler die auf ein sehr teures Upgrade sparen nicht Gefahr laufen sehr viel Fortschritt zu verlieren.
 
 Weitere geplante Mechaniken, die aus Zeitgründen nicht sicher im Spiel landen werden: 
-- Einen Shop, der für Blutkristalle Heiltrankauffüllungen und konsumierbare Gegenstände verkauft, immer am Ausgang eines Levels.
+- Einen Shop, der für Blutkristalle Heiltrankverbesserungen und konsumierbare Gegenstände verkauft, immer am Ausgang eines Levels.
 - Blueprint Waffen System, Waffen-Blueprints können in Leveln zufällig gefunden werden, müssen zu einem NPC im Dorf gebracht werden, anschließend wird eine neue Waffe freigeschaltet.
 - Zufällig generierte Level
 
@@ -348,7 +346,7 @@ Beim Schmied kann man seine Spitzhacke verbessern:<br>
 • Spitzhacke Upgraden
 > • Kosten: 150 / 300 / 450 / 600 / 750	Upgrade pro kauf: Blutkristalldrop plus 5
 
-Beim der Shopkeeperin kann man Heiltränke kaufen und verbessern:
+Bei der Shopkeeperin kann man Heiltränke verbessern:
 ...
 
 ### Ressourcen
